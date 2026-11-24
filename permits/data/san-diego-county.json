@@ -1,131 +1,131 @@
 {
  "metro": "san-diego-county",
- "built": "2026-11-17",
- "latest": "2026-11-16",
- "end": "2026-11-12",
- "start": "2026-10-16",
+ "built": "2026-11-24",
+ "latest": "2026-11-21",
+ "end": "2026-11-21",
+ "start": "2026-10-25",
  "weeks": [
   [
-   "2026-09-18",
-   "2026-09-24"
+   "2026-09-27",
+   "2026-10-03"
   ],
   [
-   "2026-09-25",
-   "2026-10-01"
+   "2026-10-04",
+   "2026-10-10"
   ],
   [
-   "2026-10-02",
-   "2026-10-08"
+   "2026-10-11",
+   "2026-10-17"
   ],
   [
-   "2026-10-09",
-   "2026-10-15"
+   "2026-10-18",
+   "2026-10-24"
   ],
   [
-   "2026-10-16",
-   "2026-10-22"
+   "2026-10-25",
+   "2026-10-31"
   ],
   [
-   "2026-10-23",
-   "2026-10-29"
+   "2026-11-01",
+   "2026-11-07"
   ],
   [
-   "2026-10-30",
-   "2026-11-05"
+   "2026-11-08",
+   "2026-11-14"
   ],
   [
-   "2026-11-06",
-   "2026-11-12"
+   "2026-11-15",
+   "2026-11-21"
   ]
  ],
  "total": {
-  "cur": 702,
-  "prev": 770,
+  "cur": 835,
+  "prev": 904,
   "weekly": [
-   176,
-   202,
-   153,
-   239,
-   211,
-   181,
-   152,
-   158
+   229,
+   168,
+   247,
+   260,
+   219,
+   224,
+   167,
+   225
   ],
   "areas": [
    [
-    "92040",
-    "Lakeside",
-    76
-   ],
-   [
     "92028",
     "Fallbrook",
-    69
+    90
    ],
    [
     "91977",
     "Spring Valley",
-    63
+    68
    ],
    [
     "92065",
     "Ramona",
-    40
+    59
    ],
    [
-    "92082",
-    "Valley Center",
-    39
+    "92040",
+    "Lakeside",
+    58
    ],
    [
     "92021",
     "El Cajon",
-    37
+    49
+   ],
+   [
+    "92082",
+    "Valley Center",
+    48
+   ],
+   [
+    "92003",
+    "Bonsall",
+    48
+   ],
+   [
+    "92019",
+    "El Cajon",
+    42
    ],
    [
     "91941",
     "La Mesa",
+    39
+   ],
+   [
+    "91902",
+    "Bonita",
     35
    ],
    [
     "92067",
     "Rancho Santa Fe",
-    33
-   ],
-   [
-    "92127",
-    "San Diego",
-    31
-   ],
-   [
-    "92019",
-    "El Cajon",
-    29
-   ],
-   [
-    "91902",
-    "Bonita",
-    29
-   ],
-   [
-    "92026",
-    "Escondido",
-    23
+    32
    ],
    [
     "91901",
     "Alpine",
-    22
+    29
+   ],
+   [
+    "92127",
+    "San Diego",
+    27
    ],
    [
     "92084",
     "Vista",
-    20
+    22
    ],
    [
-    "92003",
-    "Bonsall",
-    19
+    "92026",
+    "Escondido",
+    20
    ],
    [
     "92069",
@@ -135,42 +135,47 @@
    [
     "92029",
     "Escondido",
-    13
+    17
    ],
    [
     "91935",
     "Jamul",
+    14
+   ],
+   [
+    "91978",
+    "Spring Valley",
+    14
+   ],
+   [
+    "92036",
+    "Julian",
+    12
+   ],
+   [
+    "92004",
+    "Borrego Springs",
     11
    ],
    [
     "92020",
     "El Cajon",
-    9
+    11
    ],
    [
-    "92004",
-    "Borrego Springs",
-    9
-   ],
-   [
-    "91978",
-    "Spring Valley",
-    9
-   ],
-   [
-    "92036",
-    "Julian",
+    "92027",
+    "Escondido",
     9
    ],
    [
     "92014",
     "Del Mar",
-    7
+    8
    ],
    [
-    "92027",
+    "92025",
     "Escondido",
-    5
+    6
    ],
    [
     "92083",
@@ -178,13 +183,8 @@
     5
    ],
    [
-    "92025",
-    "Escondido",
-    5
-   ],
-   [
-    "91962",
-    "Pine Valley",
+    "91906",
+    "Campo",
     4
    ],
    [
@@ -193,8 +193,8 @@
     3
    ],
    [
-    "91906",
-    "Campo",
+    "92060",
+    "Palomar Mountain",
     3
    ],
    [
@@ -203,24 +203,19 @@
     3
    ],
    [
-    "92078",
-    "San Marcos",
-    2
+    "92061",
+    "Pauma Valley",
+    3
+   ],
+   [
+    "91905",
+    "Boulevard",
+    3
    ],
    [
     "92091",
     "Rancho Santa Fe",
     2
-   ],
-   [
-    "91931",
-    "Guatay",
-    1
-   ],
-   [
-    "91905",
-    "Boulevard",
-    1
    ],
    [
     "92070",
@@ -233,18 +228,38 @@
     1
    ],
    [
-    "92061",
-    "Pauma Valley",
+    "92081",
+    "Vista",
+    1
+   ],
+   [
+    "92078",
+    "San Marcos",
+    1
+   ],
+   [
+    "91931",
+    "Guatay",
+    1
+   ],
+   [
+    "91962",
+    "Pine Valley",
+    1
+   ],
+   [
+    "90282",
+    "Fallbrook",
+    1
+   ],
+   [
+    "91903",
+    "Alpine",
     1
    ],
    [
     "91916",
     "Descanso",
-    1
-   ],
-   [
-    "92081",
-    "Vista",
     1
    ]
   ],
@@ -253,608 +268,144 @@
   "builders": [
    [
     "Sunrun",
-    51
-   ],
-   [
-    "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
-    44
-   ],
-   [
-    "Baker Home Energy",
-    24
-   ],
-   [
-    "Semper Solaris",
-    23
-   ],
-   [
-    "Walter Anderson Plumbing LLC",
-    22
+    76
    ],
    [
     "Lgcy Electric",
-    19
+    48
    ],
    [
-    "Lennar Homes Of California LLC",
-    18
+    "Baker Home Energy",
+    45
+   ],
+   [
+    "Semper Solaris",
+    38
+   ],
+   [
+    "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
+    29
+   ],
+   [
+    "Walter Anderson Plumbing LLC",
+    21
+   ],
+   [
+    "Aloha Solar Power And Electrical Services Inc",
+    17
    ],
    [
     "Tesla Energy Operations Inc",
-    15
+    13
+   ],
+   [
+    "The Home Depot",
+    13
    ],
    [
     "Airmaxx Inc",
-    14
-   ],
-   [
-    "Rescue Rooter",
-    13
+    11
    ]
   ]
  },
  "cats": {
   "fences-patios": {
-   "cur": 92,
-   "prev": 84,
+   "cur": 93,
+   "prev": 97,
    "weekly": [
-    13,
-    26,
-    20,
-    25,
-    20,
+    23,
+    21,
+    32,
+    21,
     24,
-    25,
-    23
+    30,
+    17,
+    22
    ],
    "areas": [
     [
      "92028",
      "Fallbrook",
-     15
-    ],
-    [
-     "92040",
-     "Lakeside",
-     9
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     9
-    ],
-    [
-     "92084",
-     "Vista",
-     6
-    ],
-    [
-     "91941",
-     "La Mesa",
-     6
-    ],
-    [
-     "92026",
-     "Escondido",
-     5
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     5
-    ],
-    [
-     "92082",
-     "Valley Center",
-     4
-    ],
-    [
-     "91902",
-     "Bonita",
-     4
-    ],
-    [
-     "92021",
-     "El Cajon",
-     4
-    ],
-    [
-     "92027",
-     "Escondido",
-     3
-    ],
-    [
-     "92065",
-     "Ramona",
-     3
-    ],
-    [
-     "91901",
-     "Alpine",
-     3
-    ],
-    [
-     "92020",
-     "El Cajon",
-     2
-    ],
-    [
-     "91978",
-     "Spring Valley",
-     2
-    ],
-    [
-     "92019",
-     "El Cajon",
-     2
-    ],
-    [
-     "92029",
-     "Escondido",
-     1
-    ],
-    [
-     "92004",
-     "Borrego Springs",
-     1
-    ],
-    [
-     "92127",
-     "San Diego",
-     1
-    ],
-    [
-     "91935",
-     "Jamul",
-     1
-    ],
-    [
-     "92086",
-     "Warner Springs",
-     1
-    ],
-    [
-     "92003",
-     "Bonsall",
-     1
-    ],
-    [
-     "92025",
-     "Escondido",
-     1
-    ],
-    [
-     "92014",
-     "Del Mar",
-     1
-    ],
-    [
-     "92081",
-     "Vista",
-     1
-    ]
-   ],
-   "median_value": 12570.25,
-   "valued": 88,
-   "builders": [
-    [
-     "The Home Depot",
-     11
-    ],
-    [
-     "Semper Solaris",
-     10
-    ],
-    [
-     "Baker Home Energy",
-     7
-    ],
-    [
-     "Sudduth Construction Inc Dba Guardian Roofs Energy Solutions",
-     4
-    ],
-    [
-     "Nr Roofing CA",
-     4
-    ],
-    [
-     "Universal Roofing &Amp; Construction LLC",
-     3
-    ],
-    [
-     "Frontline Roofing Inc",
-     3
-    ],
-    [
-     "Alma Roofing Inc",
-     3
-    ],
-    [
-     "Allweather Roofing LLC",
-     2
-    ],
-    [
-     "Newhaus Roofing &Amp; Construction",
-     2
-    ]
-   ]
-  },
-  "solar": {
-   "cur": 155,
-   "prev": 203,
-   "weekly": [
-    46,
-    49,
-    26,
-    82,
-    61,
-    36,
-    16,
-    42
-   ],
-   "areas": [
-    [
-     "92040",
-     "Lakeside",
-     34
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     16
-    ],
-    [
-     "92003",
-     "Bonsall",
-     14
-    ],
-    [
-     "92065",
-     "Ramona",
-     13
-    ],
-    [
-     "92082",
-     "Valley Center",
-     8
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     8
-    ],
-    [
-     "92084",
-     "Vista",
-     7
-    ],
-    [
-     "92021",
-     "El Cajon",
-     5
-    ],
-    [
-     "92026",
-     "Escondido",
-     4
-    ],
-    [
-     "91935",
-     "Jamul",
-     4
-    ],
-    [
-     "92004",
-     "Borrego Springs",
-     4
-    ],
-    [
-     "91902",
-     "Bonita",
-     4
-    ],
-    [
-     "92036",
-     "Julian",
-     4
-    ],
-    [
-     "91962",
-     "Pine Valley",
-     3
-    ],
-    [
-     "91901",
-     "Alpine",
-     3
-    ],
-    [
-     "92019",
-     "El Cajon",
-     3
-    ],
-    [
-     "92127",
-     "San Diego",
-     3
-    ],
-    [
-     "91941",
-     "La Mesa",
-     3
-    ],
-    [
-     "92020",
-     "El Cajon",
-     2
-    ],
-    [
-     "92083",
-     "Vista",
-     2
-    ],
-    [
-     "91906",
-     "Campo",
-     2
-    ],
-    [
-     "91950",
-     "National City",
-     2
-    ],
-    [
-     "92069",
-     "San Marcos",
-     1
-    ],
-    [
-     "92091",
-     "Rancho Santa Fe",
-     1
-    ],
-    [
-     "91978",
-     "Spring Valley",
-     1
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     1
-    ],
-    [
-     "92027",
-     "Escondido",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Sunrun",
-     43
-    ],
-    [
-     "Lgcy Electric",
-     18
-    ],
-    [
-     "Lennar Homes Of California LLC",
-     18
-    ],
-    [
-     "Semper Solaris",
-     8
-    ],
-    [
-     "Tesla Energy Operations Inc",
-     7
-    ],
-    [
-     "Baker Home Energy",
-     6
-    ],
-    [
-     "Stellar Solar Electric",
-     5
-    ],
-    [
-     "Blalock Electric Solar",
-     4
-    ],
-    [
-     "Build Brothers Inc",
-     3
-    ],
-    [
-     "Jason Poch Dba Suncore Solar",
-     3
-    ]
-   ]
-  },
-  "adus": {
-   "cur": 18,
-   "prev": 16,
-   "weekly": [
-    5,
-    3,
-    2,
-    6,
-    7,
-    5,
-    5,
-    1
-   ],
-   "areas": [
-    [
-     "92040",
-     "Lakeside",
-     3
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     3
-    ],
-    [
-     "92065",
-     "Ramona",
-     2
-    ],
-    [
-     "91941",
-     "La Mesa",
-     2
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     2
-    ],
-    [
-     "91935",
-     "Jamul",
-     1
-    ],
-    [
-     "92026",
-     "Escondido",
-     1
-    ],
-    [
-     "92082",
-     "Valley Center",
-     1
-    ],
-    [
-     "92019",
-     "El Cajon",
-     1
-    ],
-    [
-     "92084",
-     "Vista",
-     1
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     1
-    ]
-   ],
-   "median_value": 112264.53,
-   "valued": 18,
-   "builders": []
-  },
-  "additions-remodels": {
-   "cur": 141,
-   "prev": 146,
-   "weekly": [
-    31,
-    38,
-    38,
-    39,
-    33,
-    36,
-    49,
-    23
-   ],
-   "areas": [
-    [
-     "92040",
-     "Lakeside",
-     15
-    ],
-    [
-     "91977",
-     "Spring Valley",
      12
     ],
     [
-     "92028",
-     "Fallbrook",
+     "91977",
+     "Spring Valley",
      11
     ],
     [
-     "91941",
-     "La Mesa",
-     10
-    ],
-    [
-     "92127",
-     "San Diego",
-     10
-    ],
-    [
-     "92082",
-     "Valley Center",
-     9
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     9
+     "92084",
+     "Vista",
+     6
     ],
     [
      "91902",
      "Bonita",
-     7
+     6
     ],
     [
-     "92026",
-     "Escondido",
-     7
-    ],
-    [
-     "92021",
-     "El Cajon",
-     7
-    ],
-    [
-     "91901",
-     "Alpine",
+     "92082",
+     "Valley Center",
      5
-    ],
-    [
-     "92069",
-     "San Marcos",
-     5
-    ],
-    [
-     "92029",
-     "Escondido",
-     4
-    ],
-    [
-     "92065",
-     "Ramona",
-     3
     ],
     [
      "91978",
      "Spring Valley",
-     3
+     5
     ],
     [
-     "91935",
-     "Jamul",
-     3
+     "92021",
+     "El Cajon",
+     5
     ],
     [
-     "92078",
-     "San Marcos",
-     2
+     "92040",
+     "Lakeside",
+     5
+    ],
+    [
+     "92026",
+     "Escondido",
+     5
+    ],
+    [
+     "91941",
+     "La Mesa",
+     5
+    ],
+    [
+     "92065",
+     "Ramona",
+     4
+    ],
+    [
+     "91901",
+     "Alpine",
+     3
     ],
     [
      "92019",
      "El Cajon",
+     3
+    ],
+    [
+     "92027",
+     "Escondido",
      2
     ],
     [
-     "92036",
-     "Julian",
+     "92069",
+     "San Marcos",
+     2
+    ],
+    [
+     "91935",
+     "Jamul",
+     2
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
      2
     ],
     [
@@ -863,33 +414,8 @@
      2
     ],
     [
-     "92083",
-     "Vista",
-     1
-    ],
-    [
-     "92084",
-     "Vista",
-     1
-    ],
-    [
      "92086",
      "Warner Springs",
-     1
-    ],
-    [
-     "92025",
-     "Escondido",
-     1
-    ],
-    [
-     "92004",
-     "Borrego Springs",
-     1
-    ],
-    [
-     "91905",
-     "Boulevard",
      1
     ],
     [
@@ -898,210 +424,199 @@
      1
     ],
     [
-     "92014",
-     "Del Mar",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 16,
-   "builders": [
-    [
-     "Walter Anderson Plumbing LLC",
-     17
-    ],
-    [
-     "Lifetime Home Remodeling",
-     7
-    ],
-    [
-     "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
-     5
-    ],
-    [
-     "Mauzy Cooling Heating Plumbing And Electrical",
-     5
-    ],
-    [
-     "Yanchewski &Amp; Wardell Enterprises Inc Dba Ecowater Systems Of San",
-     3
-    ],
-    [
-     "Windowfits.Com Dba M W D Specialists",
-     3
-    ],
-    [
-     "Semper Solaris",
-     3
-    ],
-    [
-     "King Remodeling Inc",
-     2
-    ],
-    [
-     "Same Day Heating Cooling Plumbing",
-     2
-    ],
-    [
-     "Creative Design &Amp; Build Dba Creative Design Build",
-     2
-    ]
-   ]
-  },
-  "pools": {
-   "cur": 22,
-   "prev": 24,
-   "weekly": [
-    6,
-    9,
-    5,
-    4,
-    2,
-    4,
-    6,
-    10
-   ],
-   "areas": [
-    [
-     "92127",
-     "San Diego",
-     3
-    ],
-    [
-     "92021",
-     "El Cajon",
-     2
-    ],
-    [
-     "91902",
-     "Bonita",
-     2
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     2
-    ],
-    [
-     "92069",
-     "San Marcos",
-     2
-    ],
-    [
-     "92004",
-     "Borrego Springs",
-     2
-    ],
-    [
-     "92082",
-     "Valley Center",
-     2
-    ],
-    [
-     "91977",
-     "Spring Valley",
+     "92025",
+     "Escondido",
      1
     ],
     [
-     "92084",
+     "92081",
      "Vista",
      1
     ],
     [
-     "91941",
-     "La Mesa",
+     "92127",
+     "San Diego",
      1
     ],
     [
-     "91906",
-     "Campo",
-     1
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     1
-    ],
-    [
-     "91901",
-     "Alpine",
+     "92029",
+     "Escondido",
      1
     ],
     [
      "92003",
      "Bonsall",
      1
+    ],
+    [
+     "92014",
+     "Del Mar",
+     1
     ]
    ],
-   "median_value": 45122.0,
-   "valued": 19,
+   "median_value": 12928.0,
+   "valued": 91,
    "builders": [
     [
-     "Sundancer Pools Inc",
+     "The Home Depot",
+     13
+    ],
+    [
+     "Semper Solaris",
+     10
+    ],
+    [
+     "Baker Home Energy",
+     7
+    ],
+    [
+     "Alma Roofing Inc",
+     4
+    ],
+    [
+     "Frontline Roofing Inc",
      3
     ],
     [
-     "Ramos Pool &Amp; Spa Construction Inc",
+     "Timeproofusa",
+     3
+    ],
+    [
+     "Sudduth Construction Inc Dba Guardian Roofs Energy Solutions",
+     3
+    ],
+    [
+     "Peak Builders &Amp; Roofers Of San Diego",
+     2
+    ],
+    [
+     "Universal Roofing &Amp; Construction LLC",
+     2
+    ],
+    [
+     "Nr Roofing CA",
      2
     ]
    ]
   },
-  "foundation": {
-   "cur": 0,
-   "prev": 0,
+  "solar": {
+   "cur": 264,
+   "prev": 261,
    "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "areas": [],
-   "median_value": null,
-   "valued": 0,
-   "builders": []
-  },
-  "water-heaters": {
-   "cur": 33,
-   "prev": 27,
-   "weekly": [
-    4,
-    9,
-    6,
-    8,
-    8,
-    11,
-    6,
-    8
+    57,
+    28,
+    85,
+    91,
+    55,
+    68,
+    57,
+    84
    ],
    "areas": [
     [
-     "91977",
-     "Spring Valley",
-     5
+     "92003",
+     "Bonsall",
+     42
     ],
     [
      "92040",
      "Lakeside",
-     3
+     25
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     24
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     22
     ],
     [
      "92065",
      "Ramona",
-     3
+     19
+    ],
+    [
+     "92082",
+     "Valley Center",
+     15
     ],
     [
      "92019",
      "El Cajon",
+     14
+    ],
+    [
+     "92021",
+     "El Cajon",
+     13
+    ],
+    [
+     "91902",
+     "Bonita",
+     11
+    ],
+    [
+     "92084",
+     "Vista",
+     9
+    ],
+    [
+     "92036",
+     "Julian",
+     8
+    ],
+    [
+     "91941",
+     "La Mesa",
+     7
+    ],
+    [
+     "91901",
+     "Alpine",
+     7
+    ],
+    [
+     "92004",
+     "Borrego Springs",
+     6
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     5
+    ],
+    [
+     "92020",
+     "El Cajon",
+     4
+    ],
+    [
+     "92027",
+     "Escondido",
      3
     ],
     [
-     "92127",
-     "San Diego",
+     "91935",
+     "Jamul",
      3
+    ],
+    [
+     "92029",
+     "Escondido",
+     2
+    ],
+    [
+     "92025",
+     "Escondido",
+     2
+    ],
+    [
+     "92069",
+     "San Marcos",
+     2
     ],
     [
      "91978",
@@ -1109,19 +624,466 @@
      2
     ],
     [
+     "92127",
+     "San Diego",
+     2
+    ],
+    [
+     "92083",
+     "Vista",
+     2
+    ],
+    [
+     "91906",
+     "Campo",
+     2
+    ],
+    [
+     "91950",
+     "National City",
+     2
+    ],
+    [
+     "92091",
+     "Rancho Santa Fe",
+     1
+    ],
+    [
+     "91962",
+     "Pine Valley",
+     1
+    ],
+    [
+     "91903",
+     "Alpine",
+     1
+    ],
+    [
+     "92060",
+     "Palomar Mountain",
+     1
+    ],
+    [
+     "91905",
+     "Boulevard",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Sunrun",
+     61
+    ],
+    [
+     "Lgcy Electric",
+     48
+    ],
+    [
+     "Baker Home Energy",
+     22
+    ],
+    [
+     "Semper Solaris",
+     15
+    ],
+    [
+     "Aloha Solar Power And Electrical Services Inc",
+     10
+    ],
+    [
+     "Stellar Solar Electric",
+     9
+    ],
+    [
+     "Tesla Energy Operations Inc",
+     9
+    ],
+    [
+     "Lennar Homes Of California LLC",
+     6
+    ],
+    [
+     "Peak Energy Group",
+     5
+    ],
+    [
+     "Solar Tech Energy Systems Inc",
+     5
+    ]
+   ]
+  },
+  "additions-remodels": {
+   "cur": 142,
+   "prev": 157,
+   "weekly": [
+    49,
+    37,
+    41,
+    30,
+    47,
+    43,
+    24,
+    28
+   ],
+   "areas": [
+    [
+     "92028",
+     "Fallbrook",
+     18
+    ],
+    [
+     "92040",
+     "Lakeside",
+     15
+    ],
+    [
+     "91941",
+     "La Mesa",
+     11
+    ],
+    [
+     "92082",
+     "Valley Center",
+     10
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     10
+    ],
+    [
+     "92127",
+     "San Diego",
+     9
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     7
+    ],
+    [
+     "91901",
+     "Alpine",
+     6
+    ],
+    [
+     "92026",
+     "Escondido",
+     6
+    ],
+    [
+     "92021",
+     "El Cajon",
+     6
+    ],
+    [
+     "92065",
+     "Ramona",
+     5
+    ],
+    [
+     "92069",
+     "San Marcos",
+     5
+    ],
+    [
+     "91935",
+     "Jamul",
+     5
+    ],
+    [
+     "91902",
+     "Bonita",
+     4
+    ],
+    [
+     "92029",
+     "Escondido",
+     4
+    ],
+    [
+     "91978",
+     "Spring Valley",
+     3
+    ],
+    [
      "92036",
      "Julian",
      2
     ],
     [
-     "92021",
+     "92020",
      "El Cajon",
      2
     ],
     [
+     "92086",
+     "Warner Springs",
+     1
+    ],
+    [
+     "92025",
+     "Escondido",
+     1
+    ],
+    [
+     "92061",
+     "Pauma Valley",
+     1
+    ],
+    [
+     "91905",
+     "Boulevard",
+     1
+    ],
+    [
+     "92060",
+     "Palomar Mountain",
+     1
+    ],
+    [
+     "92014",
+     "Del Mar",
+     1
+    ],
+    [
+     "92004",
+     "Borrego Springs",
+     1
+    ],
+    [
+     "92019",
+     "El Cajon",
+     1
+    ],
+    [
+     "92078",
+     "San Marcos",
+     1
+    ],
+    [
+     "91906",
+     "Campo",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 20,
+   "builders": [
+    [
+     "Walter Anderson Plumbing LLC",
+     13
+    ],
+    [
+     "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
+     8
+    ],
+    [
+     "Lifetime Home Remodeling",
+     5
+    ],
+    [
+     "Rescue Rooter",
+     4
+    ],
+    [
+     "Mauzy Cooling Heating Plumbing And Electrical",
+     4
+    ],
+    [
+     "Windowfits.Com Dba M W D Specialists",
+     4
+    ],
+    [
+     "Semper Solaris",
+     3
+    ],
+    [
+     "Yanchewski &Amp; Wardell Enterprises Inc Dba Ecowater Systems Of San",
+     3
+    ],
+    [
+     "Creative Design &Amp; Build Dba Creative Design Build",
+     2
+    ],
+    [
+     "George Plumbing Company Inc",
+     2
+    ]
+   ]
+  },
+  "ev-chargers": {
+   "cur": 21,
+   "prev": 12,
+   "weekly": [
+    2,
+    0,
+    6,
+    4,
+    7,
+    3,
+    5,
+    6
+   ],
+   "areas": [
+    [
+     "92029",
+     "Escondido",
+     4
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     4
+    ],
+    [
+     "92082",
+     "Valley Center",
+     3
+    ],
+    [
+     "92021",
+     "El Cajon",
+     3
+    ],
+    [
+     "92127",
+     "San Diego",
+     2
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     2
+    ],
+    [
+     "92065",
+     "Ramona",
+     2
+    ],
+    [
+     "92025",
+     "Escondido",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Smith Electrical Contractors Inc",
+     2
+    ],
+    [
+     "Faraday Electric Corp",
+     2
+    ],
+    [
+     "Landers Electric",
+     2
+    ]
+   ]
+  },
+  "hvac": {
+   "cur": 108,
+   "prev": 144,
+   "weekly": [
+    33,
+    37,
+    34,
+    40,
+    30,
+    29,
+    24,
+    25
+   ],
+   "areas": [
+    [
+     "92028",
+     "Fallbrook",
+     18
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     11
+    ],
+    [
+     "92019",
+     "El Cajon",
+     9
+    ],
+    [
+     "92127",
+     "San Diego",
+     8
+    ],
+    [
+     "92065",
+     "Ramona",
+     8
+    ],
+    [
+     "91941",
+     "La Mesa",
+     7
+    ],
+    [
+     "91901",
+     "Alpine",
+     6
+    ],
+    [
      "92067",
      "Rancho Santa Fe",
+     6
+    ],
+    [
+     "92069",
+     "San Marcos",
+     5
+    ],
+    [
+     "92021",
+     "El Cajon",
+     5
+    ],
+    [
+     "92014",
+     "Del Mar",
+     4
+    ],
+    [
+     "92040",
+     "Lakeside",
+     4
+    ],
+    [
+     "91902",
+     "Bonita",
+     4
+    ],
+    [
+     "92084",
+     "Vista",
+     3
+    ],
+    [
+     "92026",
+     "Escondido",
      2
+    ],
+    [
+     "92060",
+     "Palomar Mountain",
+     1
+    ],
+    [
+     "92020",
+     "El Cajon",
+     1
     ],
     [
      "92082",
@@ -1129,38 +1091,23 @@
      1
     ],
     [
-     "91902",
-     "Bonita",
+     "92004",
+     "Borrego Springs",
      1
     ],
     [
-     "92069",
-     "San Marcos",
-     1
-    ],
-    [
-     "91941",
-     "La Mesa",
-     1
-    ],
-    [
-     "92026",
+     "92029",
      "Escondido",
      1
     ],
     [
-     "91901",
-     "Alpine",
+     "92027",
+     "Escondido",
      1
     ],
     [
-     "92084",
-     "Vista",
-     1
-    ],
-    [
-     "91935",
-     "Jamul",
+     "92091",
+     "Rancho Santa Fe",
      1
     ]
    ],
@@ -1172,345 +1119,100 @@
      12
     ],
     [
-     "Greencat Inc",
-     5
-    ],
-    [
-     "Rescue Rooter",
-     4
-    ],
-    [
-     "Walter Anderson Plumbing LLC",
-     4
-    ],
-    [
-     "Harris Water Heaters Inc",
-     2
-    ],
-    [
-     "Mauzy Cooling Heating Plumbing And Electrical",
-     2
-    ]
-   ]
-  },
-  "hvac": {
-   "cur": 126,
-   "prev": 142,
-   "weekly": [
-    41,
-    34,
-    29,
-    38,
-    40,
-    31,
-    25,
-    30
-   ],
-   "areas": [
-    [
-     "91977",
-     "Spring Valley",
-     20
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     15
-    ],
-    [
-     "92019",
-     "El Cajon",
-     13
-    ],
-    [
-     "92069",
-     "San Marcos",
-     8
-    ],
-    [
-     "92127",
-     "San Diego",
-     8
-    ],
-    [
-     "92021",
-     "El Cajon",
-     7
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     7
-    ],
-    [
-     "92040",
-     "Lakeside",
-     6
-    ],
-    [
-     "91941",
-     "La Mesa",
-     6
-    ],
-    [
-     "91901",
-     "Alpine",
-     6
-    ],
-    [
-     "92065",
-     "Ramona",
-     5
-    ],
-    [
-     "92082",
-     "Valley Center",
-     4
-    ],
-    [
-     "92014",
-     "Del Mar",
-     4
-    ],
-    [
-     "91902",
-     "Bonita",
-     3
-    ],
-    [
-     "92026",
-     "Escondido",
-     3
-    ],
-    [
-     "92025",
-     "Escondido",
-     2
-    ],
-    [
-     "92084",
-     "Vista",
-     2
-    ],
-    [
-     "92027",
-     "Escondido",
-     1
-    ],
-    [
-     "92004",
-     "Borrego Springs",
-     1
-    ],
-    [
-     "92091",
-     "Rancho Santa Fe",
-     1
-    ],
-    [
-     "92020",
-     "El Cajon",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
-     26
-    ],
-    [
      "Airmaxx Inc",
-     14
+     11
     ],
     [
-     "Rescue Rooter",
-     7
+     "Greencat Inc",
+     6
+    ],
+    [
+     "Same Day Heating Cooling Plumbing",
+     5
     ],
     [
      "Baker Home Energy",
-     6
-    ],
-    [
-     "Greencat Inc",
-     6
+     5
     ],
     [
      "Comfort Bros Heating And Air",
-     5
-    ],
-    [
-     "We Care",
-     5
-    ],
-    [
-     "Mauzy Cooling Heating Plumbing And Electrical",
      4
     ],
     [
-     "Green Future USA Inc",
+     "Rescue Rooter",
+     4
+    ],
+    [
+     "Point Loma Electric, Plumbing, Heating &Amp; Air",
      4
     ],
     [
      "West Coast Heating Air Solar Plumbing",
      4
-    ]
-   ]
-  },
-  "batteries": {
-   "cur": 30,
-   "prev": 45,
-   "weekly": [
-    7,
-    14,
-    5,
-    19,
-    13,
-    8,
-    3,
-    6
-   ],
-   "areas": [
-    [
-     "92028",
-     "Fallbrook",
-     6
     ],
     [
-     "92082",
-     "Valley Center",
-     6
-    ],
-    [
-     "92065",
-     "Ramona",
-     5
-    ],
-    [
-     "92003",
-     "Bonsall",
-     3
-    ],
-    [
-     "91901",
-     "Alpine",
-     2
-    ],
-    [
-     "91902",
-     "Bonita",
-     2
-    ],
-    [
-     "92026",
-     "Escondido",
-     1
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     1
-    ],
-    [
-     "92040",
-     "Lakeside",
-     1
-    ],
-    [
-     "92029",
-     "Escondido",
-     1
-    ],
-    [
-     "92086",
-     "Warner Springs",
-     1
-    ],
-    [
-     "92019",
-     "El Cajon",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Tesla Energy Operations Inc",
-     8
-    ],
-    [
-     "Sunrun",
-     8
-    ],
-    [
-     "Aloha Solar Power And Electrical Services Inc",
+     "Walter Anderson Plumbing LLC",
      4
-    ],
-    [
-     "San Diego County Solar",
-     2
     ]
    ]
   },
   "electrical-service": {
-   "cur": 61,
-   "prev": 67,
+   "cur": 52,
+   "prev": 73,
    "weekly": [
+    23,
     18,
-    19,
-    21,
+    7,
+    25,
+    16,
     9,
-    21,
-    20,
-    10,
-    10
+    9,
+    18
    ],
    "areas": [
     [
-     "91941",
-     "La Mesa",
-     6
-    ],
-    [
      "92021",
      "El Cajon",
-     6
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     5
-    ],
-    [
-     "92040",
-     "Lakeside",
-     5
-    ],
-    [
-     "92065",
-     "Ramona",
-     5
-    ],
-    [
-     "92029",
-     "Escondido",
-     4
+     7
     ],
     [
      "92019",
      "El Cajon",
+     6
+    ],
+    [
+     "92065",
+     "Ramona",
+     6
+    ],
+    [
+     "92040",
+     "Lakeside",
      4
     ],
     [
-     "91902",
-     "Bonita",
+     "92028",
+     "Fallbrook",
      4
     ],
     [
-     "92082",
-     "Valley Center",
+     "92067",
+     "Rancho Santa Fe",
+     4
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     3
+    ],
+    [
+     "91941",
+     "La Mesa",
+     3
+    ],
+    [
+     "92014",
+     "Del Mar",
      2
     ],
     [
@@ -1519,43 +1221,8 @@
      2
     ],
     [
-     "92028",
-     "Fallbrook",
-     2
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     2
-    ],
-    [
-     "91931",
-     "Guatay",
-     1
-    ],
-    [
-     "92084",
-     "Vista",
-     1
-    ],
-    [
-     "91978",
-     "Spring Valley",
-     1
-    ],
-    [
-     "92026",
+     "92029",
      "Escondido",
-     1
-    ],
-    [
-     "91962",
-     "Pine Valley",
-     1
-    ],
-    [
-     "91935",
-     "Jamul",
      1
     ],
     [
@@ -1564,13 +1231,28 @@
      1
     ],
     [
+     "91950",
+     "National City",
+     1
+    ],
+    [
      "91963",
      "Potrero",
      1
     ],
     [
-     "91950",
-     "National City",
+     "91902",
+     "Bonita",
+     1
+    ],
+    [
+     "92026",
+     "Escondido",
+     1
+    ],
+    [
+     "91978",
+     "Spring Valley",
      1
     ],
     [
@@ -1579,8 +1261,8 @@
      1
     ],
     [
-     "92014",
-     "Del Mar",
+     "92082",
+     "Valley Center",
      1
     ],
     [
@@ -1597,11 +1279,11 @@
      3
     ],
     [
-     "Tcb Electric &Amp; Lighting Services Inc",
-     2
+     "Dbk Electric",
+     3
     ],
     [
-     "Solid Electrical Services LLC",
+     "Build Brothers Inc",
      2
     ],
     [
@@ -1609,71 +1291,107 @@
      2
     ],
     [
-     "Ground Up Electric",
-     2
-    ],
-    [
-     "Dbk Electric",
-     2
-    ],
-    [
      "Baker Home Energy",
+     2
+    ],
+    [
+     "Ground Up Electric",
      2
     ]
    ]
   },
-  "ev-chargers": {
-   "cur": 18,
-   "prev": 12,
+  "adus": {
+   "cur": 29,
+   "prev": 33,
    "weekly": [
-    4,
-    1,
-    1,
+    10,
+    8,
     6,
-    4,
-    5,
-    5,
-    4
+    9,
+    11,
+    9,
+    3,
+    6
    ],
    "areas": [
     [
-     "92021",
-     "El Cajon",
-     4
-    ],
-    [
-     "92127",
-     "San Diego",
-     3
-    ],
-    [
-     "92029",
+     "92026",
      "Escondido",
      3
     ],
     [
      "92082",
      "Valley Center",
-     2
-    ],
-    [
-     "91902",
-     "Bonita",
-     1
-    ],
-    [
-     "92020",
-     "El Cajon",
-     1
-    ],
-    [
-     "92065",
-     "Ramona",
-     1
+     3
     ],
     [
      "91977",
      "Spring Valley",
+     3
+    ],
+    [
+     "91901",
+     "Alpine",
+     2
+    ],
+    [
+     "92040",
+     "Lakeside",
+     2
+    ],
+    [
+     "92019",
+     "El Cajon",
+     2
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     2
+    ],
+    [
+     "91941",
+     "La Mesa",
+     2
+    ],
+    [
+     "92084",
+     "Vista",
+     1
+    ],
+    [
+     "92083",
+     "Vista",
+     1
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     1
+    ],
+    [
+     "91935",
+     "Jamul",
+     1
+    ],
+    [
+     "92029",
+     "Escondido",
+     1
+    ],
+    [
+     "92127",
+     "San Diego",
+     1
+    ],
+    [
+     "90282",
+     "Fallbrook",
+     1
+    ],
+    [
+     "91902",
+     "Bonita",
      1
     ],
     [
@@ -1682,37 +1400,127 @@
      1
     ],
     [
-     "92028",
-     "Fallbrook",
+     "92027",
+     "Escondido",
      1
     ]
    ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Smith Electrical Contractors Inc",
-     2
-    ]
-   ]
+   "median_value": 139037.46,
+   "valued": 29,
+   "builders": []
   },
-  "demolition": {
-   "cur": 6,
-   "prev": 4,
+  "batteries": {
+   "cur": 68,
+   "prev": 63,
    "weekly": [
-    1,
-    0,
-    0,
-    3,
-    2,
-    1,
-    2,
-    1
+    16,
+    6,
+    21,
+    20,
+    15,
+    14,
+    15,
+    24
    ],
    "areas": [
     [
-     "91977",
+     "92065",
+     "Ramona",
+     13
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     7
+    ],
+    [
+     "92082",
+     "Valley Center",
+     6
+    ],
+    [
+     "92021",
+     "El Cajon",
+     5
+    ],
+    [
+     "92019",
+     "El Cajon",
+     5
+    ],
+    [
+     "91902",
+     "Bonita",
+     5
+    ],
+    [
+     "92029",
+     "Elfin Forest",
+     3
+    ],
+    [
+     "92003",
+     "Bonsall",
+     3
+    ],
+    [
+     "92084",
+     "Vista",
+     2
+    ],
+    [
+     "92026",
+     "Escondido",
+     2
+    ],
+    [
+     "91941",
+     "La Mesa",
+     2
+    ],
+    [
+     "91978",
      "Spring Valley",
+     2
+    ],
+    [
+     "92040",
+     "Lakeside",
+     2
+    ],
+    [
+     "91905",
+     "Boulevard",
+     1
+    ],
+    [
+     "92086",
+     "Warner Springs",
+     1
+    ],
+    [
+     "92061",
+     "Pauma Valley",
+     1
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     1
+    ],
+    [
+     "92036",
+     "Julian",
+     1
+    ],
+    [
+     "91935",
+     "Jamul",
+     1
+    ],
+    [
+     "92020",
+     "El Cajon",
      1
     ],
     [
@@ -1721,8 +1529,128 @@
      1
     ],
     [
+     "92127",
+     "San Diego",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Sunrun",
+     15
+    ],
+    [
+     "Baker Home Energy",
+     8
+    ],
+    [
+     "Semper Solaris",
+     8
+    ],
+    [
+     "Aloha Solar Power And Electrical Services Inc",
+     5
+    ],
+    [
+     "Tesla Energy Operations Inc",
+     4
+    ],
+    [
+     "Solar Tech Energy Systems Inc",
+     3
+    ],
+    [
+     "Cosmic Solar Inc",
+     3
+    ],
+    [
+     "San Diego County Solar",
+     3
+    ],
+    [
+     "San Diego Solar Inc",
+     2
+    ],
+    [
+     "West Coast Heating Air Solar Plumbing",
+     2
+    ]
+   ]
+  },
+  "pools": {
+   "cur": 24,
+   "prev": 24,
+   "weekly": [
+    10,
+    6,
+    4,
+    4,
+    4,
+    11,
+    7,
+    2
+   ],
+   "areas": [
+    [
+     "91901",
+     "Alpine",
+     3
+    ],
+    [
+     "92021",
+     "El Cajon",
+     2
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     2
+    ],
+    [
+     "92127",
+     "San Diego",
+     2
+    ],
+    [
      "92069",
      "San Marcos",
+     2
+    ],
+    [
+     "92004",
+     "Borrego Springs",
+     2
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     2
+    ],
+    [
+     "92082",
+     "Valley Center",
+     2
+    ],
+    [
+     "91941",
+     "La Mesa",
+     1
+    ],
+    [
+     "92065",
+     "Ramona",
+     1
+    ],
+    [
+     "92027",
+     "Escondido",
+     1
+    ],
+    [
+     "92003",
+     "Bonsall",
      1
     ],
     [
@@ -1731,8 +1659,192 @@
      1
     ],
     [
+     "91906",
+     "Campo",
+     1
+    ],
+    [
+     "91931",
+     "Guatay",
+     1
+    ]
+   ],
+   "median_value": 47470.5,
+   "valued": 20,
+   "builders": [
+    [
+     "Cherry Pool Services Inc",
+     3
+    ],
+    [
+     "Sundancer Pools Inc",
+     3
+    ]
+   ]
+  },
+  "water-heaters": {
+   "cur": 29,
+   "prev": 34,
+   "weekly": [
+    6,
+    7,
+    7,
+    14,
+    7,
+    6,
+    6,
+    10
+   ],
+   "areas": [
+    [
+     "91977",
+     "Spring Valley",
+     4
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     3
+    ],
+    [
+     "92021",
+     "El Cajon",
+     3
+    ],
+    [
+     "91935",
+     "Jamul",
+     2
+    ],
+    [
+     "92082",
+     "Valley Center",
+     2
+    ],
+    [
+     "92019",
+     "El Cajon",
+     2
+    ],
+    [
+     "92069",
+     "San Marcos",
+     1
+    ],
+    [
+     "92004",
+     "Borrego Springs",
+     1
+    ],
+    [
+     "92127",
+     "San Diego",
+     1
+    ],
+    [
+     "92026",
+     "Escondido",
+     1
+    ],
+    [
+     "92065",
+     "Ramona",
+     1
+    ],
+    [
+     "91941",
+     "La Mesa",
+     1
+    ],
+    [
+     "91901",
+     "Alpine",
+     1
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     1
+    ],
+    [
+     "91978",
+     "Spring Valley",
+     1
+    ],
+    [
+     "92084",
+     "Vista",
+     1
+    ],
+    [
+     "92040",
+     "Lakeside",
+     1
+    ],
+    [
+     "91902",
+     "Bonita",
+     1
+    ],
+    [
+     "92027",
+     "Escondido",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "The White Glove Guys, Plumbing Drains Heating Air Conditioning",
+     9
+    ],
+    [
+     "Walter Anderson Plumbing LLC",
+     4
+    ],
+    [
+     "Greencat Inc",
+     3
+    ],
+    [
+     "Mauzy Cooling Heating Plumbing And Electrical",
+     2
+    ]
+   ]
+  },
+  "demolition": {
+   "cur": 5,
+   "prev": 6,
+   "weekly": [
+    0,
+    0,
+    4,
+    2,
+    3,
+    2,
+    0,
+    0
+   ],
+   "areas": [
+    [
      "92070",
      "Santa Ysabel",
+     1
+    ],
+    [
+     "92069",
+     "San Marcos",
+     1
+    ],
+    [
+     "92003",
+     "Bonsall",
+     1
+    ],
+    [
+     "91902",
+     "Bonita",
      1
     ],
     [

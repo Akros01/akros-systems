@@ -1,6 +1,6 @@
 {
  "metro": "sacramento",
- "built": "2026-11-17",
+ "built": "2026-11-24",
  "latest": "2026-10-25",
  "end": "2026-10-25",
  "start": "2026-09-28",
@@ -369,310 +369,6 @@
     ]
    ]
   },
-  "adus": {
-   "cur": 21,
-   "prev": 17,
-   "weekly": [
-    3,
-    3,
-    4,
-    7,
-    4,
-    7,
-    5,
-    5
-   ],
-   "areas": [
-    [
-     "95820",
-     "Fruitridge/Broadway",
-     5
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95838",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95818",
-     "Land Park",
-     3
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     2
-    ],
-    [
-     "95817",
-     "Fruitridge/Broadway",
-     2
-    ],
-    [
-     "95831",
-     "Pocket",
-     2
-    ],
-    [
-     "95816",
-     null,
-     1
-    ]
-   ],
-   "median_value": 50000.0,
-   "valued": 21,
-   "builders": []
-  },
-  "new-homes": {
-   "cur": 50,
-   "prev": 74,
-   "weekly": [
-    1,
-    33,
-    34,
-    6,
-    14,
-    12,
-    12,
-    12
-   ],
-   "areas": [
-    [
-     "95835",
-     "North Natomas",
-     22
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     4
-    ],
-    [
-     "95832",
-     "South Area",
-     4
-    ],
-    [
-     "95820",
-     "Fruitridge/Broadway",
-     3
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95818",
-     "Land Park",
-     3
-    ],
-    [
-     "95838",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95817",
-     "Fruitridge/Broadway",
-     2
-    ],
-    [
-     "95831",
-     "Pocket",
-     2
-    ],
-    [
-     "95816",
-     "Central City",
-     1
-    ],
-    [
-     "95822",
-     "South Area",
-     1
-    ],
-    [
-     "95834",
-     "North Natomas",
-     1
-    ],
-    [
-     "95826",
-     "East Sacramento",
-     1
-    ]
-   ],
-   "median_value": 370637.66,
-   "valued": 50,
-   "builders": [
-    [
-     "Lennar Homes Of California LLC",
-     9
-    ],
-    [
-     "Kb Home Sacramento Inc",
-     6
-    ],
-    [
-     "Meritage Homes Of California Inc",
-     5
-    ],
-    [
-     "Pulte Home Company LLC",
-     4
-    ],
-    [
-     "Tri Pointe Homes Holdings Inc",
-     3
-    ]
-   ]
-  },
-  "solar": {
-   "cur": 123,
-   "prev": 153,
-   "weekly": [
-    24,
-    20,
-    38,
-    71,
-    46,
-    29,
-    25,
-    23
-   ],
-   "areas": [
-    [
-     "95835",
-     "North Natomas",
-     23
-    ],
-    [
-     "95838",
-     null,
-     17
-    ],
-    [
-     "95831",
-     null,
-     14
-    ],
-    [
-     "95822",
-     "Land Park",
-     13
-    ],
-    [
-     "95834",
-     null,
-     10
-    ],
-    [
-     "95833",
-     null,
-     9
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     8
-    ],
-    [
-     "95832",
-     null,
-     6
-    ],
-    [
-     "95819",
-     null,
-     4
-    ],
-    [
-     "95820",
-     null,
-     4
-    ],
-    [
-     "95758",
-     null,
-     4
-    ],
-    [
-     "95816",
-     null,
-     3
-    ],
-    [
-     "95823",
-     "South Area",
-     3
-    ],
-    [
-     "95818",
-     "Central City",
-     2
-    ],
-    [
-     "95824",
-     null,
-     2
-    ],
-    [
-     "95826",
-     null,
-     1
-    ]
-   ],
-   "median_value": 28000.0,
-   "valued": 123,
-   "builders": [
-    [
-     "North Valley LLC",
-     14
-    ],
-    [
-     "Haven Energy Services Inc",
-     14
-    ],
-    [
-     "Ilum Solar",
-     13
-    ],
-    [
-     "Nanofy Of California LLC",
-     13
-    ],
-    [
-     "Es Solar LLC",
-     9
-    ],
-    [
-     "Superior Solar Inc",
-     6
-    ],
-    [
-     "Tesla Energy Operations Inc",
-     6
-    ],
-    [
-     "Axia Solar Corp",
-     5
-    ],
-    [
-     "Sameday Solar Inc",
-     4
-    ],
-    [
-     "Kin Home Electric LLC",
-     4
-    ]
-   ]
-  },
   "hvac": {
    "cur": 196,
    "prev": 192,
@@ -838,6 +534,146 @@
     ]
    ]
   },
+  "solar": {
+   "cur": 123,
+   "prev": 153,
+   "weekly": [
+    24,
+    20,
+    38,
+    71,
+    46,
+    29,
+    25,
+    23
+   ],
+   "areas": [
+    [
+     "95835",
+     "North Natomas",
+     23
+    ],
+    [
+     "95838",
+     null,
+     17
+    ],
+    [
+     "95831",
+     null,
+     14
+    ],
+    [
+     "95822",
+     "Land Park",
+     13
+    ],
+    [
+     "95834",
+     null,
+     10
+    ],
+    [
+     "95833",
+     null,
+     9
+    ],
+    [
+     "95815",
+     "North Sacramento",
+     8
+    ],
+    [
+     "95832",
+     null,
+     6
+    ],
+    [
+     "95819",
+     null,
+     4
+    ],
+    [
+     "95820",
+     null,
+     4
+    ],
+    [
+     "95758",
+     null,
+     4
+    ],
+    [
+     "95816",
+     null,
+     3
+    ],
+    [
+     "95823",
+     "South Area",
+     3
+    ],
+    [
+     "95818",
+     "Central City",
+     2
+    ],
+    [
+     "95824",
+     null,
+     2
+    ],
+    [
+     "95826",
+     null,
+     1
+    ]
+   ],
+   "median_value": 28000.0,
+   "valued": 123,
+   "builders": [
+    [
+     "North Valley LLC",
+     14
+    ],
+    [
+     "Haven Energy Services Inc",
+     14
+    ],
+    [
+     "Ilum Solar",
+     13
+    ],
+    [
+     "Nanofy Of California LLC",
+     13
+    ],
+    [
+     "Es Solar LLC",
+     9
+    ],
+    [
+     "Superior Solar Inc",
+     6
+    ],
+    [
+     "Tesla Energy Operations Inc",
+     6
+    ],
+    [
+     "Axia Solar Corp",
+     5
+    ],
+    [
+     "Sameday Solar Inc",
+     4
+    ],
+    [
+     "Kin Home Electric LLC",
+     4
+    ]
+   ]
+  },
   "roofing": {
    "cur": 234,
    "prev": 234,
@@ -993,6 +829,111 @@
     ]
    ]
   },
+  "new-homes": {
+   "cur": 50,
+   "prev": 74,
+   "weekly": [
+    1,
+    33,
+    34,
+    6,
+    14,
+    12,
+    12,
+    12
+   ],
+   "areas": [
+    [
+     "95835",
+     "North Natomas",
+     22
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     4
+    ],
+    [
+     "95832",
+     "South Area",
+     4
+    ],
+    [
+     "95820",
+     "Fruitridge/Broadway",
+     3
+    ],
+    [
+     "95815",
+     "North Sacramento",
+     3
+    ],
+    [
+     "95818",
+     "Land Park",
+     3
+    ],
+    [
+     "95838",
+     "North Sacramento",
+     3
+    ],
+    [
+     "95817",
+     "Fruitridge/Broadway",
+     2
+    ],
+    [
+     "95831",
+     "Pocket",
+     2
+    ],
+    [
+     "95816",
+     "Central City",
+     1
+    ],
+    [
+     "95822",
+     "South Area",
+     1
+    ],
+    [
+     "95834",
+     "North Natomas",
+     1
+    ],
+    [
+     "95826",
+     "East Sacramento",
+     1
+    ]
+   ],
+   "median_value": 370637.66,
+   "valued": 50,
+   "builders": [
+    [
+     "Lennar Homes Of California LLC",
+     9
+    ],
+    [
+     "Kb Home Sacramento Inc",
+     6
+    ],
+    [
+     "Meritage Homes Of California Inc",
+     5
+    ],
+    [
+     "Pulte Home Company LLC",
+     4
+    ],
+    [
+     "Tri Pointe Homes Holdings Inc",
+     3
+    ]
+   ]
+  },
   "pools": {
    "cur": 18,
    "prev": 13,
@@ -1069,6 +1010,65 @@
      2
     ]
    ]
+  },
+  "adus": {
+   "cur": 21,
+   "prev": 17,
+   "weekly": [
+    3,
+    3,
+    4,
+    7,
+    4,
+    7,
+    5,
+    5
+   ],
+   "areas": [
+    [
+     "95820",
+     "Fruitridge/Broadway",
+     5
+    ],
+    [
+     "95815",
+     "North Sacramento",
+     3
+    ],
+    [
+     "95838",
+     "North Sacramento",
+     3
+    ],
+    [
+     "95818",
+     "Land Park",
+     3
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     2
+    ],
+    [
+     "95817",
+     "Fruitridge/Broadway",
+     2
+    ],
+    [
+     "95831",
+     "Pocket",
+     2
+    ],
+    [
+     "95816",
+     null,
+     1
+    ]
+   ],
+   "median_value": 50000.0,
+   "valued": 21,
+   "builders": []
   },
   "demolition": {
    "cur": 4,

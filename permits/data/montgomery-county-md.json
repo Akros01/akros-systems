@@ -1,121 +1,126 @@
 {
  "metro": "montgomery-county-md",
- "built": "2026-11-17",
- "latest": "2026-10-28",
- "end": "2026-10-28",
- "start": "2026-10-01",
+ "built": "2026-11-24",
+ "latest": "2026-11-20",
+ "end": "2026-11-20",
+ "start": "2026-10-24",
  "weeks": [
   [
-   "2026-09-03",
-   "2026-09-09"
+   "2026-09-26",
+   "2026-10-02"
   ],
   [
-   "2026-09-10",
-   "2026-09-16"
+   "2026-10-03",
+   "2026-10-09"
   ],
   [
-   "2026-09-17",
-   "2026-09-23"
+   "2026-10-10",
+   "2026-10-16"
   ],
   [
-   "2026-09-24",
-   "2026-09-30"
+   "2026-10-17",
+   "2026-10-23"
   ],
   [
-   "2026-10-01",
-   "2026-10-07"
+   "2026-10-24",
+   "2026-10-30"
   ],
   [
-   "2026-10-08",
-   "2026-10-14"
+   "2026-10-31",
+   "2026-11-06"
   ],
   [
-   "2026-10-15",
-   "2026-10-21"
+   "2026-11-07",
+   "2026-11-13"
   ],
   [
-   "2026-10-22",
-   "2026-10-28"
+   "2026-11-14",
+   "2026-11-20"
   ]
  ],
  "total": {
-  "cur": 396,
-  "prev": 449,
+  "cur": 430,
+  "prev": 435,
   "weekly": [
-   95,
-   123,
-   91,
-   140,
+   144,
+   88,
+   107,
+   96,
    100,
-   80,
-   114,
-   102
+   111,
+   95,
+   124
   ],
   "areas": [
    [
     "20854",
     "Potomac",
-    30
-   ],
-   [
-    "20902",
-    "Silver Spring",
-    20
-   ],
-   [
-    "20906",
-    "Silver Spring",
-    20
-   ],
-   [
-    "20910",
-    "Silver Spring",
-    20
+    31
    ],
    [
     "20817",
     "Bethesda",
+    27
+   ],
+   [
+    "20904",
+    "Silver Spring",
+    24
+   ],
+   [
+    "20816",
+    "Bethesda",
+    23
+   ],
+   [
+    "20902",
+    "Silver Spring",
+    22
+   ],
+   [
+    "20906",
+    "Silver Spring",
+    22
+   ],
+   [
+    "20895",
+    "Kensington",
     19
    ],
    [
     "20901",
     "Silver Spring",
-    18
+    19
    ],
    [
-    "20904",
-    "Silver Spring",
-    18
+    "20874",
+    "Germantown",
+    17
    ],
    [
     "20878",
     "Gaithersburg",
-    16
-   ],
-   [
-    "20895",
-    "Kensington",
-    13
-   ],
-   [
-    "20853",
-    "Rockville",
-    13
-   ],
-   [
-    "20832",
-    "Olney",
-    13
+    17
    ],
    [
     "20882",
     "Gaithersburg",
-    12
+    16
    ],
    [
-    "20816",
-    "Bethesda",
-    12
+    "20910",
+    "Silver Spring",
+    16
+   ],
+   [
+    "20815",
+    "Chevy Chase",
+    15
+   ],
+   [
+    "20853",
+    "Rockville",
+    15
    ],
    [
     "20905",
@@ -128,78 +133,53 @@
     12
    ],
    [
-    "20852",
-    "Rockville",
-    11
-   ],
-   [
-    "20874",
-    "Germantown",
-    11
-   ],
-   [
-    "20815",
-    "Chevy Chase",
-    11
-   ],
-   [
-    "20855",
-    "Rockville",
-    10
-   ],
-   [
-    "20833",
-    "Brookeville",
-    10
-   ],
-   [
-    "20872",
-    "Damascus",
-    9
-   ],
-   [
-    "20837",
-    "Poolesville",
-    8
-   ],
-   [
     "20841",
     "Boyds",
-    8
-   ],
-   [
-    "20886",
-    "Montgomery Village",
-    8
-   ],
-   [
-    "20876",
-    "Germantown",
-    7
+    12
    ],
    [
     "20912",
     "Takoma Park",
-    7
-   ],
-   [
-    "20877",
-    "Gaithersburg",
-    6
-   ],
-   [
-    "20850",
-    "Rockville",
-    6
+    11
    ],
    [
     "20814",
     "Bethesda",
-    6
+    11
    ],
    [
-    "20866",
-    "Burtonsville",
+    "20876",
+    "Germantown",
+    10
+   ],
+   [
+    "20850",
+    "Rockville",
+    8
+   ],
+   [
+    "20879",
+    "Gaithersburg",
+    8
+   ],
+   [
+    "20855",
+    "Rockville",
+    8
+   ],
+   [
+    "20872",
+    "Damascus",
+    7
+   ],
+   [
+    "20832",
+    "Olney",
+    7
+   ],
+   [
+    "20886",
+    "Montgomery Village",
     6
    ],
    [
@@ -208,18 +188,38 @@
     6
    ],
    [
-    "20879",
-    "Gaithersburg",
+    "20833",
+    "Brookeville",
     5
    ],
    [
-    "20860",
-    "Sandy Spring",
+    "20837",
+    "Poolesville",
+    4
+   ],
+   [
+    "20866",
+    "Burtonsville",
+    4
+   ],
+   [
+    "20852",
+    "Rockville",
     3
    ],
    [
-    "20880",
-    "Washington Grove",
+    "20877",
+    "Gaithersburg",
+    2
+   ],
+   [
+    "20896",
+    "Garrett Park",
+    2
+   ],
+   [
+    "20818",
+    "Cabin John",
     2
    ],
    [
@@ -228,23 +228,18 @@
     2
    ],
    [
-    "20842",
-    "Dickerson",
-    1
-   ],
-   [
-    "20896",
-    "Garrett Park",
-    1
-   ],
-   [
     "20868",
     "Spencerville",
     1
    ],
    [
-    "20818",
-    "Cabin John",
+    "20862",
+    "Brinklow",
+    1
+   ],
+   [
+    "20880",
+    "Washington Grove",
     1
    ]
   ],
@@ -253,24 +248,277 @@
   "builders": []
  },
  "cats": {
-  "additions-remodels": {
-   "cur": 114,
-   "prev": 134,
+  "solar": {
+   "cur": 154,
+   "prev": 166,
    "weekly": [
-    33,
-    38,
-    26,
-    37,
-    29,
-    22,
+    57,
     30,
-    33
+    48,
+    31,
+    34,
+    41,
+    39,
+    40
    ],
    "areas": [
     [
+     "20904",
+     "Silver Spring",
+     15
+    ],
+    [
+     "20906",
+     "Silver Spring",
+     10
+    ],
+    [
+     "20874",
+     "Germantown",
+     10
+    ],
+    [
      "20854",
      "Potomac",
+     9
+    ],
+    [
+     "20902",
+     "Silver Spring",
+     8
+    ],
+    [
+     "20816",
+     "Bethesda",
+     7
+    ],
+    [
+     "20895",
+     "Kensington",
+     6
+    ],
+    [
+     "20814",
+     "Bethesda",
+     6
+    ],
+    [
+     "20871",
+     "Clarksburg",
+     6
+    ],
+    [
+     "20872",
+     "Damascus",
+     5
+    ],
+    [
+     "20878",
+     "Gaithersburg",
+     5
+    ],
+    [
+     "20882",
+     "Gaithersburg",
+     5
+    ],
+    [
+     "20841",
+     "Boyds",
+     5
+    ],
+    [
+     "20855",
+     "Rockville",
+     5
+    ],
+    [
+     "20905",
+     "Silver Spring",
+     5
+    ],
+    [
+     "20876",
+     "Germantown",
+     5
+    ],
+    [
+     "20901",
+     "Silver Spring",
+     4
+    ],
+    [
+     "20853",
+     "Rockville",
+     4
+    ],
+    [
+     "20833",
+     "Brookeville",
+     3
+    ],
+    [
+     "20910",
+     "Silver Spring",
+     3
+    ],
+    [
+     "20886",
+     "Montgomery Village",
+     3
+    ],
+    [
+     "20850",
+     "Rockville",
+     3
+    ],
+    [
+     "20837",
+     "Poolesville",
+     3
+    ],
+    [
+     "20879",
+     "Gaithersburg",
+     3
+    ],
+    [
+     "20912",
+     "Takoma Park",
+     2
+    ],
+    [
+     "20903",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20832",
+     "Olney",
+     2
+    ],
+    [
+     "20815",
+     "Chevy Chase",
+     2
+    ],
+    [
+     "20866",
+     "Burtonsville",
+     2
+    ],
+    [
+     "20818",
+     "Cabin John",
+     1
+    ],
+    [
+     "20877",
+     "Gaithersburg",
+     1
+    ],
+    [
+     "20817",
+     "Bethesda",
+     1
+    ],
+    [
+     "20861",
+     "Ashton",
+     1
+    ],
+    [
+     "20880",
+     "Washington Grove",
+     1
+    ],
+    [
+     "20852",
+     "Rockville",
+     1
+    ]
+   ],
+   "median_value": 29956.5,
+   "valued": 154,
+   "builders": []
+  },
+  "new-homes": {
+   "cur": 13,
+   "prev": 10,
+   "weekly": [
+    2,
+    4,
+    1,
+    3,
+    2,
+    2,
+    1,
+    8
+   ],
+   "areas": [
+    [
+     "20895",
+     "Kensington",
+     3
+    ],
+    [
+     "20814",
+     "Bethesda",
+     3
+    ],
+    [
+     "20816",
+     "Bethesda",
+     2
+    ],
+    [
+     "20817",
+     "Bethesda",
+     2
+    ],
+    [
+     "20874",
+     "Germantown",
+     1
+    ],
+    [
+     "20912",
+     "Takoma Park",
+     1
+    ],
+    [
+     "20871",
+     "Clarksburg",
+     1
+    ]
+   ],
+   "median_value": 500000.0,
+   "valued": 13,
+   "builders": []
+  },
+  "additions-remodels": {
+   "cur": 131,
+   "prev": 121,
+   "weekly": [
+    38,
+    25,
+    26,
+    32,
+    33,
+    30,
+    28,
+    40
+   ],
+   "areas": [
+    [
+     "20817",
+     "Bethesda",
      14
+    ],
+    [
+     "20854",
+     "Potomac",
+     13
     ],
     [
      "20910",
@@ -278,117 +526,97 @@
      10
     ],
     [
-     "20817",
-     "Bethesda",
+     "20901",
+     "Silver Spring",
      10
-    ],
-    [
-     "20878",
-     "Gaithersburg",
-     7
     ],
     [
      "20816",
      "Bethesda",
-     6
+     9
     ],
     [
-     "20901",
+     "20906",
      "Silver Spring",
-     5
-    ],
-    [
-     "20852",
-     "Rockville",
-     5
+     8
     ],
     [
      "20902",
+     "Silver Spring",
+     7
+    ],
+    [
+     "20895",
+     "Kensington",
+     7
+    ],
+    [
+     "20878",
+     "Gaithersburg",
+     6
+    ],
+    [
+     "20905",
      "Silver Spring",
      5
     ],
     [
      "20815",
      "Chevy Chase",
-     4
-    ],
-    [
-     "20832",
-     "Olney",
-     4
-    ],
-    [
-     "20895",
-     "Kensington",
-     4
-    ],
-    [
-     "20855",
-     "Rockville",
-     4
-    ],
-    [
-     "20876",
-     "Germantown",
-     3
-    ],
-    [
-     "20906",
-     "Silver Spring",
-     3
+     5
     ],
     [
      "20853",
      "Rockville",
-     3
+     5
     ],
     [
-     "20904",
-     "Silver Spring",
-     3
+     "20841",
+     "Boyds",
+     5
     ],
     [
      "20912",
      "Takoma Park",
-     3
-    ],
-    [
-     "20877",
-     "Gaithersburg",
-     2
+     4
     ],
     [
      "20879",
      "Gaithersburg",
+     3
+    ],
+    [
+     "20876",
+     "Germantown",
      2
     ],
     [
-     "20880",
-     "Washington Grove",
+     "20871",
+     "Clarksburg",
      2
     ],
     [
-     "20842",
-     "Dickerson",
-     1
-    ],
-    [
-     "20905",
-     "Silver Spring",
-     1
-    ],
-    [
-     "20866",
-     "Burtonsville",
-     1
+     "20852",
+     "Rockville",
+     2
     ],
     [
      "20896",
      "Garrett Park",
+     2
+    ],
+    [
+     "20903",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20886",
+     "Montgomery Village",
      1
     ],
     [
-     "20882",
+     "20877",
      "Gaithersburg",
      1
     ],
@@ -398,103 +626,166 @@
      1
     ],
     [
-     "20814",
-     "Bethesda",
-     1
-    ],
-    [
      "20874",
      "Germantown",
      1
     ],
     [
-     "20886",
-     "Montgomery Village",
-     1
-    ],
-    [
-     "20833",
-     "Olney",
-     1
-    ],
-    [
-     "20872",
-     "Damascus",
-     1
-    ],
-    [
-     "20871",
-     "Clarksburg",
-     1
-    ],
-    [
-     "20837",
-     "Poolesville",
-     1
-    ]
-   ],
-   "median_value": 43970.0,
-   "valued": 114,
-   "builders": []
-  },
-  "solar": {
-   "cur": 148,
-   "prev": 152,
-   "weekly": [
-    31,
-    38,
-    33,
-    50,
-    33,
-    30,
-    51,
-    34
-   ],
-   "areas": [
-    [
-     "20906",
-     "Silver Spring",
-     9
-    ],
-    [
-     "20902",
-     "Silver Spring",
-     8
-    ],
-    [
-     "20901",
-     "Silver Spring",
-     8
-    ],
-    [
-     "20886",
-     "Montgomery Village",
-     7
-    ],
-    [
-     "20905",
-     "Silver Spring",
-     7
-    ],
-    [
      "20832",
      "Olney",
-     7
+     1
     ],
     [
-     "20841",
-     "Boyds",
-     7
+     "20866",
+     "Burtonsville",
+     1
     ],
     [
      "20833",
      "Brookeville",
-     6
+     1
     ],
     [
-     "20853",
+     "20862",
+     "Brinklow",
+     1
+    ],
+    [
+     "20855",
      "Rockville",
-     6
+     1
+    ]
+   ],
+   "median_value": 57500.0,
+   "valued": 130,
+   "builders": []
+  },
+  "pools": {
+   "cur": 15,
+   "prev": 12,
+   "weekly": [
+    7,
+    2,
+    2,
+    1,
+    3,
+    4,
+    0,
+    8
+   ],
+   "areas": [
+    [
+     "20882",
+     "Gaithersburg",
+     5
+    ],
+    [
+     "20854",
+     "Potomac",
+     3
+    ],
+    [
+     "20832",
+     "Olney",
+     2
+    ],
+    [
+     "20817",
+     "Bethesda",
+     2
+    ],
+    [
+     "20815",
+     "Chevy Chase",
+     1
+    ],
+    [
+     "20895",
+     "Kensington",
+     1
+    ],
+    [
+     "20906",
+     "Silver Spring",
+     1
+    ]
+   ],
+   "median_value": 95000.0,
+   "valued": 15,
+   "builders": []
+  },
+  "adus": {
+   "cur": 9,
+   "prev": 16,
+   "weekly": [
+    5,
+    4,
+    3,
+    4,
+    2,
+    0,
+    5,
+    2
+   ],
+   "areas": [
+    [
+     "20817",
+     "Bethesda",
+     3
+    ],
+    [
+     "20912",
+     "Takoma Park",
+     1
+    ],
+    [
+     "20816",
+     "Bethesda",
+     1
+    ],
+    [
+     "20904",
+     "Silver Spring",
+     1
+    ],
+    [
+     "20901",
+     "Silver Spring",
+     1
+    ],
+    [
+     "20878",
+     "Gaithersburg",
+     1
+    ],
+    [
+     "20902",
+     "Silver Spring",
+     1
+    ]
+   ],
+   "median_value": 20000.0,
+   "valued": 9,
+   "builders": []
+  },
+  "fences-patios": {
+   "cur": 92,
+   "prev": 88,
+   "weekly": [
+    28,
+    18,
+    25,
+    17,
+    25,
+    25,
+    20,
+    22
+   ],
+   "areas": [
+    [
+     "20815",
+     "Chevy Chase",
+     7
     ],
     [
      "20904",
@@ -502,63 +793,43 @@
      6
     ],
     [
-     "20874",
-     "Germantown",
+     "20882",
+     "Gaithersburg",
+     6
+    ],
+    [
+     "20902",
+     "Silver Spring",
      5
     ],
     [
-     "20855",
+     "20850",
      "Rockville",
      5
     ],
     [
-     "20878",
-     "Gaithersburg",
+     "20853",
+     "Rockville",
      5
     ],
     [
      "20854",
      "Potomac",
-     5
+     4
     ],
     [
-     "20871",
-     "Clarksburg",
-     5
+     "20878",
+     "Gaithersburg",
+     4
     ],
     [
-     "20895",
-     "Kensington",
+     "20816",
+     "Bethesda",
      4
     ],
     [
      "20910",
      "Silver Spring",
-     4
-    ],
-    [
-     "20850",
-     "Rockville",
-     4
-    ],
-    [
-     "20903",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20837",
-     "Poolesville",
-     4
-    ],
-    [
-     "20882",
-     "Gaithersburg",
-     3
-    ],
-    [
-     "20912",
-     "Takoma Park",
      3
     ],
     [
@@ -567,8 +838,13 @@
      3
     ],
     [
-     "20860",
-     "Sandy Spring",
+     "20874",
+     "Germantown",
+     3
+    ],
+    [
+     "20871",
+     "Clarksburg",
      3
     ],
     [
@@ -577,23 +853,53 @@
      3
     ],
     [
-     "20872",
-     "Damascus",
+     "20906",
+     "Silver Spring",
      3
     ],
     [
-     "20852",
-     "Rockville",
+     "20814",
+     "Bethesda",
      2
     ],
     [
-     "20866",
-     "Burtonsville",
+     "20912",
+     "Takoma Park",
      2
     ],
     [
-     "20877",
-     "Gaithersburg",
+     "20886",
+     "Montgomery Village",
+     2
+    ],
+    [
+     "20832",
+     "Olney",
+     2
+    ],
+    [
+     "20872",
+     "Damascus",
+     2
+    ],
+    [
+     "20901",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20903",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20905",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20841",
+     "Boyds",
      2
     ],
     [
@@ -602,231 +908,13 @@
      2
     ],
     [
-     "20814",
-     "Bethesda",
-     2
-    ],
-    [
-     "20816",
-     "Bethesda",
-     2
-    ],
-    [
-     "20815",
-     "Chevy Chase",
-     1
-    ],
-    [
-     "20861",
-     "Ashton",
-     1
-    ]
-   ],
-   "median_value": 29020.0,
-   "valued": 148,
-   "builders": []
-  },
-  "new-homes": {
-   "cur": 11,
-   "prev": 15,
-   "weekly": [
-    3,
-    5,
-    5,
-    2,
-    3,
-    2,
-    1,
-    5
-   ],
-   "areas": [
-    [
-     "20854",
-     "Potomac",
-     2
-    ],
-    [
-     "20814",
-     "Bethesda",
-     2
-    ],
-    [
-     "20895",
-     "Kensington",
-     2
-    ],
-    [
      "20837",
      "Poolesville",
      1
-    ],
-    [
-     "20815",
-     "Chevy Chase",
-     1
-    ],
-    [
-     "20850",
-     "Rockville",
-     1
-    ],
-    [
-     "20816",
-     "Bethesda",
-     1
-    ],
-    [
-     "20817",
-     "Bethesda",
-     1
-    ]
-   ],
-   "median_value": 650000.0,
-   "valued": 11,
-   "builders": []
-  },
-  "fences-patios": {
-   "cur": 82,
-   "prev": 97,
-   "weekly": [
-    19,
-    31,
-    16,
-    31,
-    22,
-    16,
-    23,
-    21
-   ],
-   "areas": [
-    [
-     "20854",
-     "Potomac",
-     7
-    ],
-    [
-     "20882",
-     "Gaithersburg",
-     6
-    ],
-    [
-     "20871",
-     "Clarksburg",
-     5
-    ],
-    [
-     "20910",
-     "Silver Spring",
-     5
-    ],
-    [
-     "20906",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20902",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20904",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20901",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20905",
-     "Silver Spring",
-     4
-    ],
-    [
-     "20878",
-     "Gaithersburg",
-     4
-    ],
-    [
-     "20852",
-     "Rockville",
-     4
-    ],
-    [
-     "20853",
-     "Rockville",
-     3
-    ],
-    [
-     "20877",
-     "Gaithersburg",
-     2
-    ],
-    [
-     "20874",
-     "Germantown",
-     2
-    ],
-    [
-     "20815",
-     "Chevy Chase",
-     2
-    ],
-    [
-     "20895",
-     "Kensington",
-     2
-    ],
-    [
-     "20872",
-     "Damascus",
-     2
     ],
     [
      "20833",
      "Brookeville",
-     2
-    ],
-    [
-     "20817",
-     "Bethesda",
-     2
-    ],
-    [
-     "20903",
-     "Silver Spring",
-     2
-    ],
-    [
-     "20866",
-     "Burtonsville",
-     2
-    ],
-    [
-     "20832",
-     "Olney",
-     2
-    ],
-    [
-     "20837",
-     "Poolesville",
-     1
-    ],
-    [
-     "20876",
-     "Germantown",
-     1
-    ],
-    [
-     "20841",
-     "Boyds",
-     1
-    ],
-    [
-     "20850",
-     "Rockville",
      1
     ],
     [
@@ -840,131 +928,8 @@
      1
     ],
     [
-     "20879",
-     "Gaithersburg",
-     1
-    ],
-    [
-     "20816",
-     "Bethesda",
-     1
-    ]
-   ],
-   "median_value": 24475.0,
-   "valued": 82,
-   "builders": []
-  },
-  "pools": {
-   "cur": 9,
-   "prev": 12,
-   "weekly": [
-    2,
-    1,
-    1,
-    8,
-    4,
-    3,
-    1,
-    1
-   ],
-   "areas": [
-    [
-     "20815",
-     "Chevy Chase",
-     2
-    ],
-    [
-     "20817",
-     "Bethesda",
-     2
-    ],
-    [
-     "20882",
-     "Gaithersburg",
-     1
-    ],
-    [
-     "20854",
-     "Potomac",
-     1
-    ],
-    [
-     "20872",
-     "Damascus",
-     1
-    ],
-    [
      "20861",
      "Ashton",
-     1
-    ],
-    [
-     "20814",
-     "Bethesda",
-     1
-    ]
-   ],
-   "median_value": 95000.0,
-   "valued": 9,
-   "builders": []
-  },
-  "adus": {
-   "cur": 14,
-   "prev": 15,
-   "weekly": [
-    1,
-    6,
-    4,
-    4,
-    4,
-    5,
-    3,
-    2
-   ],
-   "areas": [
-    [
-     "20904",
-     "Silver Spring",
-     3
-    ],
-    [
-     "20874",
-     "Germantown",
-     2
-    ],
-    [
-     "20854",
-     "Potomac",
-     1
-    ],
-    [
-     "20882",
-     "Gaithersburg",
-     1
-    ],
-    [
-     "20816",
-     "Bethesda",
-     1
-    ],
-    [
-     "20910",
-     "Silver Spring",
-     1
-    ],
-    [
-     "20901",
-     "Silver Spring",
-     1
-    ],
-    [
-     "20912",
-     "Takoma Park",
-     1
-    ],
-    [
-     "20837",
-     "Poolesville",
      1
     ],
     [
@@ -973,66 +938,75 @@
      1
     ],
     [
-     "20871",
-     "Clarksburg",
+     "20895",
+     "Kensington",
      1
     ]
    ],
-   "median_value": 63000.0,
-   "valued": 14,
+   "median_value": 21148.5,
+   "valued": 92,
    "builders": []
   },
   "windows-doors": {
-   "cur": 5,
+   "cur": 1,
    "prev": 7,
    "weekly": [
-    4,
-    0,
-    1,
-    2,
-    1,
-    0,
     3,
+    0,
+    1,
+    3,
+    0,
+    0,
+    0,
     1
    ],
    "areas": [
     [
      "20902",
      "Silver Spring",
-     2
-    ],
-    [
-     "20816",
-     "Bethesda",
-     1
-    ],
-    [
-     "20904",
-     "Silver Spring",
-     1
-    ],
-    [
-     "20815",
-     "Chevy Chase",
      1
     ]
    ],
    "median_value": null,
-   "valued": 5,
+   "valued": 1,
    "builders": []
   },
   "demolition": {
-   "cur": 3,
-   "prev": 3,
+   "cur": 1,
+   "prev": 5,
    "weekly": [
-    0,
-    0,
-    1,
     2,
     0,
     0,
+    3,
     0,
-    3
+    0,
+    0,
+    1
+   ],
+   "areas": [
+    [
+     "20817",
+     "Bethesda",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 1,
+   "builders": []
+  },
+  "foundation": {
+   "cur": 4,
+   "prev": 2,
+   "weekly": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    4,
+    0,
+    0
    ],
    "areas": [
     [
@@ -1041,62 +1015,48 @@
      1
     ],
     [
-     "20906",
+     "20854",
+     "Potomac",
+     1
+    ],
+    [
+     "20901",
      "Silver Spring",
      1
     ],
     [
-     "20874",
-     "Germantown",
+     "20878",
+     "Gaithersburg",
      1
     ]
    ],
    "median_value": null,
-   "valued": 3,
-   "builders": []
-  },
-  "foundation": {
-   "cur": 2,
-   "prev": 5,
-   "weekly": [
-    1,
-    1,
-    3,
-    0,
-    1,
-    0,
-    0,
-    1
-   ],
-   "areas": [
-    [
-     "20872",
-     "Damascus",
-     2
-    ]
-   ],
-   "median_value": null,
-   "valued": 2,
+   "valued": 4,
    "builders": []
   },
   "roofing": {
    "cur": 5,
-   "prev": 2,
+   "prev": 5,
    "weekly": [
-    0,
-    1,
-    0,
-    1,
-    1,
     1,
     2,
+    1,
+    1,
+    1,
+    3,
+    0,
     1
    ],
    "areas": [
     [
-     "20906",
-     "Silver Spring",
-     2
+     "20874",
+     "Germantown",
+     1
+    ],
+    [
+     "20855",
+     "Rockville",
+     1
     ],
     [
      "20895",
@@ -1104,13 +1064,13 @@
      1
     ],
     [
-     "20902",
-     "Silver Spring",
+     "20854",
+     "Potomac",
      1
     ],
     [
-     "20904",
-     "Silver Spring",
+     "20853",
+     "Rockville",
      1
     ]
    ],
@@ -1119,35 +1079,45 @@
    "builders": []
   },
   "hvac": {
-   "cur": 1,
-   "prev": 5,
-   "weekly": [
-    1,
-    1,
-    1,
-    2,
-    1,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    [
-     "20853",
-     "Rockville",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 1,
-   "builders": []
-  },
-  "insulation": {
-   "cur": 0,
+   "cur": 4,
    "prev": 1,
    "weekly": [
     0,
     1,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1
+   ],
+   "areas": [
+    [
+     "20904",
+     "Silver Spring",
+     2
+    ],
+    [
+     "20874",
+     "Germantown",
+     1
+    ],
+    [
+     "20901",
+     "Silver Spring",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 4,
+   "builders": []
+  },
+  "insulation": {
+   "cur": 0,
+   "prev": 0,
+   "weekly": [
+    0,
+    0,
     0,
     0,
     0,
@@ -1162,12 +1132,12 @@
   },
   "siding": {
    "cur": 0,
-   "prev": 1,
+   "prev": 0,
    "weekly": [
     0,
     0,
     0,
-    1,
+    0,
     0,
     0,
     0,
@@ -1179,32 +1149,27 @@
    "builders": []
   },
   "batteries": {
-   "cur": 2,
-   "prev": 0,
+   "cur": 1,
+   "prev": 2,
    "weekly": [
     0,
+    2,
     0,
     0,
     0,
-    1,
     1,
     0,
     0
    ],
    "areas": [
     [
-     "20906",
-     "Silver Spring",
-     1
-    ],
-    [
-     "20833",
-     "Brookeville",
+     "20912",
+     "Takoma Park",
      1
     ]
    ],
    "median_value": null,
-   "valued": 2,
+   "valued": 1,
    "builders": []
   }
  }

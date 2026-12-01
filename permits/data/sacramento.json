@@ -1,6 +1,6 @@
 {
  "metro": "sacramento",
- "built": "2026-11-24",
+ "built": "2026-12-01",
  "latest": "2026-10-25",
  "end": "2026-10-25",
  "start": "2026-09-28",
@@ -40,9 +40,9 @@
  ],
  "total": {
   "cur": 777,
-  "prev": 789,
+  "prev": 752,
   "weekly": [
-   136,
+   99,
    202,
    224,
    227,
@@ -209,11 +209,166 @@
   ]
  },
  "cats": {
+  "roofing": {
+   "cur": 234,
+   "prev": 220,
+   "weekly": [
+    36,
+    65,
+    56,
+    63,
+    49,
+    64,
+    59,
+    62
+   ],
+   "areas": [
+    [
+     "95822",
+     null,
+     33
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     31
+    ],
+    [
+     "95831",
+     "Pocket",
+     29
+    ],
+    [
+     "95820",
+     null,
+     23
+    ],
+    [
+     "95818",
+     "Central City",
+     22
+    ],
+    [
+     "95823",
+     "South Area",
+     15
+    ],
+    [
+     "95816",
+     null,
+     13
+    ],
+    [
+     "95833",
+     null,
+     13
+    ],
+    [
+     "95817",
+     null,
+     12
+    ],
+    [
+     "95824",
+     "Fruitridge/Broadway",
+     8
+    ],
+    [
+     "95826",
+     null,
+     7
+    ],
+    [
+     "95815",
+     null,
+     7
+    ],
+    [
+     "95838",
+     "North Sacramento",
+     7
+    ],
+    [
+     "95828",
+     null,
+     6
+    ],
+    [
+     "95814",
+     null,
+     3
+    ],
+    [
+     "95834",
+     null,
+     2
+    ],
+    [
+     "95825",
+     null,
+     1
+    ],
+    [
+     "95811",
+     null,
+     1
+    ],
+    [
+     "95832",
+     null,
+     1
+    ]
+   ],
+   "median_value": 15947.5,
+   "valued": 232,
+   "builders": [
+    [
+     "Evergold Construction",
+     9
+    ],
+    [
+     "Straight Line Roofing & Construction LLC",
+     8
+    ],
+    [
+     "Alex Perez Roofing Inc",
+     7
+    ],
+    [
+     "Sacramento Roofing Services LLC",
+     7
+    ],
+    [
+     "American Cool Construction Inc",
+     6
+    ],
+    [
+     "Bob Jahn's Roofing Inc",
+     6
+    ],
+    [
+     "Cobex Construction Group",
+     5
+    ],
+    [
+     "Smith Roofing",
+     5
+    ],
+    [
+     "Sacramento Roofing Inc",
+     4
+    ],
+    [
+     "Harlan Quality Roofing Inc",
+     4
+    ]
+   ]
+  },
   "additions-remodels": {
    "cur": 130,
-   "prev": 103,
+   "prev": 102,
    "weekly": [
-    20,
+    19,
     30,
     28,
     25,
@@ -371,9 +526,9 @@
   },
   "hvac": {
    "cur": 196,
-   "prev": 192,
+   "prev": 179,
    "weekly": [
-    35,
+    22,
     49,
     55,
     53,
@@ -536,9 +691,9 @@
   },
   "solar": {
    "cur": 123,
-   "prev": 153,
+   "prev": 148,
    "weekly": [
-    24,
+    19,
     20,
     38,
     71,
@@ -674,166 +829,181 @@
     ]
    ]
   },
-  "roofing": {
-   "cur": 234,
-   "prev": 234,
+  "adus": {
+   "cur": 21,
+   "prev": 15,
    "weekly": [
-    50,
-    65,
-    56,
-    63,
-    49,
-    64,
-    59,
-    62
+    1,
+    3,
+    4,
+    7,
+    4,
+    7,
+    5,
+    5
    ],
    "areas": [
     [
-     "95822",
-     null,
-     33
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     31
-    ],
-    [
-     "95831",
-     "Pocket",
-     29
-    ],
-    [
      "95820",
-     null,
-     23
-    ],
-    [
-     "95818",
-     "Central City",
-     22
-    ],
-    [
-     "95823",
-     "South Area",
-     15
-    ],
-    [
-     "95816",
-     null,
-     13
-    ],
-    [
-     "95833",
-     null,
-     13
-    ],
-    [
-     "95817",
-     null,
-     12
-    ],
-    [
-     "95824",
      "Fruitridge/Broadway",
-     8
-    ],
-    [
-     "95826",
-     null,
-     7
+     5
     ],
     [
      "95815",
-     null,
-     7
+     "North Sacramento",
+     3
     ],
     [
      "95838",
      "North Sacramento",
-     7
-    ],
-    [
-     "95828",
-     null,
-     6
-    ],
-    [
-     "95814",
-     null,
      3
     ],
     [
-     "95834",
-     null,
+     "95818",
+     "Land Park",
+     3
+    ],
+    [
+     "95819",
+     "East Sacramento",
      2
     ],
     [
-     "95825",
-     null,
-     1
+     "95817",
+     "Fruitridge/Broadway",
+     2
     ],
     [
-     "95811",
-     null,
-     1
+     "95831",
+     "Pocket",
+     2
     ],
     [
-     "95832",
+     "95816",
      null,
      1
     ]
    ],
-   "median_value": 15947.5,
-   "valued": 232,
+   "median_value": 50000.0,
+   "valued": 21,
+   "builders": []
+  },
+  "pools": {
+   "cur": 18,
+   "prev": 12,
+   "weekly": [
+    1,
+    1,
+    9,
+    1,
+    3,
+    6,
+    3,
+    6
+   ],
+   "areas": [
+    [
+     "95831",
+     "Pocket",
+     5
+    ],
+    [
+     "95835",
+     "North Natomas",
+     4
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     2
+    ],
+    [
+     "95833",
+     "South Natomas",
+     2
+    ],
+    [
+     "95823",
+     "South Area",
+     1
+    ],
+    [
+     "95818",
+     "Land Park",
+     1
+    ],
+    [
+     "95758",
+     "South Area",
+     1
+    ],
+    [
+     "95815",
+     "North Sacramento",
+     1
+    ],
+    [
+     "95822",
+     "Land Park",
+     1
+    ]
+   ],
+   "median_value": 60806.0,
+   "valued": 18,
    "builders": [
     [
-     "Evergold Construction",
+     "Premier Pools Sacramento LLC",
      9
     ],
     [
-     "Straight Line Roofing & Construction LLC",
-     8
+     "M J Excavating Co Inc",
+     2
     ],
     [
-     "Alex Perez Roofing Inc",
-     7
-    ],
-    [
-     "Sacramento Roofing Services LLC",
-     7
-    ],
-    [
-     "American Cool Construction Inc",
-     6
-    ],
-    [
-     "Bob Jahn's Roofing Inc",
-     6
-    ],
-    [
-     "Cobex Construction Group",
-     5
-    ],
-    [
-     "Smith Roofing",
-     5
-    ],
-    [
-     "Sacramento Roofing Inc",
-     4
-    ],
-    [
-     "Harlan Quality Roofing Inc",
-     4
+     "Dave Gross Enterprises Inc",
+     2
     ]
    ]
   },
-  "new-homes": {
-   "cur": 50,
-   "prev": 74,
+  "demolition": {
+   "cur": 4,
+   "prev": 3,
    "weekly": [
     1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    2
+   ],
+   "areas": [
+    [
+     "95819",
+     "East Sacramento",
+     2
+    ],
+    [
+     "95817",
+     "Fruitridge/Broadway",
+     1
+    ],
+    [
+     "95818",
+     "Land Park",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 4,
+   "builders": []
+  },
+  "new-homes": {
+   "cur": 50,
+   "prev": 73,
+   "weekly": [
+    0,
     33,
     34,
     6,
@@ -933,176 +1103,6 @@
      3
     ]
    ]
-  },
-  "pools": {
-   "cur": 18,
-   "prev": 13,
-   "weekly": [
-    2,
-    1,
-    9,
-    1,
-    3,
-    6,
-    3,
-    6
-   ],
-   "areas": [
-    [
-     "95831",
-     "Pocket",
-     5
-    ],
-    [
-     "95835",
-     "North Natomas",
-     4
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     2
-    ],
-    [
-     "95833",
-     "South Natomas",
-     2
-    ],
-    [
-     "95823",
-     "South Area",
-     1
-    ],
-    [
-     "95818",
-     "Land Park",
-     1
-    ],
-    [
-     "95758",
-     "South Area",
-     1
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     1
-    ],
-    [
-     "95822",
-     "Land Park",
-     1
-    ]
-   ],
-   "median_value": 60806.0,
-   "valued": 18,
-   "builders": [
-    [
-     "Premier Pools Sacramento LLC",
-     9
-    ],
-    [
-     "M J Excavating Co Inc",
-     2
-    ],
-    [
-     "Dave Gross Enterprises Inc",
-     2
-    ]
-   ]
-  },
-  "adus": {
-   "cur": 21,
-   "prev": 17,
-   "weekly": [
-    3,
-    3,
-    4,
-    7,
-    4,
-    7,
-    5,
-    5
-   ],
-   "areas": [
-    [
-     "95820",
-     "Fruitridge/Broadway",
-     5
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95838",
-     "North Sacramento",
-     3
-    ],
-    [
-     "95818",
-     "Land Park",
-     3
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     2
-    ],
-    [
-     "95817",
-     "Fruitridge/Broadway",
-     2
-    ],
-    [
-     "95831",
-     "Pocket",
-     2
-    ],
-    [
-     "95816",
-     null,
-     1
-    ]
-   ],
-   "median_value": 50000.0,
-   "valued": 21,
-   "builders": []
-  },
-  "demolition": {
-   "cur": 4,
-   "prev": 3,
-   "weekly": [
-    1,
-    1,
-    0,
-    1,
-    0,
-    0,
-    2,
-    2
-   ],
-   "areas": [
-    [
-     "95819",
-     "East Sacramento",
-     2
-    ],
-    [
-     "95817",
-     "Fruitridge/Broadway",
-     1
-    ],
-    [
-     "95818",
-     "Land Park",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 4,
-   "builders": []
   },
   "fences-patios": {
    "cur": 1,

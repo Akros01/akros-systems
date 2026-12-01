@@ -1,101 +1,106 @@
 {
  "metro": "cincinnati",
- "built": "2026-11-24",
- "latest": "2026-11-20",
- "end": "2026-11-20",
- "start": "2026-10-24",
+ "built": "2026-12-01",
+ "latest": "2026-11-25",
+ "end": "2026-11-25",
+ "start": "2026-10-29",
  "weeks": [
   [
-   "2026-09-26",
-   "2026-10-02"
+   "2026-10-01",
+   "2026-10-07"
   ],
   [
-   "2026-10-03",
-   "2026-10-09"
+   "2026-10-08",
+   "2026-10-14"
   ],
   [
-   "2026-10-10",
-   "2026-10-16"
+   "2026-10-15",
+   "2026-10-21"
   ],
   [
-   "2026-10-17",
-   "2026-10-23"
+   "2026-10-22",
+   "2026-10-28"
   ],
   [
-   "2026-10-24",
-   "2026-10-30"
+   "2026-10-29",
+   "2026-11-04"
   ],
   [
-   "2026-10-31",
-   "2026-11-06"
+   "2026-11-05",
+   "2026-11-11"
   ],
   [
-   "2026-11-07",
-   "2026-11-13"
+   "2026-11-12",
+   "2026-11-18"
   ],
   [
-   "2026-11-14",
-   "2026-11-20"
+   "2026-11-19",
+   "2026-11-25"
   ]
  ],
  "total": {
-  "cur": 236,
-  "prev": 185,
+  "cur": 265,
+  "prev": 208,
   "weekly": [
-   27,
+   38,
+   52,
    47,
-   61,
+   71,
    50,
-   57,
-   53,
-   65,
-   61
+   54,
+   60,
+   101
   ],
   "areas": [
    [
-    "45208",
+    "45209",
     "Cincinnati",
-    24
+    25
    ],
    [
     "45230",
     "Cincinnati",
-    21
+    22
    ],
    [
-    "45224",
+    "45208",
+    "Cincinnati",
+    19
+   ],
+   [
+    "45223",
     "Cincinnati",
     18
    ],
    [
+    "45224",
+    "Cincinnati",
+    17
+   ],
+   [
     "45229",
+    "Cincinnati",
+    15
+   ],
+   [
+    "45213",
+    "Cincinnati",
+    15
+   ],
+   [
+    "45226",
     "Cincinnati",
     14
    ],
    [
     "45227",
     "Cincinnati",
-    14
-   ],
-   [
-    "45206",
-    "Cincinnati",
-    13
-   ],
-   [
-    "45209",
-    "Cincinnati",
     12
    ],
    [
-    "45226",
+    "45237",
     "Cincinnati",
-    11
-   ],
-   [
-    "45213",
-    "Cincinnati",
-    11
+    10
    ],
    [
     "45207",
@@ -103,7 +108,7 @@
     10
    ],
    [
-    "45214",
+    "45219",
     "Cincinnati",
     10
    ],
@@ -113,32 +118,27 @@
     9
    ],
    [
-    "45223",
+    "45238",
+    "Cincinnati",
+    9
+   ],
+   [
+    "45211",
     "Cincinnati",
     9
    ],
    [
     "45220",
     "Cincinnati",
-    8
+    9
    ],
    [
-    "45211",
+    "45214",
     "Cincinnati",
     7
    ],
    [
-    "45237",
-    "Cincinnati",
-    6
-   ],
-   [
-    "45238",
-    "Cincinnati",
-    6
-   ],
-   [
-    "45219",
+    "45206",
     "Cincinnati",
     6
    ],
@@ -148,19 +148,19 @@
     6
    ],
    [
-    "45204",
-    "Cincinnati",
-    5
-   ],
-   [
     "45216",
     "Cincinnati",
     5
    ],
    [
-    "45202",
+    "45204",
     "Cincinnati",
     4
+   ],
+   [
+    "45202",
+    "Cincinnati",
+    3
    ],
    [
     "45225",
@@ -170,7 +170,17 @@
    [
     "45232",
     "Cincinnati",
+    3
+   ],
+   [
+    "45217",
+    "Cincinnati",
     2
+   ],
+   [
+    "45212",
+    "Cincinnati",
+    1
    ],
    [
     "45233",
@@ -178,7 +188,7 @@
     1
    ],
    [
-    "45217",
+    "45215",
     "Cincinnati",
     1
    ]
@@ -187,11 +197,19 @@
   "valued": 0,
   "builders": [
    [
+    "\"Apollo Heating & A/C\"",
+    29
+   ],
+   [
     "\"Help Home Services\"",
-    15
+    21
    ],
    [
     "\"Recker And Boerger\"",
+    19
+   ],
+   [
+    "\"Airtron LLC\"",
     13
    ],
    [
@@ -200,23 +218,11 @@
    ],
    [
     "\"Logan Services\"",
-    11
-   ],
-   [
-    "\"Apollo Heating & A/C\"",
     10
    ],
    [
-    "\"Jolly Plumbing\"",
-    9
-   ],
-   [
-    "\"Airtron LLC\"",
-    9
-   ],
-   [
     "\"Schneller Heating & Air\"",
-    9
+    8
    ],
    [
     "\"Rusk Htg Co\"",
@@ -225,88 +231,42 @@
    [
     "\"American Residential Services\"",
     7
+   ],
+   [
+    "\"Owner\"",
+    6
    ]
   ]
  },
  "cats": {
-  "hvac": {
-   "cur": 155,
-   "prev": 110,
+  "additions-remodels": {
+   "cur": 72,
+   "prev": 80,
    "weekly": [
-    18,
-    31,
-    36,
-    25,
-    32,
-    41,
-    47,
-    35
+    12,
+    19,
+    23,
+    26,
+    14,
+    15,
+    16,
+    27
    ],
    "areas": [
     [
-     "45224",
+     "45230",
      "Cincinnati",
-     13
-    ],
-    [
-     "45229",
-     "Cincinnati",
-     12
-    ],
-    [
-     "45227",
-     "Cincinnati",
-     10
-    ],
-    [
-     "45213",
-     "Cincinnati",
-     10
-    ],
-    [
-     "45206",
-     "Cincinnati",
-     10
-    ],
-    [
-     "45226",
-     "Cincinnati",
-     9
-    ],
-    [
-     "45209",
-     "Cincinnati",
-     9
-    ],
-    [
-     "45214",
-     "Cincinnati",
-     8
+     15
     ],
     [
      "45208",
      "Cincinnati",
-     8
+     13
     ],
     [
-     "45223",
+     "45209",
      "Cincinnati",
-     7
-    ],
-    [
-     "45230",
-     "Cincinnati",
-     7
-    ],
-    [
-     "45220",
-     "Cincinnati",
-     7
-    ],
-    [
-     "45238",
-     "Cincinnati",
-     6
+     5
     ],
     [
      "45207",
@@ -316,20 +276,207 @@
     [
      "45205",
      "Cincinnati",
-     5
+     4
     ],
     [
-     "45237",
-     "Cincinnati",
-     5
-    ],
-    [
-     "45211",
+     "45219",
      "Cincinnati",
      4
     ],
     [
+     "45223",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45227",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45224",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45211",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45202",
+     "Cincinnati",
+     2
+    ],
+    [
      "45216",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45229",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45239",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45226",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45225",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45232",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45220",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45237",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45206",
+     "Cincinnati",
+     1
+    ]
+   ],
+   "median_value": 18000.0,
+   "valued": 70,
+   "builders": [
+    [
+     "\"Kerr Excavating And Land Services LLC\"",
+     12
+    ],
+    [
+     "\"Owner\"",
+     5
+    ],
+    [
+     "\"Platinum Deck & Patio\"",
+     2
+    ]
+   ]
+  },
+  "hvac": {
+   "cur": 191,
+   "prev": 121,
+   "weekly": [
+    25,
+    30,
+    23,
+    43,
+    36,
+    39,
+    42,
+    74
+   ],
+   "areas": [
+    [
+     "45209",
+     "Cincinnati",
+     20
+    ],
+    [
+     "45213",
+     "Cincinnati",
+     15
+    ],
+    [
+     "45223",
+     "Cincinnati",
+     15
+    ],
+    [
+     "45224",
+     "Cincinnati",
+     14
+    ],
+    [
+     "45229",
+     "Cincinnati",
+     13
+    ],
+    [
+     "45226",
+     "Cincinnati",
+     12
+    ],
+    [
+     "45227",
+     "Cincinnati",
+     9
+    ],
+    [
+     "45238",
+     "Cincinnati",
+     9
+    ],
+    [
+     "45220",
+     "Cincinnati",
+     8
+    ],
+    [
+     "45237",
+     "Cincinnati",
+     8
+    ],
+    [
+     "45230",
+     "Cincinnati",
+     7
+    ],
+    [
+     "45214",
+     "Cincinnati",
+     7
+    ],
+    [
+     "45211",
+     "Cincinnati",
+     6
+    ],
+    [
+     "45219",
+     "Cincinnati",
+     6
+    ],
+    [
+     "45208",
+     "Cincinnati",
+     6
+    ],
+    [
+     "45207",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45206",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45205",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45204",
      "Cincinnati",
      4
     ],
@@ -339,12 +486,7 @@
      4
     ],
     [
-     "45204",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45219",
+     "45216",
      "Cincinnati",
      3
     ],
@@ -354,12 +496,22 @@
      2
     ],
     [
-     "45233",
+     "45217",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45232",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45212",
      "Cincinnati",
      1
     ],
     [
-     "45217",
+     "45233",
      "Cincinnati",
      1
     ],
@@ -369,41 +521,37 @@
      1
     ],
     [
-     "45232",
+     "45215",
      "Cincinnati",
      1
     ]
    ],
-   "median_value": 9449.0,
-   "valued": 154,
+   "median_value": 10000.0,
+   "valued": 189,
    "builders": [
     [
+     "\"Apollo Heating & A/C\"",
+     29
+    ],
+    [
      "\"Help Home Services\"",
-     15
+     21
     ],
     [
      "\"Recker And Boerger\"",
+     19
+    ],
+    [
+     "\"Airtron LLC\"",
      13
     ],
     [
      "\"Logan Services\"",
-     11
-    ],
-    [
-     "\"Apollo Heating & A/C\"",
      10
     ],
     [
-     "\"Jolly Plumbing\"",
-     9
-    ],
-    [
-     "\"Airtron LLC\"",
-     9
-    ],
-    [
      "\"Schneller Heating & Air\"",
-     9
+     8
     ],
     [
      "\"Rusk Htg Co\"",
@@ -414,158 +562,12 @@
      7
     ],
     [
+     "\"Jolly Plumbing\"",
+     6
+    ],
+    [
      "\"A-1 Mechanical Of Dayton LLC\"",
      6
-    ]
-   ]
-  },
-  "additions-remodels": {
-   "cur": 79,
-   "prev": 68,
-   "weekly": [
-    9,
-    14,
-    22,
-    23,
-    25,
-    12,
-    17,
-    25
-   ],
-   "areas": [
-    [
-     "45208",
-     "Cincinnati",
-     16
-    ],
-    [
-     "45230",
-     "Cincinnati",
-     14
-    ],
-    [
-     "45207",
-     "Cincinnati",
-     5
-    ],
-    [
-     "45224",
-     "Cincinnati",
-     5
-    ],
-    [
-     "45205",
-     "Cincinnati",
-     4
-    ],
-    [
-     "45227",
-     "Cincinnati",
-     4
-    ],
-    [
-     "45206",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45209",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45202",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45219",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45211",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45214",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45204",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45229",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45239",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45223",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45226",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45213",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45225",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45232",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45220",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45216",
-     "Cincinnati",
-     1
-    ]
-   ],
-   "median_value": 15000.0,
-   "valued": 77,
-   "builders": [
-    [
-     "\"Kerr Excavating And Land Services LLC\"",
-     12
-    ],
-    [
-     "\"Owner\"",
-     4
-    ],
-    [
-     "\"Platinum Deck & Patio\"",
-     2
-    ],
-    [
-     "\"New Dayz Solutionz LLC\"",
-     2
-    ],
-    [
-     "\"Allen & Frey Builders & Remodelers Inc\"",
-     2
     ]
    ]
   },
@@ -573,14 +575,14 @@
    "cur": 2,
    "prev": 7,
    "weekly": [
-    0,
-    2,
-    3,
-    2,
-    0,
-    0,
     1,
-    1
+    3,
+    1,
+    2,
+    0,
+    0,
+    2,
+    0
    ],
    "areas": [
     [

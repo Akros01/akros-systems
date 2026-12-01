@@ -1,7 +1,7 @@
 {
  "metro": "collin-county",
- "built": "2026-11-24",
- "latest": "2026-11-23",
+ "built": "2026-12-01",
+ "latest": "2026-11-25",
  "end": "2026-11-09",
  "start": "2026-10-13",
  "weeks": [
@@ -39,23 +39,23 @@
   ]
  ],
  "total": {
-  "cur": 757,
-  "prev": 1182,
+  "cur": 793,
+  "prev": 1198,
   "weekly": [
-   337,
+   338,
    310,
-   381,
-   154,
-   225,
-   133,
-   105,
-   294
+   384,
+   166,
+   232,
+   143,
+   119,
+   299
   ],
   "areas": [
    [
     "75035",
     "Frisco",
-    117
+    118
    ],
    [
     "75407",
@@ -68,6 +68,11 @@
     68
    ],
    [
+    "75409",
+    "Anna",
+    56
+   ],
+   [
     "75098",
     "Wylie",
     55
@@ -78,9 +83,9 @@
     53
    ],
    [
-    "75409",
-    "Anna",
-    43
+    "75071",
+    "McKinney",
+    44
    ],
    [
     "75173",
@@ -88,14 +93,9 @@
     42
    ],
    [
-    "75071",
-    "McKinney",
-    42
-   ],
-   [
     "75009",
     "Celina",
-    38
+    40
    ],
    [
     "75166",
@@ -110,12 +110,17 @@
    [
     "75454",
     "Melissa",
-    30
+    32
    ],
    [
     "75094",
     "Murphy",
     29
+   ],
+   [
+    "75442",
+    "Farmersville",
+    17
    ],
    [
     "75189",
@@ -133,9 +138,9 @@
     11
    ],
    [
-    "75442",
-    "Farmersville",
-    7
+    "75069",
+    "McKinney",
+    10
    ],
    [
     "75075",
@@ -148,11 +153,6 @@
     6
    ],
    [
-    "75069",
-    "McKinney",
-    5
-   ],
-   [
     "75252",
     "Dallas",
     5
@@ -160,7 +160,7 @@
    [
     "75072",
     "McKinney",
-    4
+    5
    ],
    [
     "75287",
@@ -199,6 +199,10 @@
     25
    ],
    [
+    "Meritage",
+    20
+   ],
+   [
     "Perry",
     15
    ],
@@ -221,25 +225,21 @@
    [
     "Elite Foundation Repairs",
     11
-   ],
-   [
-    "Olshan Foundation",
-    10
    ]
   ]
  },
  "cats": {
   "new-homes": {
-   "cur": 309,
-   "prev": 591,
+   "cur": 323,
+   "prev": 594,
    "weekly": [
     177,
     159,
     156,
-    99,
     102,
+    106,
     66,
-    38,
+    48,
     103
    ],
    "areas": [
@@ -249,14 +249,14 @@
      63
     ],
     [
-     "75173",
-     "Nevada",
+     "75409",
+     "Anna",
      38
     ],
     [
-     "75409",
-     "Anna",
-     34
+     "75173",
+     "Nevada",
+     38
     ],
     [
      "75166",
@@ -281,6 +281,11 @@
     [
      "75189",
      "Royse City",
+     13
+    ],
+    [
+     "75442",
+     "Farmersville",
      13
     ],
     [
@@ -316,11 +321,6 @@
     [
      "75009",
      "Celina",
-     3
-    ],
-    [
-     "75442",
-     "Farmersville",
      3
     ],
     [
@@ -360,6 +360,10 @@
      25
     ],
     [
+     "Meritage",
+     20
+    ],
+    [
      "Perry",
      15
     ],
@@ -380,144 +384,22 @@
      9
     ],
     [
-     "Meritage",
-     8
-    ],
-    [
      "Pulte",
      8
     ]
    ]
   },
-  "pools": {
-   "cur": 50,
-   "prev": 53,
-   "weekly": [
-    24,
-    15,
-    14,
-    0,
-    18,
-    3,
-    6,
-    23
-   ],
-   "areas": [
-    [
-     "75009",
-     "Celina",
-     14
-    ],
-    [
-     "75078",
-     "Prosper",
-     11
-    ],
-    [
-     "75002",
-     "Lucas",
-     5
-    ],
-    [
-     "75166",
-     "Lavon",
-     4
-    ],
-    [
-     "75071",
-     "McKinney",
-     3
-    ],
-    [
-     "75035",
-     "Frisco",
-     3
-    ],
-    [
-     "75409",
-     "Anna",
-     2
-    ],
-    [
-     "75454",
-     "Melissa",
-     2
-    ],
-    [
-     "75407",
-     "Princeton",
-     1
-    ],
-    [
-     "75098",
-     "Wylie",
-     1
-    ],
-    [
-     "75252",
-     "Dallas",
-     1
-    ],
-    [
-     "75189",
-     "Royse City",
-     1
-    ],
-    [
-     "75034",
-     "Frisco",
-     1
-    ],
-    [
-     "75442",
-     "Farmersville",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 8,
-   "builders": [
-    [
-     "Foley Pools",
-     6
-    ],
-    [
-     "Hauk Custom Pools",
-     4
-    ],
-    [
-     "Riverbend Sandler Pools",
-     4
-    ],
-    [
-     "Canyon Oak Pools",
-     2
-    ],
-    [
-     "Venture Custom Pools",
-     2
-    ],
-    [
-     "Tidalwave Custom Pools",
-     2
-    ],
-    [
-     "Texas Outdoor Oasis",
-     2
-    ]
-   ]
-  },
   "foundation": {
-   "cur": 133,
-   "prev": 207,
+   "cur": 136,
+   "prev": 208,
    "weekly": [
-    52,
+    53,
     52,
     78,
     25,
-    37,
-    22,
+    38,
     23,
+    24,
     51
    ],
    "areas": [
@@ -572,6 +454,11 @@
      2
     ],
     [
+     "75071",
+     "McKinney",
+     2
+    ],
+    [
      "75034",
      "Frisco",
      2
@@ -582,18 +469,23 @@
      2
     ],
     [
+     "75409",
+     "Anna",
+     1
+    ],
+    [
      "75287",
      "Dallas",
      1
     ],
     [
-     "75071",
-     "McKinney",
+     "75069",
+     "Fairview",
      1
     ]
    ],
    "median_value": null,
-   "valued": 52,
+   "valued": 54,
    "builders": [
     [
      "Stratum Foundation Repair",
@@ -636,402 +528,6 @@
      3
     ]
    ]
-  },
-  "roofing": {
-   "cur": 112,
-   "prev": 143,
-   "weekly": [
-    43,
-    36,
-    50,
-    14,
-    27,
-    15,
-    14,
-    56
-   ],
-   "areas": [
-    [
-     "75035",
-     "Frisco",
-     31
-    ],
-    [
-     "75002",
-     "Allen",
-     20
-    ],
-    [
-     "75407",
-     "Princeton",
-     11
-    ],
-    [
-     "75454",
-     "Melissa",
-     10
-    ],
-    [
-     "75094",
-     "Murphy",
-     9
-    ],
-    [
-     "75409",
-     "Anna",
-     7
-    ],
-    [
-     "75098",
-     "Wylie",
-     7
-    ],
-    [
-     "75034",
-     "Frisco",
-     7
-    ],
-    [
-     "75009",
-     "Celina",
-     4
-    ],
-    [
-     "75013",
-     "Allen",
-     2
-    ],
-    [
-     "75033",
-     "Frisco",
-     2
-    ],
-    [
-     "75442",
-     "Farmersville",
-     1
-    ],
-    [
-     "75173",
-     "Nevada",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 29,
-   "builders": [
-    [
-     "All Hart LLC",
-     3
-    ],
-    [
-     "Imperial Roofing And Construction Inc",
-     3
-    ],
-    [
-     "Crystal Roofing And Construction",
-     3
-    ],
-    [
-     "Infinite Roofing",
-     3
-    ],
-    [
-     "Legacy Roofing & General Contracting",
-     3
-    ],
-    [
-     "Proco Roofing",
-     2
-    ],
-    [
-     "Rcsa Roofing And Construction",
-     2
-    ],
-    [
-     "Iron Bull Roofing",
-     2
-    ],
-    [
-     "Exclusive Roofing",
-     2
-    ],
-    [
-     "Town And Country Roofing",
-     2
-    ]
-   ]
-  },
-  "fences-patios": {
-   "cur": 72,
-   "prev": 82,
-   "weekly": [
-    13,
-    17,
-    46,
-    6,
-    12,
-    14,
-    10,
-    36
-   ],
-   "areas": [
-    [
-     "75035",
-     "Frisco",
-     20
-    ],
-    [
-     "75002",
-     "Allen",
-     15
-    ],
-    [
-     "75009",
-     "Celina",
-     8
-    ],
-    [
-     "75013",
-     "Allen",
-     6
-    ],
-    [
-     "75094",
-     "Murphy",
-     4
-    ],
-    [
-     "75071",
-     "McKinney",
-     4
-    ],
-    [
-     "75034",
-     "Frisco",
-     4
-    ],
-    [
-     "75069",
-     "McKinney",
-     3
-    ],
-    [
-     "75454",
-     "Melissa",
-     3
-    ],
-    [
-     "75033",
-     "Frisco",
-     2
-    ],
-    [
-     "75078",
-     "Prosper",
-     1
-    ],
-    [
-     "75407",
-     "Princeton",
-     1
-    ],
-    [
-     "75072",
-     "McKinney",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 32,
-   "builders": [
-    [
-     "Cisco Fencing",
-     3
-    ],
-    [
-     "Foley Pools",
-     2
-    ]
-   ]
-  },
-  "additions-remodels": {
-   "cur": 31,
-   "prev": 48,
-   "weekly": [
-    12,
-    15,
-    17,
-    4,
-    12,
-    2,
-    7,
-    10
-   ],
-   "areas": [
-    [
-     "75035",
-     "Frisco",
-     6
-    ],
-    [
-     "75078",
-     "Prosper",
-     4
-    ],
-    [
-     "75013",
-     "Allen",
-     3
-    ],
-    [
-     "75071",
-     "McKinney",
-     3
-    ],
-    [
-     "75407",
-     "Princeton",
-     2
-    ],
-    [
-     "75287",
-     "Dallas",
-     2
-    ],
-    [
-     "75094",
-     "Murphy",
-     2
-    ],
-    [
-     "75002",
-     "Lucas",
-     1
-    ],
-    [
-     "75098",
-     "Lucas",
-     1
-    ],
-    [
-     "75069",
-     "McKinney",
-     1
-    ],
-    [
-     "75072",
-     "McKinney",
-     1
-    ],
-    [
-     "75442",
-     "Farmersville",
-     1
-    ],
-    [
-     "75452",
-     "Leonard",
-     1
-    ],
-    [
-     "75034",
-     "Frisco",
-     1
-    ],
-    [
-     "75252",
-     "Dallas",
-     1
-    ],
-    [
-     "75009",
-     "Celina",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 11,
-   "builders": []
-  },
-  "accessory": {
-   "cur": 21,
-   "prev": 25,
-   "weekly": [
-    7,
-    7,
-    6,
-    5,
-    9,
-    3,
-    2,
-    7
-   ],
-   "areas": [
-    [
-     "75098",
-     "Wylie",
-     4
-    ],
-    [
-     "75002",
-     "Lucas",
-     3
-    ],
-    [
-     "75173",
-     "Josephine",
-     3
-    ],
-    [
-     "75407",
-     "Princeton",
-     2
-    ],
-    [
-     "75078",
-     "Prosper",
-     2
-    ],
-    [
-     "75071",
-     "McKinney",
-     1
-    ],
-    [
-     "75072",
-     "McKinney",
-     1
-    ],
-    [
-     "75070",
-     "McKinney",
-     1
-    ],
-    [
-     "75035",
-     "Frisco",
-     1
-    ],
-    [
-     "75454",
-     "Melissa",
-     1
-    ],
-    [
-     "75009",
-     "Celina",
-     1
-    ],
-    [
-     "75164",
-     "Josephine",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 8,
-   "builders": []
   },
   "solar": {
    "cur": 26,
@@ -1121,16 +617,544 @@
     ]
    ]
   },
+  "fences-patios": {
+   "cur": 76,
+   "prev": 86,
+   "weekly": [
+    13,
+    17,
+    46,
+    10,
+    13,
+    15,
+    11,
+    37
+   ],
+   "areas": [
+    [
+     "75035",
+     "Frisco",
+     20
+    ],
+    [
+     "75002",
+     "Allen",
+     15
+    ],
+    [
+     "75009",
+     "Celina",
+     9
+    ],
+    [
+     "75069",
+     "McKinney",
+     6
+    ],
+    [
+     "75013",
+     "Allen",
+     6
+    ],
+    [
+     "75094",
+     "Murphy",
+     4
+    ],
+    [
+     "75071",
+     "McKinney",
+     4
+    ],
+    [
+     "75034",
+     "Frisco",
+     4
+    ],
+    [
+     "75454",
+     "Melissa",
+     3
+    ],
+    [
+     "75033",
+     "Frisco",
+     2
+    ],
+    [
+     "75078",
+     "Prosper",
+     1
+    ],
+    [
+     "75407",
+     "Princeton",
+     1
+    ],
+    [
+     "75072",
+     "McKinney",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 35,
+   "builders": [
+    [
+     "None Given",
+     4
+    ],
+    [
+     "Cisco Fencing",
+     3
+    ],
+    [
+     "Foley Pools",
+     2
+    ]
+   ]
+  },
+  "additions-remodels": {
+   "cur": 36,
+   "prev": 48,
+   "weekly": [
+    12,
+    15,
+    17,
+    4,
+    12,
+    3,
+    7,
+    14
+   ],
+   "areas": [
+    [
+     "75035",
+     "Frisco",
+     7
+    ],
+    [
+     "75078",
+     "Prosper",
+     4
+    ],
+    [
+     "75071",
+     "McKinney",
+     4
+    ],
+    [
+     "75013",
+     "Allen",
+     3
+    ],
+    [
+     "75407",
+     "Princeton",
+     2
+    ],
+    [
+     "75287",
+     "Dallas",
+     2
+    ],
+    [
+     "75094",
+     "Murphy",
+     2
+    ],
+    [
+     "75454",
+     "Melissa",
+     2
+    ],
+    [
+     "75009",
+     "Celina",
+     2
+    ],
+    [
+     "75002",
+     "Lucas",
+     1
+    ],
+    [
+     "75098",
+     "Lucas",
+     1
+    ],
+    [
+     "75069",
+     "McKinney",
+     1
+    ],
+    [
+     "75072",
+     "McKinney",
+     1
+    ],
+    [
+     "75442",
+     "Farmersville",
+     1
+    ],
+    [
+     "75452",
+     "Leonard",
+     1
+    ],
+    [
+     "75034",
+     "Frisco",
+     1
+    ],
+    [
+     "75252",
+     "Dallas",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 14,
+   "builders": []
+  },
+  "roofing": {
+   "cur": 120,
+   "prev": 149,
+   "weekly": [
+    43,
+    36,
+    53,
+    17,
+    28,
+    20,
+    16,
+    56
+   ],
+   "areas": [
+    [
+     "75035",
+     "Frisco",
+     31
+    ],
+    [
+     "75002",
+     "Allen",
+     20
+    ],
+    [
+     "75409",
+     "Anna",
+     14
+    ],
+    [
+     "75407",
+     "Princeton",
+     11
+    ],
+    [
+     "75454",
+     "Melissa",
+     10
+    ],
+    [
+     "75094",
+     "Murphy",
+     9
+    ],
+    [
+     "75098",
+     "Wylie",
+     7
+    ],
+    [
+     "75034",
+     "Frisco",
+     7
+    ],
+    [
+     "75009",
+     "Celina",
+     4
+    ],
+    [
+     "75013",
+     "Allen",
+     2
+    ],
+    [
+     "75033",
+     "Frisco",
+     2
+    ],
+    [
+     "75442",
+     "Farmersville",
+     1
+    ],
+    [
+     "75069",
+     "Fairview",
+     1
+    ],
+    [
+     "75173",
+     "Nevada",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 30,
+   "builders": [
+    [
+     "All Hart LLC",
+     3
+    ],
+    [
+     "Imperial Roofing And Construction Inc",
+     3
+    ],
+    [
+     "Crystal Roofing And Construction",
+     3
+    ],
+    [
+     "Infinite Roofing",
+     3
+    ],
+    [
+     "Legacy Roofing & General Contracting",
+     3
+    ],
+    [
+     "Proco Roofing",
+     2
+    ],
+    [
+     "Rcsa Roofing And Construction",
+     2
+    ],
+    [
+     "Iron Bull Roofing",
+     2
+    ],
+    [
+     "Exclusive Roofing",
+     2
+    ],
+    [
+     "Town And Country Roofing",
+     2
+    ]
+   ]
+  },
+  "accessory": {
+   "cur": 21,
+   "prev": 25,
+   "weekly": [
+    7,
+    7,
+    6,
+    5,
+    9,
+    3,
+    2,
+    7
+   ],
+   "areas": [
+    [
+     "75098",
+     "Wylie",
+     4
+    ],
+    [
+     "75002",
+     "Lucas",
+     3
+    ],
+    [
+     "75173",
+     "Josephine",
+     3
+    ],
+    [
+     "75407",
+     "Princeton",
+     2
+    ],
+    [
+     "75078",
+     "Prosper",
+     2
+    ],
+    [
+     "75071",
+     "McKinney",
+     1
+    ],
+    [
+     "75072",
+     "McKinney",
+     1
+    ],
+    [
+     "75070",
+     "McKinney",
+     1
+    ],
+    [
+     "75035",
+     "Frisco",
+     1
+    ],
+    [
+     "75454",
+     "Melissa",
+     1
+    ],
+    [
+     "75009",
+     "Celina",
+     1
+    ],
+    [
+     "75164",
+     "Josephine",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 8,
+   "builders": []
+  },
+  "pools": {
+   "cur": 51,
+   "prev": 53,
+   "weekly": [
+    24,
+    15,
+    14,
+    0,
+    18,
+    4,
+    6,
+    23
+   ],
+   "areas": [
+    [
+     "75009",
+     "Celina",
+     14
+    ],
+    [
+     "75078",
+     "Prosper",
+     11
+    ],
+    [
+     "75002",
+     "Lucas",
+     5
+    ],
+    [
+     "75166",
+     "Lavon",
+     4
+    ],
+    [
+     "75409",
+     "Anna",
+     3
+    ],
+    [
+     "75071",
+     "McKinney",
+     3
+    ],
+    [
+     "75035",
+     "Frisco",
+     3
+    ],
+    [
+     "75454",
+     "Melissa",
+     2
+    ],
+    [
+     "75407",
+     "Princeton",
+     1
+    ],
+    [
+     "75098",
+     "Wylie",
+     1
+    ],
+    [
+     "75252",
+     "Dallas",
+     1
+    ],
+    [
+     "75189",
+     "Royse City",
+     1
+    ],
+    [
+     "75034",
+     "Frisco",
+     1
+    ],
+    [
+     "75442",
+     "Farmersville",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 8,
+   "builders": [
+    [
+     "Foley Pools",
+     6
+    ],
+    [
+     "Hauk Custom Pools",
+     4
+    ],
+    [
+     "Riverbend Sandler Pools",
+     4
+    ],
+    [
+     "Canyon Oak Pools",
+     2
+    ],
+    [
+     "Venture Custom Pools",
+     2
+    ],
+    [
+     "Tidalwave Custom Pools",
+     2
+    ],
+    [
+     "Texas Outdoor Oasis",
+     2
+    ]
+   ]
+  },
   "demolition": {
-   "cur": 3,
-   "prev": 9,
+   "cur": 4,
+   "prev": 11,
    "weekly": [
     5,
     2,
     2,
-    0,
     2,
-    1,
+    2,
+    2,
     0,
     0
    ],
@@ -1139,6 +1163,11 @@
      "75002",
      "Lucas",
      3
+    ],
+    [
+     "75072",
+     "McKinney",
+     1
     ]
    ],
    "median_value": null,

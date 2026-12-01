@@ -1,6 +1,6 @@
 {
  "metro": "san-diego-county",
- "built": "2026-11-24",
+ "built": "2026-12-01",
  "latest": "2026-11-21",
  "end": "2026-11-21",
  "start": "2026-10-25",
@@ -1156,259 +1156,6 @@
     ]
    ]
   },
-  "electrical-service": {
-   "cur": 52,
-   "prev": 73,
-   "weekly": [
-    23,
-    18,
-    7,
-    25,
-    16,
-    9,
-    9,
-    18
-   ],
-   "areas": [
-    [
-     "92021",
-     "El Cajon",
-     7
-    ],
-    [
-     "92019",
-     "El Cajon",
-     6
-    ],
-    [
-     "92065",
-     "Ramona",
-     6
-    ],
-    [
-     "92040",
-     "Lakeside",
-     4
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     4
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     4
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     3
-    ],
-    [
-     "91941",
-     "La Mesa",
-     3
-    ],
-    [
-     "92014",
-     "Del Mar",
-     2
-    ],
-    [
-     "92083",
-     "Vista",
-     2
-    ],
-    [
-     "92029",
-     "Escondido",
-     1
-    ],
-    [
-     "92036",
-     "Julian",
-     1
-    ],
-    [
-     "91950",
-     "National City",
-     1
-    ],
-    [
-     "91963",
-     "Potrero",
-     1
-    ],
-    [
-     "91902",
-     "Bonita",
-     1
-    ],
-    [
-     "92026",
-     "Escondido",
-     1
-    ],
-    [
-     "91978",
-     "Spring Valley",
-     1
-    ],
-    [
-     "92020",
-     "El Cajon",
-     1
-    ],
-    [
-     "92082",
-     "Valley Center",
-     1
-    ],
-    [
-     "91916",
-     "Descanso",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Srp Electric Inc",
-     3
-    ],
-    [
-     "Dbk Electric",
-     3
-    ],
-    [
-     "Build Brothers Inc",
-     2
-    ],
-    [
-     "Aloha Solar Power And Electrical Services Inc",
-     2
-    ],
-    [
-     "Baker Home Energy",
-     2
-    ],
-    [
-     "Ground Up Electric",
-     2
-    ]
-   ]
-  },
-  "adus": {
-   "cur": 29,
-   "prev": 33,
-   "weekly": [
-    10,
-    8,
-    6,
-    9,
-    11,
-    9,
-    3,
-    6
-   ],
-   "areas": [
-    [
-     "92026",
-     "Escondido",
-     3
-    ],
-    [
-     "92082",
-     "Valley Center",
-     3
-    ],
-    [
-     "91977",
-     "Spring Valley",
-     3
-    ],
-    [
-     "91901",
-     "Alpine",
-     2
-    ],
-    [
-     "92040",
-     "Lakeside",
-     2
-    ],
-    [
-     "92019",
-     "El Cajon",
-     2
-    ],
-    [
-     "92028",
-     "Fallbrook",
-     2
-    ],
-    [
-     "91941",
-     "La Mesa",
-     2
-    ],
-    [
-     "92084",
-     "Vista",
-     1
-    ],
-    [
-     "92083",
-     "Vista",
-     1
-    ],
-    [
-     "92067",
-     "Rancho Santa Fe",
-     1
-    ],
-    [
-     "91935",
-     "Jamul",
-     1
-    ],
-    [
-     "92029",
-     "Escondido",
-     1
-    ],
-    [
-     "92127",
-     "San Diego",
-     1
-    ],
-    [
-     "90282",
-     "Fallbrook",
-     1
-    ],
-    [
-     "91902",
-     "Bonita",
-     1
-    ],
-    [
-     "92025",
-     "Escondido",
-     1
-    ],
-    [
-     "92027",
-     "Escondido",
-     1
-    ]
-   ],
-   "median_value": 139037.46,
-   "valued": 29,
-   "builders": []
-  },
   "batteries": {
    "cur": 68,
    "prev": 63,
@@ -1812,6 +1559,259 @@
      2
     ]
    ]
+  },
+  "electrical-service": {
+   "cur": 52,
+   "prev": 73,
+   "weekly": [
+    23,
+    18,
+    7,
+    25,
+    16,
+    9,
+    9,
+    18
+   ],
+   "areas": [
+    [
+     "92021",
+     "El Cajon",
+     7
+    ],
+    [
+     "92019",
+     "El Cajon",
+     6
+    ],
+    [
+     "92065",
+     "Ramona",
+     6
+    ],
+    [
+     "92040",
+     "Lakeside",
+     4
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     4
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     4
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     3
+    ],
+    [
+     "91941",
+     "La Mesa",
+     3
+    ],
+    [
+     "92014",
+     "Del Mar",
+     2
+    ],
+    [
+     "92083",
+     "Vista",
+     2
+    ],
+    [
+     "92029",
+     "Escondido",
+     1
+    ],
+    [
+     "92036",
+     "Julian",
+     1
+    ],
+    [
+     "91950",
+     "National City",
+     1
+    ],
+    [
+     "91963",
+     "Potrero",
+     1
+    ],
+    [
+     "91902",
+     "Bonita",
+     1
+    ],
+    [
+     "92026",
+     "Escondido",
+     1
+    ],
+    [
+     "91978",
+     "Spring Valley",
+     1
+    ],
+    [
+     "92020",
+     "El Cajon",
+     1
+    ],
+    [
+     "92082",
+     "Valley Center",
+     1
+    ],
+    [
+     "91916",
+     "Descanso",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Srp Electric Inc",
+     3
+    ],
+    [
+     "Dbk Electric",
+     3
+    ],
+    [
+     "Build Brothers Inc",
+     2
+    ],
+    [
+     "Aloha Solar Power And Electrical Services Inc",
+     2
+    ],
+    [
+     "Baker Home Energy",
+     2
+    ],
+    [
+     "Ground Up Electric",
+     2
+    ]
+   ]
+  },
+  "adus": {
+   "cur": 29,
+   "prev": 33,
+   "weekly": [
+    10,
+    8,
+    6,
+    9,
+    11,
+    9,
+    3,
+    6
+   ],
+   "areas": [
+    [
+     "92026",
+     "Escondido",
+     3
+    ],
+    [
+     "92082",
+     "Valley Center",
+     3
+    ],
+    [
+     "91977",
+     "Spring Valley",
+     3
+    ],
+    [
+     "91901",
+     "Alpine",
+     2
+    ],
+    [
+     "92040",
+     "Lakeside",
+     2
+    ],
+    [
+     "92019",
+     "El Cajon",
+     2
+    ],
+    [
+     "92028",
+     "Fallbrook",
+     2
+    ],
+    [
+     "91941",
+     "La Mesa",
+     2
+    ],
+    [
+     "92084",
+     "Vista",
+     1
+    ],
+    [
+     "92083",
+     "Vista",
+     1
+    ],
+    [
+     "92067",
+     "Rancho Santa Fe",
+     1
+    ],
+    [
+     "91935",
+     "Jamul",
+     1
+    ],
+    [
+     "92029",
+     "Escondido",
+     1
+    ],
+    [
+     "92127",
+     "San Diego",
+     1
+    ],
+    [
+     "90282",
+     "Fallbrook",
+     1
+    ],
+    [
+     "91902",
+     "Bonita",
+     1
+    ],
+    [
+     "92025",
+     "Escondido",
+     1
+    ],
+    [
+     "92027",
+     "Escondido",
+     1
+    ]
+   ],
+   "median_value": 139037.46,
+   "valued": 29,
+   "builders": []
   },
   "demolition": {
    "cur": 5,

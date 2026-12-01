@@ -1,66 +1,66 @@
 {
  "metro": "college-station",
- "built": "2026-11-24",
- "latest": "2026-11-20",
- "end": "2026-11-20",
- "start": "2026-10-24",
+ "built": "2026-12-01",
+ "latest": "2026-11-25",
+ "end": "2026-11-25",
+ "start": "2026-10-29",
  "weeks": [
   [
-   "2026-09-26",
-   "2026-10-02"
+   "2026-10-01",
+   "2026-10-07"
   ],
   [
-   "2026-10-03",
-   "2026-10-09"
+   "2026-10-08",
+   "2026-10-14"
   ],
   [
-   "2026-10-10",
-   "2026-10-16"
+   "2026-10-15",
+   "2026-10-21"
   ],
   [
-   "2026-10-17",
-   "2026-10-23"
+   "2026-10-22",
+   "2026-10-28"
   ],
   [
-   "2026-10-24",
-   "2026-10-30"
+   "2026-10-29",
+   "2026-11-04"
   ],
   [
-   "2026-10-31",
-   "2026-11-06"
+   "2026-11-05",
+   "2026-11-11"
   ],
   [
-   "2026-11-07",
-   "2026-11-13"
+   "2026-11-12",
+   "2026-11-18"
   ],
   [
-   "2026-11-14",
-   "2026-11-20"
+   "2026-11-19",
+   "2026-11-25"
   ]
  ],
  "total": {
-  "cur": 32,
-  "prev": 33,
+  "cur": 30,
+  "prev": 37,
   "weekly": [
    9,
-   6,
-   12,
-   6,
+   8,
+   10,
    10,
    9,
    6,
-   7
+   7,
+   8
   ],
   "areas": [
    [
     "77845",
     "College Station",
-    23
+    19
    ],
    [
     "77840",
     "College Station",
-    9
+    11
    ]
   ],
   "median_value": null,
@@ -69,44 +69,44 @@
  },
  "cats": {
   "roofing": {
-   "cur": 10,
-   "prev": 12,
+   "cur": 9,
+   "prev": 13,
    "weekly": [
-    2,
     0,
-    7,
-    3,
     4,
+    6,
     3,
-    0,
+    3,
+    1,
+    2,
     3
    ],
    "areas": [
     [
-     "77845",
+     "77840",
      "College Station",
-     6
+     5
     ],
     [
-     "77840",
+     "77845",
      "College Station",
      4
     ]
    ],
-   "median_value": 15109.5,
-   "valued": 10,
+   "median_value": 25000.0,
+   "valued": 9,
    "builders": []
   },
   "windows-doors": {
    "cur": 2,
    "prev": 7,
    "weekly": [
-    0,
-    3,
+    1,
     2,
     2,
-    0,
     2,
+    1,
+    1,
     0,
     0
    ],
@@ -122,81 +122,47 @@
    "builders": []
   },
   "foundation": {
-   "cur": 3,
-   "prev": 3,
+   "cur": 1,
+   "prev": 5,
    "weekly": [
     2,
-    0,
     1,
     0,
     2,
     0,
     0,
-    1
-   ],
-   "areas": [
-    [
-     "77845",
-     "College Station",
-     2
-    ],
-    [
-     "77840",
-     "College Station",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 3,
-   "builders": []
-  },
-  "pools": {
-   "cur": 4,
-   "prev": 2,
-   "weekly": [
-    0,
-    0,
     1,
-    1,
-    1,
-    0,
-    2,
-    1
-   ],
-   "areas": [
-    [
-     "77845",
-     "College Station",
-     3
-    ],
-    [
-     "77840",
-     "College Station",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 4,
-   "builders": []
-  },
-  "additions-remodels": {
-   "cur": 4,
-   "prev": 2,
-   "weekly": [
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    2,
     0
    ],
    "areas": [
     [
      "77845",
      "College Station",
-     3
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 1,
+   "builders": []
+  },
+  "pools": {
+   "cur": 5,
+   "prev": 3,
+   "weekly": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    3
+   ],
+   "areas": [
+    [
+     "77845",
+     "College Station",
+     4
     ],
     [
      "77840",
@@ -205,11 +171,40 @@
     ]
    ],
    "median_value": null,
-   "valued": 3,
+   "valued": 5,
+   "builders": []
+  },
+  "additions-remodels": {
+   "cur": 3,
+   "prev": 2,
+   "weekly": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    0
+   ],
+   "areas": [
+    [
+     "77845",
+     "College Station",
+     2
+    ],
+    [
+     "77840",
+     "College Station",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 2,
    "builders": []
   },
   "demolition": {
-   "cur": 2,
+   "cur": 4,
    "prev": 2,
    "weekly": [
     2,
@@ -218,14 +213,14 @@
     0,
     1,
     0,
-    0,
-    1
+    1,
+    2
    ],
    "areas": [
     [
      "77840",
      "College Station",
-     2
+     4
     ]
    ],
    "median_value": null,
@@ -236,13 +231,13 @@
    "cur": 3,
    "prev": 3,
    "weekly": [
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
     2,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
     0
    ],
    "areas": [
@@ -258,16 +253,16 @@
   },
   "hvac": {
    "cur": 1,
-   "prev": 1,
+   "prev": 0,
    "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
+    0
    ],
    "areas": [
     [
@@ -281,15 +276,15 @@
    "builders": []
   },
   "solar": {
-   "cur": 3,
-   "prev": 1,
+   "cur": 2,
+   "prev": 2,
    "weekly": [
-    0,
     1,
     0,
     0,
     1,
     2,
+    0,
     0,
     0
    ],
@@ -297,11 +292,11 @@
     [
      "77845",
      "College Station",
-     3
+     2
     ]
    ],
    "median_value": null,
-   "valued": 3,
+   "valued": 2,
    "builders": []
   }
  }

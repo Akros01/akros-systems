@@ -1,55 +1,55 @@
 {
  "metro": "austin",
- "built": "2026-12-01",
- "latest": "2026-11-29",
- "end": "2026-11-26",
- "start": "2026-10-30",
+ "built": "2026-12-08",
+ "latest": "2026-12-05",
+ "end": "2026-12-05",
+ "start": "2026-11-08",
  "weeks": [
   [
-   "2026-10-02",
-   "2026-10-08"
+   "2026-10-11",
+   "2026-10-17"
   ],
   [
-   "2026-10-09",
-   "2026-10-15"
+   "2026-10-18",
+   "2026-10-24"
   ],
   [
-   "2026-10-16",
-   "2026-10-22"
+   "2026-10-25",
+   "2026-10-31"
   ],
   [
-   "2026-10-23",
-   "2026-10-29"
+   "2026-11-01",
+   "2026-11-07"
   ],
   [
-   "2026-10-30",
-   "2026-11-05"
+   "2026-11-08",
+   "2026-11-14"
   ],
   [
-   "2026-11-06",
-   "2026-11-12"
+   "2026-11-15",
+   "2026-11-21"
   ],
   [
-   "2026-11-13",
-   "2026-11-19"
+   "2026-11-22",
+   "2026-11-28"
   ],
   [
-   "2026-11-20",
-   "2026-11-26"
+   "2026-11-29",
+   "2026-12-05"
   ]
  ],
  "total": {
-  "cur": 1689,
-  "prev": 1684,
+  "cur": 1589,
+  "prev": 1842,
   "weekly": [
-   341,
-   333,
-   464,
-   546,
-   432,
-   456,
-   428,
-   373
+   379,
+   463,
+   542,
+   458,
+   416,
+   442,
+   299,
+   432
   ],
   "areas": [
    [
@@ -58,109 +58,99 @@
     115
    ],
    [
-    "78747",
-    "Austin",
-    90
-   ],
-   [
     "78744",
     "Austin",
-    89
+    88
+   ],
+   [
+    "78747",
+    "Austin",
+    82
    ],
    [
     "78704",
     "Austin",
-    83
-   ],
-   [
-    "78731",
-    "Austin",
     80
-   ],
-   [
-    "78748",
-    "Austin",
-    79
-   ],
-   [
-    "78703",
-    "Austin",
-    78
-   ],
-   [
-    "78746",
-    "Austin",
-    78
    ],
    [
     "78759",
     "Austin",
-    71
+    76
+   ],
+   [
+    "78748",
+    "Austin",
+    75
+   ],
+   [
+    "78703",
+    "Austin",
+    72
+   ],
+   [
+    "78746",
+    "Austin",
+    72
+   ],
+   [
+    "78731",
+    "Austin",
+    72
    ],
    [
     "78757",
     "Austin",
-    65
-   ],
-   [
-    "78723",
-    "Austin",
-    65
-   ],
-   [
-    "78749",
-    "Austin",
-    63
+    68
    ],
    [
     "78729",
     "Austin",
-    56
+    68
    ],
    [
     "78750",
     "Austin",
-    54
+    59
    ],
    [
-    "78754",
+    "78723",
     "Austin",
-    46
+    56
+   ],
+   [
+    "78749",
+    "Austin",
+    54
    ],
    [
     "78702",
     "Austin",
-    42
-   ],
-   [
-    "78751",
-    "Austin",
-    38
-   ],
-   [
-    "78727",
-    "Austin",
-    37
-   ],
-   [
-    "78758",
-    "Austin",
-    35
+    51
    ],
    [
     "78753",
     "Austin",
-    33
+    35
    ],
    [
-    "78736",
+    "78727",
     "Austin",
-    33
+    34
    ],
    [
-    "78617",
+    "78754",
     "Austin",
-    32
+    30
+   ],
+   [
+    "78751",
+    "Austin",
+    28
+   ],
+   [
+    "78758",
+    "Austin",
+    28
    ],
    [
     "78735",
@@ -170,30 +160,25 @@
    [
     "78730",
     "Austin",
-    26
+    23
    ],
    [
-    "78717",
+    "78617",
     "Austin",
-    25
-   ],
-   [
-    "78734",
-    "Lakeway",
-    20
-   ],
-   [
-    "78724",
-    "Austin",
-    19
+    22
    ],
    [
     "78741",
     "Austin",
-    19
+    22
    ],
    [
-    "78660",
+    "78736",
+    "Austin",
+    21
+   ],
+   [
+    "78724",
     "Austin",
     19
    ],
@@ -203,32 +188,37 @@
     18
    ],
    [
-    "78738",
-    "Bee Cave",
-    15
-   ],
-   [
     "78722",
     "Austin",
-    15
+    18
    ],
    [
-    "78732",
+    "78739",
     "Austin",
-    15
+    17
+   ],
+   [
+    "78717",
+    "Austin",
+    16
    ],
    [
     "78610",
     "Buda",
-    14
+    16
    ],
    [
-    "78733",
+    "78705",
     "Austin",
     14
    ],
    [
-    "78739",
+    "78652",
+    "Austin",
+    14
+   ],
+   [
+    "78660",
     "Austin",
     14
    ],
@@ -238,34 +228,44 @@
     13
    ],
    [
-    "78705",
+    "78752",
     "Austin",
     12
    ],
    [
-    "78752",
+    "78733",
     "Austin",
-    11
+    10
    ],
    [
-    "78652",
-    "Austin",
-    11
+    "78734",
+    "Lakeway",
+    10
    ],
    [
-    "78726",
+    "78738",
+    "Bee Cave",
+    9
+   ],
+   [
+    "78732",
     "Austin",
-    6
+    9
    ],
    [
     "78653",
     "Manor",
+    7
+   ],
+   [
+    "78726",
+    "Austin",
     5
    ],
    [
     "78725",
     "Austin",
-    4
+    5
    ],
    [
     "78728",
@@ -273,12 +273,12 @@
     3
    ],
    [
-    "78737",
+    "78742",
     "Austin",
     1
    ],
    [
-    "78742",
+    "78737",
     "Austin",
     1
    ]
@@ -288,34 +288,30 @@
   "builders": [
    [
     "Base Power",
-    336
+    210
    ],
    [
     "Strand Brothers Service Experts",
-    68
-   ],
-   [
-    "Radiant Plumbing And Air Conditioning",
-    37
+    75
    ],
    [
     "Mill Creek Residential Sfr",
-    33
+    54
    ],
    [
-    "McCullough Heating & Air",
-    25
-   ],
-   [
-    "Service Wizard LLC",
-    22
+    "Radiant Plumbing And Air Conditioning",
+    38
    ],
    [
     "Stan's Heating, Air, Plumbing, & Electrical",
+    27
+   ],
+   [
+    "Radiant Plumbing & Ac",
     21
    ],
    [
-    "Gl Hunt Foundation Repair",
+    "Paradisa Homes, LLC",
     18
    ],
    [
@@ -323,40 +319,79 @@
     18
    ],
    [
-    "American Residential Services (Ars)",
+    "Sweetwater Home Services",
+    17
+   ],
+   [
+    "Reliant Plumbing",
     17
    ]
   ]
  },
  "cats": {
-  "electrical-service": {
-   "cur": 106,
-   "prev": 143,
+  "irrigation": {
+   "cur": 159,
+   "prev": 224,
    "weekly": [
-    39,
-    29,
-    35,
-    40,
-    26,
-    31,
-    26,
-    23
+    60,
+    27,
+    56,
+    81,
+    34,
+    48,
+    27,
+    50
    ],
    "areas": [
     [
-     "78745",
+     "78744",
      "Austin",
-     15
+     31
     ],
     [
-     "78746",
+     "78747",
+     "Austin",
+     28
+    ],
+    [
+     "78610",
+     "Buda",
+     16
+    ],
+    [
+     "78652",
+     "Austin",
+     14
+    ],
+    [
+     "78660",
+     "Austin",
+     10
+    ],
+    [
+     "78703",
      "Austin",
      9
     ],
     [
-     "78759",
+     "78653",
+     "Manor",
+     6
+    ],
+    [
+     "78746",
      "Austin",
-     8
+     6
+    ],
+    [
+     "78736",
+     "Austin",
+     5
+    ],
+    [
+     "78731",
+     "Austin",
+     5
     ],
     [
      "78704",
@@ -364,107 +399,456 @@
      5
     ],
     [
-     "78749",
+     "78754",
+     "Austin",
+     4
+    ],
+    [
+     "78757",
+     "Austin",
+     3
+    ],
+    [
+     "78750",
+     "Austin",
+     3
+    ],
+    [
+     "78617",
+     "Austin",
+     3
+    ],
+    [
+     "78748",
+     "Austin",
+     2
+    ],
+    [
+     "78702",
+     "Austin",
+     2
+    ],
+    [
+     "78759",
+     "Austin",
+     2
+    ],
+    [
+     "78723",
+     "Austin",
+     1
+    ],
+    [
+     "78730",
+     "Austin",
+     1
+    ],
+    [
+     "78739",
+     "Austin",
+     1
+    ],
+    [
+     "78721",
+     "Austin",
+     1
+    ],
+    [
+     "78722",
+     "Austin",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "M-I Homes Of Austin, LLC",
+     5
+    ]
+   ]
+  },
+  "repairs": {
+   "cur": 224,
+   "prev": 223,
+   "weekly": [
+    58,
+    65,
+    47,
+    53,
+    49,
+    56,
+    46,
+    73
+   ],
+   "areas": [
+    [
+     "78745",
+     "Austin",
+     29
+    ],
+    [
+     "78723",
+     "Austin",
+     16
+    ],
+    [
+     "78748",
+     "Austin",
+     13
+    ],
+    [
+     "78744",
+     "Austin",
+     12
+    ],
+    [
+     "78741",
+     "Austin",
+     11
+    ],
+    [
+     "78753",
+     "Austin",
+     10
+    ],
+    [
+     "78754",
+     "Austin",
+     10
+    ],
+    [
+     "78703",
+     "Austin",
+     9
+    ],
+    [
+     "78757",
+     "Austin",
+     9
+    ],
+    [
+     "78727",
+     "Austin",
+     8
+    ],
+    [
+     "78750",
+     "Austin",
+     8
+    ],
+    [
+     "78724",
+     "Austin",
+     7
+    ],
+    [
+     "78704",
+     "Austin",
+     7
+    ],
+    [
+     "78759",
+     "Austin",
+     7
+    ],
+    [
+     "78751",
+     "Austin",
+     6
+    ],
+    [
+     "78617",
+     "Austin",
+     6
+    ],
+    [
+     "78758",
+     "Austin",
+     6
+    ],
+    [
+     "78731",
+     "Austin",
+     6
+    ],
+    [
+     "78747",
+     "Austin",
+     6
+    ],
+    [
+     "78702",
      "Austin",
      5
+    ],
+    [
+     "78749",
+     "Austin",
+     4
+    ],
+    [
+     "78735",
+     "Austin",
+     4
+    ],
+    [
+     "78721",
+     "Austin",
+     4
+    ],
+    [
+     "78739",
+     "Austin",
+     3
+    ],
+    [
+     "78725",
+     "Austin",
+     3
+    ],
+    [
+     "78717",
+     "Austin",
+     3
+    ],
+    [
+     "78756",
+     "Austin",
+     2
+    ],
+    [
+     "78730",
+     "Austin",
+     2
+    ],
+    [
+     "78705",
+     "Austin",
+     2
+    ],
+    [
+     "78746",
+     "Austin",
+     2
+    ],
+    [
+     "78722",
+     "Austin",
+     1
+    ],
+    [
+     "78752",
+     "Austin",
+     1
+    ],
+    [
+     "78737",
+     "Austin",
+     1
     ],
     [
      "78729",
      "Austin",
-     5
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 8,
+   "builders": [
+    [
+     "Pappas Roofing And Construction",
+     16
+    ],
+    [
+     "Gl Hunt Foundation Repair",
+     16
+    ],
+    [
+     "Foundation Support Specialists",
+     14
+    ],
+    [
+     "Douglas Foundation Repair",
+     11
+    ],
+    [
+     "Olshan Foundation Repair",
+     10
+    ],
+    [
+     "Wheels On Texas",
+     10
+    ],
+    [
+     "We Level It {Formally Centex House Leveling}",
+     10
+    ],
+    [
+     "Home Depot USA Inc",
+     9
+    ],
+    [
+     "Pwd-Austin, LLC (D/B/A Or Registered Trade Name) Pella Windows & Doors Of Austin",
+     9
+    ],
+    [
+     "Renewal By Andersen",
+     8
+    ]
+   ]
+  },
+  "water-heaters": {
+   "cur": 178,
+   "prev": 184,
+   "weekly": [
+    24,
+    60,
+    62,
+    38,
+    47,
+    52,
+    22,
+    57
+   ],
+   "areas": [
+    [
+     "78759",
+     "Austin",
+     19
+    ],
+    [
+     "78749",
+     "Austin",
+     16
+    ],
+    [
+     "78750",
+     "Austin",
+     15
+    ],
+    [
+     "78748",
+     "Austin",
+     12
+    ],
+    [
+     "78745",
+     "Austin",
+     12
+    ],
+    [
+     "78731",
+     "Austin",
+     9
+    ],
+    [
+     "78717",
+     "Austin",
+     9
+    ],
+    [
+     "78744",
+     "Austin",
+     8
+    ],
+    [
+     "78746",
+     "Austin",
+     7
+    ],
+    [
+     "78736",
+     "Austin",
+     7
     ],
     [
      "78757",
+     "Austin",
+     7
+    ],
+    [
+     "78727",
+     "Austin",
+     7
+    ],
+    [
+     "78753",
+     "Austin",
+     5
+    ],
+    [
+     "78730",
+     "Austin",
+     5
+    ],
+    [
+     "78747",
      "Austin",
      5
     ],
     [
      "78758",
      "Austin",
-     4
+     5
     ],
     [
-     "78748",
-     "Austin",
-     4
-    ],
-    [
-     "78727",
-     "Austin",
-     4
-    ],
-    [
-     "78752",
+     "78729",
      "Austin",
      4
     ],
     [
      "78723",
      "Austin",
+     4
+    ],
+    [
+     "78722",
+     "Austin",
      3
     ],
     [
-     "78747",
+     "78752",
      "Austin",
      3
+    ],
+    [
+     "78739",
+     "Austin",
+     2
+    ],
+    [
+     "78704",
+     "Austin",
+     2
     ],
     [
      "78702",
      "Austin",
-     3
-    ],
-    [
-     "78753",
-     "Austin",
-     3
-    ],
-    [
-     "78741",
-     "Austin",
-     3
-    ],
-    [
-     "78734",
-     "Lakeway",
      2
     ],
     [
-     "78750",
+     "78721",
      "Austin",
      2
-    ],
-    [
-     "78731",
-     "Austin",
-     2
-    ],
-    [
-     "78733",
-     "Austin",
-     2
-    ],
-    [
-     "78744",
-     "Austin",
-     2
-    ],
-    [
-     "78717",
-     "Austin",
-     1
-    ],
-    [
-     "78736",
-     "Austin",
-     1
     ],
     [
      "78751",
      "Austin",
+     2
+    ],
+    [
+     "78735",
+     "Austin",
+     2
+    ],
+    [
+     "78726",
+     "Austin",
      1
     ],
     [
-     "78721",
+     "78705",
      "Austin",
      1
     ],
@@ -474,43 +858,8 @@
      1
     ],
     [
-     "78754",
+     "78703",
      "Austin",
-     1
-    ],
-    [
-     "78739",
-     "Austin",
-     1
-    ],
-    [
-     "78732",
-     "Austin",
-     1
-    ],
-    [
-     "78735",
-     "Austin",
-     1
-    ],
-    [
-     "78724",
-     "Austin",
-     1
-    ],
-    [
-     "78722",
-     "Austin",
-     1
-    ],
-    [
-     "78738",
-     "Bee Cave",
-     1
-    ],
-    [
-     "78660",
-     "Pflugerville",
      1
     ]
    ],
@@ -518,73 +867,78 @@
    "valued": 0,
    "builders": [
     [
-     "Radiant Plumbing And Air Conditioning",
-     7
+     "Radiant Plumbing & Ac",
+     21
     ],
     [
-     "Eskew Electric",
-     5
+     "Sweetwater Home Services",
+     17
     ],
     [
-     "Brown Service Company",
-     3
+     "Reliant Plumbing",
+     17
     ],
     [
-     "Mister Sparky Austin",
-     3
+     "Stan's Heating, Air, & Plumbing",
+     16
     ],
     [
-     "Jrw Electric",
-     3
+     "Abc Home & Commercial Service",
+     11
+    ],
+    [
+     "American Residential Services (Ars) - Rescue Rooter",
+     10
+    ],
+    [
+     "Strand Brothers",
+     9
+    ],
+    [
+     "Proven Plumbing LLC",
+     9
+    ],
+    [
+     "New Abacus, LLC",
+     8
     ],
     [
      "Salt Light & Electric",
-     3
-    ],
-    [
-     "Power Home Remodeling",
-     3
-    ],
-    [
-     "Klock's Electric",
-     3
-    ],
-    [
-     "Fox Service Company",
-     3
-    ],
-    [
-     "Ies Residential, Inc",
-     3
+     7
     ]
    ]
   },
   "pools": {
-   "cur": 39,
-   "prev": 81,
+   "cur": 55,
+   "prev": 74,
    "weekly": [
-    15,
-    22,
-    16,
-    28,
+    20,
+    19,
+    26,
+    9,
+    11,
+    10,
     7,
-    14,
-    12,
-    6
+    27
    ],
    "areas": [
     [
      "78704",
      "Austin",
-     7
+     10
     ],
     [
-     "78731",
+     "78745",
+     "Austin",
+     6
+    ],
+    [
+     "78702",
      "Austin",
      5
     ],
     [
-     "78745",
+     "78731",
      "Austin",
      5
     ],
@@ -594,19 +948,19 @@
      4
     ],
     [
+     "78744",
+     "Austin",
+     4
+    ],
+    [
      "78746",
      "Austin",
-     3
+     4
     ],
     [
      "78727",
      "Austin",
-     2
-    ],
-    [
-     "78739",
-     "Austin",
-     2
+     3
     ],
     [
      "78757",
@@ -614,9 +968,39 @@
      2
     ],
     [
-     "78744",
+     "78741",
      "Austin",
      2
+    ],
+    [
+     "78747",
+     "Austin",
+     1
+    ],
+    [
+     "78724",
+     "Austin",
+     1
+    ],
+    [
+     "78729",
+     "Austin",
+     1
+    ],
+    [
+     "78730",
+     "Austin",
+     1
+    ],
+    [
+     "78750",
+     "Austin",
+     1
+    ],
+    [
+     "78739",
+     "Austin",
+     1
     ],
     [
      "78749",
@@ -630,168 +1014,6 @@
     ],
     [
      "78748",
-     "Austin",
-     1
-    ],
-    [
-     "78732",
-     "Austin",
-     1
-    ],
-    [
-     "78759",
-     "Austin",
-     1
-    ],
-    [
-     "78756",
-     "Austin",
-     1
-    ],
-    [
-     "78750",
-     "Austin",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 1,
-   "builders": [
-    [
-     "Cody Pools, Inc",
-     9
-    ],
-    [
-     "Denali Pools LLC",
-     5
-    ],
-    [
-     "Drew Homes",
-     2
-    ]
-   ]
-  },
-  "new-homes": {
-   "cur": 168,
-   "prev": 173,
-   "weekly": [
-    52,
-    32,
-    38,
-    51,
-    31,
-    45,
-    46,
-    46
-   ],
-   "areas": [
-    [
-     "78729",
-     "Austin",
-     33
-    ],
-    [
-     "78747",
-     "Austin",
-     22
-    ],
-    [
-     "78744",
-     "Austin",
-     18
-    ],
-    [
-     "78704",
-     "Austin",
-     12
-    ],
-    [
-     "78745",
-     "Austin",
-     11
-    ],
-    [
-     "78702",
-     "Austin",
-     11
-    ],
-    [
-     "78617",
-     "Austin",
-     9
-    ],
-    [
-     "78751",
-     "Austin",
-     8
-    ],
-    [
-     "78703",
-     "Austin",
-     6
-    ],
-    [
-     "78754",
-     "Austin",
-     6
-    ],
-    [
-     "78723",
-     "Austin",
-     6
-    ],
-    [
-     "78750",
-     "Austin",
-     5
-    ],
-    [
-     "78705",
-     "Austin",
-     4
-    ],
-    [
-     "78746",
-     "Austin",
-     3
-    ],
-    [
-     "78731",
-     "Austin",
-     3
-    ],
-    [
-     "78721",
-     "Austin",
-     2
-    ],
-    [
-     "78752",
-     "Austin",
-     2
-    ],
-    [
-     "78757",
-     "Austin",
-     2
-    ],
-    [
-     "78653",
-     "Austin",
-     1
-    ],
-    [
-     "78736",
-     "Austin",
-     1
-    ],
-    [
-     "78759",
-     "Austin",
-     1
-    ],
-    [
-     "78758",
      "Austin",
      1
     ],
@@ -805,155 +1027,152 @@
    "valued": 2,
    "builders": [
     [
-     "Mill Creek Residential Sfr",
-     33
+     "Cody Pools, Inc",
+     9
     ],
     [
-     "Perry Homes LLC",
-     8
-    ],
-    [
-     "Taylor Morrison Of Texas, Inc",
-     8
-    ],
-    [
-     "Greater General Construction LLC",
-     8
-    ],
-    [
-     "New Home Co",
-     6
-    ],
-    [
-     "Trophy Signature Homes",
+     "Paradisa Homes, LLC",
      5
     ],
     [
-     "Kb Home",
-     5
-    ],
-    [
-     "Prominence Homes, LLC",
+     "Golden Hour Pools",
      4
     ],
     [
-     "Joseph Companies",
-     4
+     "Denali Pools LLC",
+     3
     ],
     [
-     "Drb Homes",
-     4
+     "Rivendale Homes Texas LLC/ Pavillian Communities Texas, LLC",
+     2
+    ],
+    [
+     "Anthony & Sylvan Pools Corporation",
+     2
+    ],
+    [
+     "Avery Building Company",
+     2
+    ],
+    [
+     "Drew Homes",
+     2
     ]
    ]
   },
-  "repairs": {
-   "cur": 199,
-   "prev": 237,
+  "hvac": {
+   "cur": 303,
+   "prev": 304,
    "weekly": [
-    62,
-    53,
-    62,
-    60,
-    48,
-    47,
-    59,
-    45
+    56,
+    91,
+    94,
+    63,
+    105,
+    67,
+    51,
+    80
    ],
    "areas": [
     [
      "78748",
      "Austin",
-     16
-    ],
-    [
-     "78723",
-     "Austin",
-     14
+     27
     ],
     [
      "78745",
      "Austin",
-     10
-    ],
-    [
-     "78744",
-     "Austin",
-     10
-    ],
-    [
-     "78747",
-     "Austin",
-     10
-    ],
-    [
-     "78741",
-     "Austin",
-     10
-    ],
-    [
-     "78703",
-     "Austin",
-     9
-    ],
-    [
-     "78750",
-     "Austin",
-     9
-    ],
-    [
-     "78727",
-     "Austin",
-     9
-    ],
-    [
-     "78754",
-     "Austin",
-     9
+     22
     ],
     [
      "78731",
      "Austin",
-     8
+     20
+    ],
+    [
+     "78749",
+     "Austin",
+     19
+    ],
+    [
+     "78703",
+     "Austin",
+     18
     ],
     [
      "78759",
+     "Austin",
+     18
+    ],
+    [
+     "78757",
+     "Austin",
+     16
+    ],
+    [
+     "78750",
+     "Austin",
+     14
+    ],
+    [
+     "78723",
+     "Austin",
+     13
+    ],
+    [
+     "78753",
+     "Austin",
+     13
+    ],
+    [
+     "78704",
+     "Austin",
+     12
+    ],
+    [
+     "78746",
+     "Austin",
+     9
+    ],
+    [
+     "78744",
+     "Austin",
+     8
+    ],
+    [
+     "78751",
+     "Austin",
+     8
+    ],
+    [
+     "78727",
+     "Austin",
+     8
+    ],
+    [
+     "78739",
      "Austin",
      8
     ],
     [
      "78758",
      "Austin",
-     7
+     8
     ],
     [
-     "78749",
+     "78735",
      "Austin",
      7
     ],
     [
-     "78757",
+     "78702",
      "Austin",
      7
     ],
     [
-     "78729",
+     "78747",
      "Austin",
-     5
-    ],
-    [
-     "78617",
-     "Austin",
-     5
-    ],
-    [
-     "78753",
-     "Austin",
-     5
-    ],
-    [
-     "78724",
-     "Austin",
-     5
+     6
     ],
     [
      "78721",
@@ -961,67 +1180,67 @@
      5
     ],
     [
-     "78704",
+     "78754",
      "Austin",
      5
     ],
     [
-     "78751",
-     "Austin",
-     5
-    ],
-    [
-     "78717",
+     "78722",
      "Austin",
      4
     ],
     [
-     "78702",
+     "78726",
      "Austin",
-     3
-    ],
-    [
-     "78705",
-     "Austin",
-     2
-    ],
-    [
-     "78746",
-     "Austin",
-     2
-    ],
-    [
-     "78735",
-     "Austin",
-     2
-    ],
-    [
-     "78725",
-     "Austin",
-     2
-    ],
-    [
-     "78737",
-     "Austin",
-     1
+     4
     ],
     [
      "78756",
      "Austin",
-     1
+     3
     ],
     [
-     "78739",
+     "78741",
      "Austin",
-     1
+     3
+    ],
+    [
+     "78724",
+     "Austin",
+     3
     ],
     [
      "78736",
      "Austin",
+     2
+    ],
+    [
+     "78729",
+     "Austin",
+     2
+    ],
+    [
+     "78730",
+     "Austin",
+     2
+    ],
+    [
+     "78617",
+     "Austin",
+     2
+    ],
+    [
+     "78717",
+     "Austin",
+     2
+    ],
+    [
+     "78752",
+     "Austin",
      1
     ],
     [
-     "78738",
+     "78725",
      "Austin",
      1
     ],
@@ -1029,79 +1248,84 @@
      "78732",
      "Austin",
      1
+    ],
+    [
+     "78705",
+     "Austin",
+     1
+    ],
+    [
+     "78660",
+     "Austin",
+     1
     ]
    ],
    "median_value": null,
-   "valued": 8,
+   "valued": 0,
    "builders": [
     [
-     "Gl Hunt Foundation Repair",
-     18
+     "Strand Brothers Service Experts",
+     75
     ],
     [
-     "We Level It {Formally Centex House Leveling}",
+     "Radiant Plumbing And Air Conditioning",
+     32
+    ],
+    [
+     "Stan's Heating, Air, Plumbing, & Electrical",
+     27
+    ],
+    [
+     "McCullough Heating & Air",
+     17
+    ],
+    [
+     "American Residential Services (Ars)",
      16
     ],
     [
-     "Home Depot USA Inc",
-     13
+     "Service Wizard LLC",
+     16
     ],
     [
-     "Foundation Support Specialists",
-     12
+     "Alamo Austin Air Conditioning & Heating Inc",
+     11
     ],
     [
-     "Douglas Foundation Repair",
-     12
+     "Abc Home And Commercial Services",
+     8
     ],
     [
-     "Pwd-Austin, LLC (D/B/A Or Registered Trade Name) Pella Windows & Doors Of Austin",
-     10
+     "Salt Light & Electric",
+     7
     ],
     [
-     "Olshan Foundation Repair",
-     9
-    ],
-    [
-     "Renewal By Andersen",
-     9
-    ],
-    [
-     "Wheels On Texas",
+     "The Solution Finders Ac & Heating",
      6
-    ],
-    [
-     "Level Best Foundation Repair Inc",
-     5
     ]
    ]
   },
-  "additions-remodels": {
-   "cur": 83,
-   "prev": 103,
+  "demolition": {
+   "cur": 46,
+   "prev": 60,
    "weekly": [
-    24,
-    19,
-    29,
-    31,
-    23,
-    27,
     16,
+    12,
+    23,
+    9,
+    16,
+    8,
+    5,
     17
    ],
    "areas": [
     [
      "78745",
      "Austin",
-     14
+     9
     ],
     [
-     "78731",
-     "Austin",
-     8
-    ],
-    [
-     "78750",
+     "78757",
      "Austin",
      6
     ],
@@ -1111,19 +1335,19 @@
      6
     ],
     [
-     "78735",
+     "78702",
      "Austin",
-     4
+     6
     ],
     [
      "78746",
      "Austin",
-     4
+     5
     ],
     [
-     "78757",
+     "78731",
      "Austin",
-     4
+     5
     ],
     [
      "78703",
@@ -1131,12 +1355,124 @@
      4
     ],
     [
-     "78721",
+     "78747",
+     "Austin",
+     1
+    ],
+    [
+     "78730",
+     "Austin",
+     1
+    ],
+    [
+     "78756",
+     "Austin",
+     1
+    ],
+    [
+     "78727",
+     "Austin",
+     1
+    ],
+    [
+     "78744",
+     "Austin",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Paradisa Homes, LLC",
+     6
+    ],
+    [
+     "Canedo Builders",
+     5
+    ],
+    [
+     "Dar Construction",
+     4
+    ],
+    [
+     "Venditti, LLC",
+     3
+    ],
+    [
+     "Zach Savage Homes, LLC",
+     3
+    ],
+    [
+     "Rivendale Homes Texas LLC/ Pavillian Communities Texas, LLC",
+     3
+    ],
+    [
+     "Moore-Tate Projects And Design, LLC",
+     2
+    ],
+    [
+     "Cody Pools, Inc",
+     2
+    ]
+   ]
+  },
+  "additions-remodels": {
+   "cur": 77,
+   "prev": 106,
+   "weekly": [
+    20,
+    28,
+    34,
+    24,
+    22,
+    18,
+    15,
+    22
+   ],
+   "areas": [
+    [
+     "78731",
+     "Austin",
+     8
+    ],
+    [
+     "78745",
+     "Austin",
+     8
+    ],
+    [
+     "78704",
+     "Austin",
+     7
+    ],
+    [
+     "78703",
+     "Austin",
+     6
+    ],
+    [
+     "78757",
+     "Austin",
+     5
+    ],
+    [
+     "78735",
      "Austin",
      4
     ],
     [
-     "78723",
+     "78756",
+     "Austin",
+     4
+    ],
+    [
+     "78750",
+     "Austin",
+     4
+    ],
+    [
+     "78746",
      "Austin",
      4
     ],
@@ -1148,15 +1484,25 @@
     [
      "78759",
      "Austin",
-     2
+     3
     ],
     [
      "78722",
      "Austin",
+     3
+    ],
+    [
+     "78749",
+     "Austin",
      2
     ],
     [
-     "78756",
+     "78721",
+     "Austin",
+     2
+    ],
+    [
+     "78723",
      "Austin",
      2
     ],
@@ -1166,14 +1512,19 @@
      2
     ],
     [
-     "78749",
+     "78724",
      "Austin",
      2
     ],
     [
-     "78724",
+     "78739",
      "Austin",
-     2
+     1
+    ],
+    [
+     "78752",
+     "Austin",
+     1
     ],
     [
      "78751",
@@ -1204,34 +1555,18 @@
      "78729",
      "Austin",
      1
-    ],
-    [
-     "78732",
-     "Austin",
-     1
-    ],
-    [
-     "78730",
-     "Austin",
-     1
-    ],
-    [
-     "78758",
-     "Austin",
-     1
-    ],
-    [
-     "78753",
-     "Austin",
-     1
     ]
    ],
    "median_value": null,
-   "valued": 6,
+   "valued": 5,
    "builders": [
     [
-     "Nuhorizon Remodeling",
+     "True Grid 360 LLC",
      3
+    ],
+    [
+     "Mep Service And Repair",
+     2
     ],
     [
      "Together Design & Build",
@@ -1242,125 +1577,242 @@
      2
     ],
     [
-     "Austin Deck Company",
-     2
-    ],
-    [
      "Fast Forward Construction And Remodeling LLC",
-     2
-    ],
-    [
-     "Lfm Development Inc",
      2
     ]
    ]
   },
-  "water-heaters": {
-   "cur": 162,
+  "new-homes": {
+   "cur": 204,
    "prev": 158,
    "weekly": [
-    16,
-    24,
-    39,
-    79,
-    32,
+    34,
     45,
-    43,
-    42
+    41,
+    38,
+    47,
+    55,
+    30,
+    72
    ],
    "areas": [
     [
-     "78745",
+     "78729",
      "Austin",
-     14
+     54
     ],
     [
-     "78759",
+     "78704",
      "Austin",
-     13
+     19
     ],
     [
-     "78749",
+     "78747",
      "Austin",
-     11
-    ],
-    [
-     "78748",
-     "Austin",
-     10
-    ],
-    [
-     "78750",
-     "Austin",
-     9
-    ],
-    [
-     "78731",
-     "Austin",
-     9
-    ],
-    [
-     "78717",
-     "Austin",
-     8
-    ],
-    [
-     "78727",
-     "Austin",
-     8
-    ],
-    [
-     "78757",
-     "Austin",
-     8
+     19
     ],
     [
      "78744",
      "Austin",
+     17
+    ],
+    [
+     "78702",
+     "Austin",
+     14
+    ],
+    [
+     "78745",
+     "Austin",
+     9
+    ],
+    [
+     "78617",
+     "Austin",
      8
     ],
     [
-     "78736",
+     "78751",
+     "Austin",
+     8
+    ],
+    [
+     "78705",
      "Austin",
      6
     ],
     [
-     "78729",
+     "78746",
      "Austin",
      6
+    ],
+    [
+     "78754",
+     "Austin",
+     6
+    ],
+    [
+     "78703",
+     "Austin",
+     5
+    ],
+    [
+     "78741",
+     "Austin",
+     5
+    ],
+    [
+     "78750",
+     "Austin",
+     5
+    ],
+    [
+     "78722",
+     "Austin",
+     4
+    ],
+    [
+     "78723",
+     "Austin",
+     4
+    ],
+    [
+     "78757",
+     "Austin",
+     2
+    ],
+    [
+     "78731",
+     "Austin",
+     2
+    ],
+    [
+     "78721",
+     "Austin",
+     2
+    ],
+    [
+     "78752",
+     "Austin",
+     2
+    ],
+    [
+     "78748",
+     "Austin",
+     1
     ],
     [
      "78730",
      "Austin",
-     5
+     1
+    ],
+    [
+     "78742",
+     "Austin",
+     1
+    ],
+    [
+     "78653",
+     "Austin",
+     1
+    ],
+    [
+     "78736",
+     "Austin",
+     1
+    ],
+    [
+     "78759",
+     "Austin",
+     1
     ],
     [
      "78758",
      "Austin",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Mill Creek Residential Sfr",
+     54
+    ],
+    [
+     "Greater General Construction LLC",
+     8
+    ],
+    [
+     "Kb Home",
+     7
+    ],
+    [
+     "Perry Homes LLC",
+     7
+    ],
+    [
+     "Paradisa Homes, LLC",
+     6
+    ],
+    [
+     "Taylor Morrison Of Texas, Inc",
+     6
+    ],
+    [
+     "New Home Co",
+     6
+    ],
+    [
+     "Canedo Builders",
      5
     ],
     [
+     "Trophy Signature Homes",
+     5
+    ],
+    [
+     "Hoch Construction LLC",
+     4
+    ]
+   ]
+  },
+  "electrical-service": {
+   "cur": 93,
+   "prev": 132,
+   "weekly": [
+    29,
+    40,
+    37,
+    26,
+    36,
+    21,
+    15,
+    21
+   ],
+   "areas": [
+    [
+     "78759",
+     "Austin",
+     11
+    ],
+    [
+     "78745",
+     "Austin",
+     11
+    ],
+    [
      "78746",
+     "Austin",
+     10
+    ],
+    [
+     "78757",
      "Austin",
      5
     ],
     [
      "78723",
-     "Austin",
-     5
-    ],
-    [
-     "78747",
-     "Austin",
-     4
-    ],
-    [
-     "78735",
-     "Austin",
-     4
-    ],
-    [
-     "78751",
      "Austin",
      4
     ],
@@ -1370,37 +1822,87 @@
      4
     ],
     [
-     "78752",
-     "Austin",
-     2
-    ],
-    [
      "78702",
      "Austin",
-     2
+     4
     ],
     [
-     "78722",
+     "78758",
+     "Austin",
+     4
+    ],
+    [
+     "78748",
+     "Austin",
+     4
+    ],
+    [
+     "78750",
+     "Austin",
+     3
+    ],
+    [
+     "78747",
+     "Austin",
+     3
+    ],
+    [
+     "78729",
+     "Austin",
+     3
+    ],
+    [
+     "78752",
+     "Austin",
+     3
+    ],
+    [
+     "78744",
      "Austin",
      2
     ],
     [
-     "78739",
+     "78703",
      "Austin",
      2
     ],
     [
-     "78754",
+     "78704",
      "Austin",
      2
     ],
     [
-     "78721",
+     "78734",
+     "Lakeway",
+     2
+    ],
+    [
+     "78727",
+     "Austin",
+     2
+    ],
+    [
+     "78705",
      "Austin",
      1
     ],
     [
-     "78705",
+     "78717",
+     "Austin",
+     1
+    ],
+    [
+     "78736",
+     "Austin",
+     1
+    ],
+    [
+     "78751",
+     "Austin",
+     1
+    ],
+    [
+     "78721",
      "Austin",
      1
     ],
@@ -1410,177 +1912,17 @@
      1
     ],
     [
-     "78704",
+     "78731",
      "Austin",
      1
-    ],
-    [
-     "78703",
-     "Austin",
-     1
-    ],
-    [
-     "78741",
-     "Austin",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Radiant Plumbing & Ac",
-     16
-    ],
-    [
-     "American Residential Services (Ars) - Rescue Rooter",
-     14
-    ],
-    [
-     "Reliant Plumbing",
-     13
-    ],
-    [
-     "Stan's Heating, Air, & Plumbing",
-     12
-    ],
-    [
-     "Proven Plumbing LLC",
-     10
-    ],
-    [
-     "Sweetwater Home Services",
-     9
-    ],
-    [
-     "New Abacus, LLC",
-     9
-    ],
-    [
-     "Abc Home & Commercial Service",
-     8
-    ],
-    [
-     "Salt Light & Electric",
-     7
-    ],
-    [
-     "United States Home Services (Ushs)",
-     6
-    ]
-   ]
-  },
-  "irrigation": {
-   "cur": 193,
-   "prev": 169,
-   "weekly": [
-    25,
-    46,
-    42,
-    56,
-    79,
-    38,
-    41,
-    35
-   ],
-   "areas": [
-    [
-     "78744",
-     "Austin",
-     37
-    ],
-    [
-     "78747",
-     "Austin",
-     30
     ],
     [
      "78754",
      "Austin",
-     16
-    ],
-    [
-     "78610",
-     "Buda",
-     14
-    ],
-    [
-     "78736",
-     "Austin",
-     14
-    ],
-    [
-     "78660",
-     "Austin",
-     11
-    ],
-    [
-     "78652",
-     "Austin",
-     11
-    ],
-    [
-     "78617",
-     "Austin",
-     10
-    ],
-    [
-     "78704",
-     "Austin",
-     8
-    ],
-    [
-     "78746",
-     "Austin",
-     5
-    ],
-    [
-     "78703",
-     "Austin",
-     5
-    ],
-    [
-     "78757",
-     "Austin",
-     5
-    ],
-    [
-     "78653",
-     "Manor",
-     4
-    ],
-    [
-     "78745",
-     "Austin",
-     4
-    ],
-    [
-     "78731",
-     "Austin",
-     3
-    ],
-    [
-     "78723",
-     "Austin",
-     2
-    ],
-    [
-     "78730",
-     "Austin",
-     2
-    ],
-    [
-     "78748",
-     "Austin",
-     2
-    ],
-    [
-     "78702",
-     "Austin",
      1
     ],
     [
-     "78759",
+     "78733",
      "Austin",
      1
     ],
@@ -1590,22 +1932,227 @@
      1
     ],
     [
-     "78722",
+     "78732",
      "Austin",
      1
     ],
     [
-     "78721",
+     "78735",
      "Austin",
      1
     ],
     [
-     "78726",
+     "78749",
      "Austin",
      1
+    ],
+    [
+     "78724",
+     "Austin",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": [
+    [
+     "Radiant Plumbing And Air Conditioning",
+     6
+    ],
+    [
+     "Salt Light & Electric",
+     4
+    ],
+    [
+     "Charge Pro LLC",
+     3
+    ],
+    [
+     "Malco Electric",
+     3
+    ],
+    [
+     "Brown Service Company",
+     3
+    ],
+    [
+     "Power Home Remodeling",
+     3
+    ],
+    [
+     "Ies Residential, Inc",
+     3
+    ],
+    [
+     "Fox Service Company",
+     3
+    ],
+    [
+     "Hart Electrical Services",
+     2
+    ],
+    [
+     "Amigos Electric",
+     2
+    ]
+   ]
+  },
+  "batteries": {
+   "cur": 210,
+   "prev": 317,
+   "weekly": [
+    48,
+    62,
+    100,
+    107,
+    43,
+    90,
+    76,
+    1
+   ],
+   "areas": [
+    [
+     "78746",
+     "Austin",
+     18
+    ],
+    [
+     "78759",
+     "Austin",
+     15
+    ],
+    [
+     "78703",
+     "Austin",
+     12
+    ],
+    [
+     "78748",
+     "Austin",
+     12
+    ],
+    [
+     "78757",
+     "Austin",
+     11
+    ],
+    [
+     "78749",
+     "Austin",
+     11
+    ],
+    [
+     "78730",
+     "Austin",
+     10
+    ],
+    [
+     "78704",
+     "Austin",
+     10
+    ],
+    [
+     "78731",
+     "Austin",
+     10
+    ],
+    [
+     "78747",
+     "Austin",
+     9
+    ],
+    [
+     "78734",
+     "Lakeway",
+     8
+    ],
+    [
+     "78738",
+     "Bee Cave",
+     8
+    ],
+    [
+     "78723",
+     "Austin",
+     7
+    ],
+    [
+     "78745",
+     "Austin",
+     7
+    ],
+    [
+     "78735",
+     "Austin",
+     7
+    ],
+    [
+     "78733",
+     "Austin",
+     6
+    ],
+    [
+     "78732",
+     "Austin",
+     6
     ],
     [
      "78750",
+     "Austin",
+     5
+    ],
+    [
+     "78724",
+     "Austin",
+     4
+    ],
+    [
+     "78758",
+     "Austin",
+     4
+    ],
+    [
+     "78736",
+     "Austin",
+     4
+    ],
+    [
+     "78756",
+     "Austin",
+     3
+    ],
+    [
+     "78744",
+     "Austin",
+     3
+    ],
+    [
+     "78727",
+     "Austin",
+     3
+    ],
+    [
+     "78753",
+     "Austin",
+     3
+    ],
+    [
+     "78754",
+     "Austin",
+     2
+    ],
+    [
+     "78729",
+     "Austin",
+     2
+    ],
+    [
+     "78722",
+     "Austin",
+     2
+    ],
+    [
+     "78721",
      "Austin",
      1
     ],
@@ -1615,38 +2162,83 @@
      1
     ],
     [
-     "78729",
+     "78617",
      "Austin",
      1
     ],
     [
-     "78753",
+     "78702",
+     "Austin",
+     1
+    ],
+    [
+     "78728",
+     "Austin",
+     1
+    ],
+    [
+     "78705",
+     "Austin",
+     1
+    ],
+    [
+     "78741",
+     "Austin",
+     1
+    ],
+    [
+     "78660",
      "Austin",
      1
     ]
    ],
    "median_value": null,
    "valued": 0,
-   "builders": []
+   "builders": [
+    [
+     "Base Power",
+     209
+    ]
+   ]
   },
   "accessory": {
-   "cur": 6,
+   "cur": 13,
    "prev": 18,
    "weekly": [
-    2,
-    2,
+    4,
     6,
-    8,
+    6,
     2,
     1,
     1,
-    2
+    2,
+    9
    ],
    "areas": [
     [
      "78747",
      "Austin",
+     4
+    ],
+    [
+     "78757",
+     "Austin",
      2
+    ],
+    [
+     "78702",
+     "Austin",
+     2
+    ],
+    [
+     "78731",
+     "Austin",
+     1
+    ],
+    [
+     "78727",
+     "Austin",
+     1
     ],
     [
      "78703",
@@ -1655,11 +2247,6 @@
     ],
     [
      "78746",
-     "Austin",
-     1
-    ],
-    [
-     "78702",
      "Austin",
      1
     ],
@@ -1674,482 +2261,28 @@
    "builders": [
     [
      "Hoch Construction LLC",
-     2
-    ]
-   ]
-  },
-  "batteries": {
-   "cur": 338,
-   "prev": 229,
-   "weekly": [
-    23,
-    26,
-    91,
-    89,
-    81,
-    70,
-    92,
-    95
-   ],
-   "areas": [
-    [
-     "78746",
-     "Austin",
-     28
-    ],
-    [
-     "78731",
-     "Austin",
-     22
-    ],
-    [
-     "78759",
-     "Austin",
-     20
-    ],
-    [
-     "78748",
-     "Austin",
-     19
-    ],
-    [
-     "78734",
-     "Lakeway",
-     18
-    ],
-    [
-     "78749",
-     "Austin",
-     17
-    ],
-    [
-     "78704",
-     "Austin",
-     17
-    ],
-    [
-     "78703",
-     "Austin",
-     17
-    ],
-    [
-     "78723",
-     "Austin",
-     15
-    ],
-    [
-     "78757",
-     "Austin",
-     14
-    ],
-    [
-     "78730",
-     "Austin",
-     14
-    ],
-    [
-     "78738",
-     "Bee Cave",
-     13
-    ],
-    [
-     "78747",
-     "Austin",
-     12
-    ],
-    [
-     "78745",
-     "Austin",
-     11
-    ],
-    [
-     "78735",
-     "Austin",
-     11
-    ],
-    [
-     "78733",
-     "Austin",
-     9
-    ],
-    [
-     "78732",
-     "Austin",
-     9
-    ],
-    [
-     "78750",
-     "Austin",
-     9
-    ],
-    [
-     "78724",
-     "Austin",
-     7
-    ],
-    [
-     "78758",
-     "Austin",
-     6
-    ],
-    [
-     "78736",
-     "Austin",
-     6
-    ],
-    [
-     "78722",
-     "Austin",
-     5
-    ],
-    [
-     "78727",
-     "Austin",
-     5
-    ],
-    [
-     "78753",
-     "Austin",
-     5
-    ],
-    [
-     "78744",
-     "Austin",
      4
-    ],
-    [
-     "78756",
-     "Austin",
-     4
-    ],
-    [
-     "78751",
-     "Austin",
-     3
-    ],
-    [
-     "78729",
-     "Austin",
-     3
-    ],
-    [
-     "78754",
-     "Austin",
-     3
-    ],
-    [
-     "78617",
-     "Austin",
-     3
-    ],
-    [
-     "78660",
-     "Austin",
-     3
-    ],
-    [
-     "78702",
-     "Austin",
-     1
-    ],
-    [
-     "78728",
-     "Austin",
-     1
-    ],
-    [
-     "78705",
-     "Austin",
-     1
-    ],
-    [
-     "78741",
-     "Austin",
-     1
-    ],
-    [
-     "78721",
-     "Austin",
-     1
-    ],
-    [
-     "78752",
-     "Austin",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Base Power",
-     335
-    ]
-   ]
-  },
-  "hvac": {
-   "cur": 320,
-   "prev": 273,
-   "weekly": [
-    65,
-    57,
-    86,
-    65,
-    85,
-    116,
-    65,
-    54
-   ],
-   "areas": [
-    [
-     "78703",
-     "Austin",
-     27
-    ],
-    [
-     "78748",
-     "Austin",
-     24
-    ],
-    [
-     "78745",
-     "Austin",
-     22
-    ],
-    [
-     "78749",
-     "Austin",
-     19
-    ],
-    [
-     "78731",
-     "Austin",
-     17
-    ],
-    [
-     "78759",
-     "Austin",
-     17
-    ],
-    [
-     "78757",
-     "Austin",
-     16
-    ],
-    [
-     "78704",
-     "Austin",
-     15
-    ],
-    [
-     "78753",
-     "Austin",
-     14
-    ],
-    [
-     "78751",
-     "Austin",
-     12
-    ],
-    [
-     "78746",
-     "Austin",
-     12
-    ],
-    [
-     "78758",
-     "Austin",
-     11
-    ],
-    [
-     "78750",
-     "Austin",
-     11
-    ],
-    [
-     "78717",
-     "Austin",
-     11
-    ],
-    [
-     "78723",
-     "Austin",
-     10
-    ],
-    [
-     "78702",
-     "Austin",
-     8
-    ],
-    [
-     "78739",
-     "Austin",
-     7
-    ],
-    [
-     "78727",
-     "Austin",
-     7
-    ],
-    [
-     "78754",
-     "Austin",
-     7
-    ],
-    [
-     "78747",
-     "Austin",
-     6
-    ],
-    [
-     "78744",
-     "Austin",
-     5
-    ],
-    [
-     "78726",
-     "Austin",
-     5
-    ],
-    [
-     "78722",
-     "Austin",
-     4
-    ],
-    [
-     "78735",
-     "Austin",
-     4
-    ],
-    [
-     "78730",
-     "Austin",
-     4
-    ],
-    [
-     "78721",
-     "Austin",
-     3
-    ],
-    [
-     "78756",
-     "Austin",
-     3
-    ],
-    [
-     "78741",
-     "Austin",
-     3
-    ],
-    [
-     "78724",
-     "Austin",
-     3
-    ],
-    [
-     "78617",
-     "Austin",
-     3
-    ],
-    [
-     "78736",
-     "Austin",
-     3
-    ],
-    [
-     "78729",
-     "Austin",
-     2
-    ],
-    [
-     "78725",
-     "Austin",
-     1
-    ],
-    [
-     "78732",
-     "Austin",
-     1
-    ],
-    [
-     "78705",
-     "Austin",
-     1
-    ],
-    [
-     "78660",
-     "Austin",
-     1
-    ],
-    [
-     "78752",
-     "Austin",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Strand Brothers Service Experts",
-     68
-    ],
-    [
-     "Radiant Plumbing And Air Conditioning",
-     30
-    ],
-    [
-     "McCullough Heating & Air",
-     25
-    ],
-    [
-     "Service Wizard LLC",
-     22
-    ],
-    [
-     "Stan's Heating, Air, Plumbing, & Electrical",
-     21
-    ],
-    [
-     "American Residential Services (Ars)",
-     17
-    ],
-    [
-     "Abc Home And Commercial Services",
-     11
-    ],
-    [
-     "Honest Plumbing & Air",
-     11
-    ],
-    [
-     "Salt Light & Electric",
-     8
-    ],
-    [
-     "Alamo Austin Air Conditioning & Heating Inc",
-     8
     ]
    ]
   },
   "solar": {
-   "cur": 33,
-   "prev": 40,
+   "cur": 27,
+   "prev": 42,
    "weekly": [
-    6,
-    9,
+    10,
     8,
-    17,
-    6,
+    16,
+    8,
     5,
-    19,
+    16,
+    3,
     3
    ],
    "areas": [
     [
      "78723",
      "Austin",
-     5
+     4
     ],
     [
      "78748",
@@ -2157,9 +2290,14 @@
      3
     ],
     [
+     "78735",
+     "Austin",
+     2
+    ],
+    [
      "78660",
      "Austin",
-     3
+     2
     ],
     [
      "78733",
@@ -2177,14 +2315,9 @@
      2
     ],
     [
-     "78751",
-     "Austin",
-     2
-    ],
-    [
-     "78745",
-     "Austin",
-     2
+     "78738",
+     "Bee Cave",
+     1
     ],
     [
      "78717",
@@ -2197,12 +2330,12 @@
      1
     ],
     [
-     "78744",
+     "78750",
      "Austin",
      1
     ],
     [
-     "78750",
+     "78744",
      "Austin",
      1
     ],
@@ -2212,12 +2345,12 @@
      1
     ],
     [
-     "78724",
+     "78751",
      "Austin",
      1
     ],
     [
-     "78735",
+     "78724",
      "Austin",
      1
     ],
@@ -2227,22 +2360,7 @@
      1
     ],
     [
-     "78747",
-     "Austin",
-     1
-    ],
-    [
-     "78741",
-     "Austin",
-     1
-    ],
-    [
-     "78749",
-     "Austin",
-     1
-    ],
-    [
-     "78705",
+     "78745",
      "Austin",
      1
     ]
@@ -2252,22 +2370,18 @@
    "builders": [
     [
      "Freedom Solar Power",
-     6
+     5
+    ],
+    [
+     "Horus Partners",
+     4
     ],
     [
      "Greenstar Power",
      4
     ],
     [
-     "Power Home Remodeling",
-     3
-    ],
-    [
      "512 Solar LLC",
-     3
-    ],
-    [
-     "Horus Partners",
      3
     ],
     [
@@ -2275,144 +2389,28 @@
      2
     ],
     [
+     "Power Home Remodeling",
+     2
+    ],
+    [
      "Atma Energy, Inc",
-     2
-    ],
-    [
-     "Ion Developer LLC",
-     2
-    ]
-   ]
-  },
-  "demolition": {
-   "cur": 42,
-   "prev": 60,
-   "weekly": [
-    12,
-    14,
-    12,
-    22,
-    12,
-    17,
-    8,
-    5
-   ],
-   "areas": [
-    [
-     "78702",
-     "Austin",
-     9
-    ],
-    [
-     "78704",
-     "Austin",
-     7
-    ],
-    [
-     "78745",
-     "Austin",
-     6
-    ],
-    [
-     "78746",
-     "Austin",
-     6
-    ],
-    [
-     "78731",
-     "Austin",
-     3
-    ],
-    [
-     "78703",
-     "Austin",
-     3
-    ],
-    [
-     "78756",
-     "Austin",
-     2
-    ],
-    [
-     "78757",
-     "Austin",
-     2
-    ],
-    [
-     "78727",
-     "Austin",
-     1
-    ],
-    [
-     "78744",
-     "Austin",
-     1
-    ],
-    [
-     "78742",
-     "Austin",
-     1
-    ],
-    [
-     "78751",
-     "Austin",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": [
-    [
-     "Paradisa Homes, LLC",
-     7
-    ],
-    [
-     "Canedo Builders",
-     4
-    ],
-    [
-     "Zach Savage Homes, LLC",
-     3
-    ],
-    [
-     "Cody Pools, Inc",
-     3
-    ],
-    [
-     "Dar Construction",
-     3
-    ],
-    [
-     "Rivendale Homes Texas LLC/ Pavillian Communities Texas, LLC",
-     3
-    ],
-    [
-     "Venditti, LLC",
-     2
-    ],
-    [
-     "A.R. Lucas Construction LLC",
-     2
-    ],
-    [
-     "Am Benchmark Custom Homes",
      2
     ]
    ]
   }
  },
  "finished": {
-  "hvac": 356,
-  "repairs": 172,
-  "water-heaters": 119,
-  "irrigation": 157,
-  "additions-remodels": 102,
-  "electrical-service": 114,
-  "pools": 48,
-  "demolition": 47,
-  "solar": 38,
-  "batteries": 110,
-  "new-homes": 208,
-  "accessory": 13
+  "water-heaters": 79,
+  "hvac": 302,
+  "repairs": 148,
+  "irrigation": 146,
+  "electrical-service": 82,
+  "additions-remodels": 88,
+  "batteries": 138,
+  "pools": 37,
+  "demolition": 40,
+  "solar": 41,
+  "new-homes": 174,
+  "accessory": 11
  }
 }

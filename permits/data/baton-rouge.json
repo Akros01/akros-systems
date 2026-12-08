@@ -1,126 +1,121 @@
 {
  "metro": "baton-rouge",
- "built": "2026-12-01",
- "latest": "2026-11-25",
- "end": "2026-11-23",
- "start": "2026-10-27",
+ "built": "2026-12-08",
+ "latest": "2026-12-04",
+ "end": "2026-12-04",
+ "start": "2026-11-07",
  "weeks": [
   [
-   "2026-09-29",
-   "2026-10-05"
+   "2026-10-10",
+   "2026-10-16"
   ],
   [
-   "2026-10-06",
-   "2026-10-12"
+   "2026-10-17",
+   "2026-10-23"
   ],
   [
-   "2026-10-13",
-   "2026-10-19"
+   "2026-10-24",
+   "2026-10-30"
   ],
   [
-   "2026-10-20",
-   "2026-10-26"
+   "2026-10-31",
+   "2026-11-06"
   ],
   [
-   "2026-10-27",
-   "2026-11-02"
+   "2026-11-07",
+   "2026-11-13"
   ],
   [
-   "2026-11-03",
-   "2026-11-09"
+   "2026-11-14",
+   "2026-11-20"
   ],
   [
-   "2026-11-10",
-   "2026-11-16"
+   "2026-11-21",
+   "2026-11-27"
   ],
   [
-   "2026-11-17",
-   "2026-11-23"
+   "2026-11-28",
+   "2026-12-04"
   ]
  ],
  "total": {
-  "cur": 220,
-  "prev": 248,
+  "cur": 185,
+  "prev": 235,
   "weekly": [
-   62,
-   52,
    47,
-   87,
-   56,
-   47,
-   64,
-   53
+   85,
+   50,
+   53,
+   57,
+   63,
+   19,
+   46
   ],
   "areas": [
    [
     "70808",
     "Baton Rouge",
-    51
-   ],
-   [
-    "70816",
-    "Baton Rouge",
-    29
+    37
    ],
    [
     "70806",
     "Baton Rouge",
-    23
+    27
    ],
    [
-    "70802",
+    "70816",
+    "Baton Rouge",
+    16
+   ],
+   [
+    "70814",
     "Baton Rouge",
     14
    ],
    [
     "70815",
     "Baton Rouge",
-    12
+    13
    ],
    [
-    "70791",
+    "70802",
     "Baton Rouge",
     12
-   ],
-   [
-    "70814",
-    "Baton Rouge",
-    12
-   ],
-   [
-    "70820",
-    "Baton Rouge",
-    10
-   ],
-   [
-    "70809",
-    "Baton Rouge",
-    10
    ],
    [
     "70810",
     "Baton Rouge",
-    8
+    9
    ],
    [
-    "70807",
+    "70820",
+    "Baton Rouge",
+    9
+   ],
+   [
+    "70791",
     "Baton Rouge",
     8
    ],
    [
     "70811",
     "Baton Rouge",
-    6
+    7
    ],
    [
     "70812",
     "Baton Rouge",
-    6
+    7
+   ],
+   [
+    "70809",
+    "Baton Rouge",
+    7
    ],
    [
     "70805",
     "Baton Rouge",
-    6
+    5
    ],
    [
     "70714",
@@ -133,12 +128,12 @@
     3
    ],
    [
-    "70748",
+    "70807",
     "Baton Rouge",
-    2
+    3
    ],
    [
-    "70739",
+    "70748",
     "Baton Rouge",
     2
    ],
@@ -148,12 +143,12 @@
     1
    ],
    [
-    "70819",
+    "70739",
     "Baton Rouge",
     1
    ],
    [
-    "70836",
+    "70819",
     "Baton Rouge",
     1
    ]
@@ -163,30 +158,18 @@
   "builders": [
    [
     "Premier South LLC",
-    17
-   ],
-   [
-    "Premier South LLC - Christopher Todd Sutton",
-    9
+    14
    ],
    [
     "Jones Home Services LLC - Darryl Jones",
-    6
+    7
    ],
    [
-    "Lifetime Roofing LLC",
-    6
-   ],
-   [
-    "Parish Construction & Roofing LLC",
+    "Premier South LLC - Christopher Todd Sutton",
     5
    ],
    [
-    "Garcia Roofing - Drew Braud",
-    5
-   ],
-   [
-    "Lifetime Roofing LLC - Corey Nolan Coxe",
+    "Hargrove Roofing, LLC",
     4
    ],
    [
@@ -194,39 +177,46 @@
     4
    ],
    [
-    "Alvarez Construction Co., L.L.C. - Carlos M. Alvarez",
+    "Parish Construction & Roofing LLC",
+    4
+   ],
+   [
+    "Jones Home Services LLC",
+    4
+   ],
+   [
+    "Duplessis Pools LLC",
     3
    ],
    [
-    "Hargrove Roofing, LLC",
-    3
+    "Alvarez Construction Co., L.L.C. - Carlos M. Alvarez",
+    2
+   ],
+   [
+    "Coleman Roofing & Construction Gonzales, LLC",
+    2
    ]
   ]
  },
  "cats": {
   "roofing": {
-   "cur": 135,
-   "prev": 147,
+   "cur": 105,
+   "prev": 141,
    "weekly": [
-    43,
-    27,
-    24,
-    53,
-    36,
+    25,
+    49,
     31,
-    43,
-    25
+    36,
+    36,
+    36,
+    12,
+    21
    ],
    "areas": [
     [
      "70808",
      "Baton Rouge",
-     33
-    ],
-    [
-     "70816",
-     "Baton Rouge",
-     28
+     23
     ],
     [
      "70806",
@@ -234,42 +224,42 @@
      15
     ],
     [
+     "70816",
+     "Baton Rouge",
+     14
+    ],
+    [
      "70814",
      "Baton Rouge",
-     9
+     11
     ],
     [
      "70815",
      "Baton Rouge",
-     8
-    ],
-    [
-     "70802",
-     "Baton Rouge",
-     6
-    ],
-    [
-     "70791",
-     "Baton Rouge",
-     5
+     7
     ],
     [
      "70809",
      "Baton Rouge",
-     5
+     6
     ],
     [
      "70820",
      "Baton Rouge",
-     4
+     5
     ],
     [
-     "70805",
+     "70811",
      "Baton Rouge",
      4
     ],
     [
-     "70811",
+     "70791",
+     "Baton Rouge",
+     4
+    ],
+    [
+     "70802",
      "Baton Rouge",
      3
     ],
@@ -279,24 +269,14 @@
      3
     ],
     [
-     "70810",
-     "Baton Rouge",
-     3
-    ],
-    [
      "70812",
      "Baton Rouge",
      3
     ],
     [
-     "70739",
+     "70805",
      "Baton Rouge",
-     2
-    ],
-    [
-     "70807",
-     "Baton Rouge",
-     1
+     3
     ],
     [
      "70748",
@@ -309,40 +289,33 @@
      1
     ],
     [
-     "70819",
+     "70810",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70739",
      "Baton Rouge",
      1
     ]
    ],
-   "median_value": 18851.47,
-   "valued": 135,
+   "median_value": 19422.69,
+   "valued": 105,
    "builders": [
     [
      "Premier South LLC",
-     17
-    ],
-    [
-     "Premier South LLC - Christopher Todd Sutton",
-     9
+     14
     ],
     [
      "Jones Home Services LLC - Darryl Jones",
-     6
+     7
     ],
     [
-     "Lifetime Roofing LLC",
-     6
-    ],
-    [
-     "Parish Construction & Roofing LLC",
+     "Premier South LLC - Christopher Todd Sutton",
      5
     ],
     [
-     "Garcia Roofing - Drew Braud",
-     5
-    ],
-    [
-     "Lifetime Roofing LLC - Corey Nolan Coxe",
+     "Hargrove Roofing, LLC",
      4
     ],
     [
@@ -350,27 +323,122 @@
      4
     ],
     [
-     "Hargrove Roofing, LLC",
-     3
+     "Parish Construction & Roofing LLC",
+     4
     ],
     [
-     "Wayne's World Home Improvement LLC",
+     "Jones Home Services LLC",
+     4
+    ],
+    [
+     "Coleman Roofing & Construction Gonzales, LLC",
+     2
+    ],
+    [
+     "Josephmill, L.L.C. - William Alton Stegall Jr",
+     2
+    ],
+    [
+     "Premier South LLC - Chris Sutton",
+     2
+    ]
+   ]
+  },
+  "demolition": {
+   "cur": 2,
+   "prev": 4,
+   "weekly": [
+    1,
+    3,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "areas": [
+    [
+     "70808",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70791",
+     "Baton Rouge",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 0,
+   "builders": []
+  },
+  "pools": {
+   "cur": 8,
+   "prev": 8,
+   "weekly": [
+    1,
+    4,
+    2,
+    1,
+    2,
+    5,
+    1,
+    0
+   ],
+   "areas": [
+    [
+     "70806",
+     "Baton Rouge",
+     2
+    ],
+    [
+     "70814",
+     "Baton Rouge",
+     2
+    ],
+    [
+     "70808",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70815",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70791",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70820",
+     "Baton Rouge",
+     1
+    ]
+   ],
+   "median_value": 76026.775,
+   "valued": 8,
+   "builders": [
+    [
+     "Duplessis Pools LLC",
      3
     ]
    ]
   },
   "new-homes": {
    "cur": 10,
-   "prev": 18,
+   "prev": 15,
    "weekly": [
     3,
-    3,
-    4,
-    8,
+    10,
     0,
+    2,
+    5,
     3,
-    4,
-    3
+    0,
+    2
    ],
    "areas": [
     [
@@ -384,17 +452,12 @@
      3
     ],
     [
+     "70806",
+     "Baton Rouge",
+     2
+    ],
+    [
      "70820",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70808",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70836",
      "Baton Rouge",
      1
     ]
@@ -404,111 +467,28 @@
    "builders": [
     [
      "Alvarez Construction Co., L.L.C. - Carlos M. Alvarez",
-     3
-    ]
-   ]
-  },
-  "demolition": {
-   "cur": 1,
-   "prev": 6,
-   "weekly": [
-    2,
-    0,
-    1,
-    3,
-    0,
-    0,
-    0,
-    1
-   ],
-   "areas": [
-    [
-     "70808",
-     "Baton Rouge",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 0,
-   "builders": []
-  },
-  "pools": {
-   "cur": 11,
-   "prev": 7,
-   "weekly": [
-    0,
-    2,
-    1,
-    4,
-    3,
-    1,
-    2,
-    5
-   ],
-   "areas": [
-    [
-     "70808",
-     "Baton Rouge",
-     3
-    ],
-    [
-     "70806",
-     "Baton Rouge",
      2
-    ],
-    [
-     "70814",
-     "Baton Rouge",
-     2
-    ],
-    [
-     "70815",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70791",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70809",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70820",
-     "Baton Rouge",
-     1
-    ]
-   ],
-   "median_value": 87161.0,
-   "valued": 11,
-   "builders": [
-    [
-     "Duplessis Pools LLC",
-     3
     ]
    ]
   },
   "additions-remodels": {
-   "cur": 25,
+   "cur": 22,
    "prev": 31,
    "weekly": [
+    9,
     6,
     10,
-    8,
-    7,
-    10,
+    6,
     4,
+    5,
     4,
-    7
+    9
    ],
    "areas": [
     [
-     "70807",
+     "70806",
      "Baton Rouge",
-     6
+     5
     ],
     [
      "70808",
@@ -518,27 +498,22 @@
     [
      "70802",
      "Baton Rouge",
-     4
-    ],
-    [
-     "70809",
-     "Baton Rouge",
      3
     ],
     [
-     "70805",
+     "70812",
      "Baton Rouge",
      2
     ],
     [
-     "70806",
+     "70807",
      "Baton Rouge",
      2
     ],
     [
-     "70791",
+     "70815",
      "Baton Rouge",
-     1
+     2
     ],
     [
      "70811",
@@ -546,46 +521,56 @@
      1
     ],
     [
-     "70820",
+     "70809",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70805",
      "Baton Rouge",
      1
     ]
    ],
-   "median_value": 45000.0,
-   "valued": 24,
+   "median_value": 16500.0,
+   "valued": 21,
    "builders": []
   },
   "fences-patios": {
-   "cur": 14,
-   "prev": 18,
+   "cur": 13,
+   "prev": 14,
    "weekly": [
-    3,
     5,
-    7,
-    3,
+    5,
     2,
     2,
-    5,
-    5
+    4,
+    6,
+    1,
+    2
    ],
    "areas": [
     [
      "70808",
      "Baton Rouge",
-     6
+     4
+    ],
+    [
+     "70802",
+     "Baton Rouge",
+     2
+    ],
+    [
+     "70810",
+     "Baton Rouge",
+     2
     ],
     [
      "70791",
      "Baton Rouge",
-     4
+     2
     ],
     [
      "70812",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70802",
      "Baton Rouge",
      1
     ],
@@ -600,28 +585,28 @@
      1
     ]
    ],
-   "median_value": 3000.0,
-   "valued": 14,
+   "median_value": 2575.0,
+   "valued": 13,
    "builders": []
   },
   "hvac": {
-   "cur": 3,
-   "prev": 3,
+   "cur": 4,
+   "prev": 1,
    "weekly": [
     1,
-    1,
-    1,
     0,
     0,
     0,
     1,
-    2
+    2,
+    0,
+    1
    ],
    "areas": [
     [
      "70816",
      "Baton Rouge",
-     1
+     2
     ],
     [
      "70820",
@@ -635,19 +620,19 @@
     ]
    ],
    "median_value": null,
-   "valued": 3,
+   "valued": 4,
    "builders": []
   },
   "ev-chargers": {
-   "cur": 2,
-   "prev": 1,
+   "cur": 1,
+   "prev": 2,
    "weekly": [
-    0,
-    0,
     0,
     1,
     0,
-    2,
+    1,
+    1,
+    0,
     0,
     0
    ],
@@ -656,48 +641,33 @@
      "70815",
      "Baton Rouge",
      1
-    ],
-    [
-     "70806",
-     "Baton Rouge",
-     1
     ]
    ],
    "median_value": null,
-   "valued": 2,
+   "valued": 1,
    "builders": []
   },
   "windows-doors": {
-   "cur": 6,
-   "prev": 1,
+   "cur": 3,
+   "prev": 4,
    "weekly": [
-    1,
-    0,
     0,
     0,
     1,
     3,
     1,
+    1,
+    0,
     1
    ],
    "areas": [
     [
      "70812",
      "Baton Rouge",
-     2
-    ],
-    [
-     "70815",
-     "Baton Rouge",
      1
     ],
     [
-     "70791",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70809",
+     "70802",
      "Baton Rouge",
      1
     ],
@@ -708,53 +678,40 @@
     ]
    ],
    "median_value": null,
-   "valued": 6,
+   "valued": 3,
    "builders": [
     [
-     "Home Depot USA, Inc. - Mindy Winkler",
-     2
-    ],
-    [
      "Windows USA, LLC",
-     2
-    ],
-    [
-     "Windows USA, LLC - Justin Cash",
      2
     ]
    ]
   },
   "electrical-service": {
-   "cur": 8,
-   "prev": 12,
+   "cur": 9,
+   "prev": 10,
    "weekly": [
+    1,
+    5,
     3,
-    3,
-    0,
-    6,
+    1,
+    2,
     2,
     1,
-    3,
-    2
+    4
    ],
    "areas": [
     [
-     "70802",
+     "70806",
+     "Baton Rouge",
+     2
+    ],
+    [
+     "70808",
      "Baton Rouge",
      2
     ],
     [
      "70811",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70806",
-     "Baton Rouge",
-     1
-    ],
-    [
-     "70820",
      "Baton Rouge",
      1
     ],
@@ -769,34 +726,39 @@
      1
     ],
     [
-     "70808",
+     "70802",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70805",
      "Baton Rouge",
      1
     ]
    ],
-   "median_value": 4350.0,
-   "valued": 8,
-   "builders": [
-    [
-     "Charged Up Electrical Services LLC - Daniel Philip Kidd Sr",
-     2
-    ]
-   ]
+   "median_value": 3200.0,
+   "valued": 9,
+   "builders": []
   },
   "water-heaters": {
-   "cur": 4,
+   "cur": 7,
    "prev": 4,
    "weekly": [
+    1,
+    2,
     0,
     1,
     1,
     2,
-    1,
     0,
-    1,
-    2
+    4
    ],
    "areas": [
+    [
+     "70814",
+     "Baton Rouge",
+     1
+    ],
     [
      "70806",
      "Baton Rouge",
@@ -804,6 +766,11 @@
     ],
     [
      "70808",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70810",
      "Baton Rouge",
      1
     ],
@@ -813,16 +780,30 @@
      1
     ],
     [
-     "70814",
+     "70819",
+     "Baton Rouge",
+     1
+    ],
+    [
+     "70802",
      "Baton Rouge",
      1
     ]
    ],
    "median_value": null,
-   "valued": 4,
-   "builders": []
+   "valued": 7,
+   "builders": [
+    [
+     "Sunshine Plumbing & Backflow Prevention Inc - Derick Payne",
+     2
+    ],
+    [
+     "Even Flow Plumbing Repair - Joey Hickey",
+     2
+    ]
+   ]
   },
-  "foundation": {
+  "solar": {
    "cur": 1,
    "prev": 0,
    "weekly": [
@@ -830,20 +811,38 @@
     0,
     0,
     0,
-    1,
     0,
     0,
-    0
+    0,
+    1
    ],
    "areas": [
     [
-     "70806",
+     "70815",
      "Baton Rouge",
      1
     ]
    ],
    "median_value": null,
    "valued": 1,
+   "builders": []
+  },
+  "foundation": {
+   "cur": 0,
+   "prev": 1,
+   "weekly": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "areas": [],
+   "median_value": null,
+   "valued": 0,
    "builders": []
   },
   "adus": {

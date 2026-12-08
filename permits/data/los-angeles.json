@@ -1,145 +1,110 @@
 {
  "metro": "los-angeles",
- "built": "2026-12-01",
- "latest": "2026-11-28",
- "end": "2026-11-23",
- "start": "2026-10-27",
+ "built": "2026-12-08",
+ "latest": "2026-12-05",
+ "end": "2026-12-05",
+ "start": "2026-11-08",
  "weeks": [
   [
-   "2026-09-29",
-   "2026-10-05"
+   "2026-10-11",
+   "2026-10-17"
   ],
   [
-   "2026-10-06",
-   "2026-10-12"
+   "2026-10-18",
+   "2026-10-24"
   ],
   [
-   "2026-10-13",
-   "2026-10-19"
+   "2026-10-25",
+   "2026-10-31"
   ],
   [
-   "2026-10-20",
-   "2026-10-26"
+   "2026-11-01",
+   "2026-11-07"
   ],
   [
-   "2026-10-27",
-   "2026-11-02"
+   "2026-11-08",
+   "2026-11-14"
   ],
   [
-   "2026-11-03",
-   "2026-11-09"
+   "2026-11-15",
+   "2026-11-21"
   ],
   [
-   "2026-11-10",
-   "2026-11-16"
+   "2026-11-22",
+   "2026-11-28"
   ],
   [
-   "2026-11-17",
-   "2026-11-23"
+   "2026-11-29",
+   "2026-12-05"
   ]
  ],
  "total": {
-  "cur": 2522,
-  "prev": 2900,
+  "cur": 2074,
+  "prev": 2856,
   "weekly": [
-   754,
-   676,
-   785,
-   685,
-   738,
-   670,
-   539,
-   575
+   721,
+   718,
+   726,
+   691,
+   559,
+   586,
+   347,
+   582
   ],
   "areas": [
    [
     "90272",
     "Brentwood - Pacific Palisades",
-    142
+    126
    ],
    [
     "90066",
     "Palms - Mar Vista - Del Rey",
-    77
-   ],
-   [
-    "91335",
-    "Reseda - West Van Nuys",
-    65
-   ],
-   [
-    "91367",
-    "Canoga Park-West Hills-Winnetka-Woodland Hills",
-    62
-   ],
-   [
-    "90065",
-    "Northeast Los Angeles",
-    60
+    66
    ],
    [
     "91342",
     "Sylmar",
-    58
+    53
+   ],
+   [
+    "91335",
+    "Reseda - West Van Nuys",
+    49
+   ],
+   [
+    "91367",
+    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    47
    ],
    [
     "91344",
     "Granada Hills - Knollwood",
-    54
+    47
    ],
    [
     "90049",
     "Brentwood - Pacific Palisades",
-    51
-   ],
-   [
-    "90042",
-    "Northeast Los Angeles",
-    50
-   ],
-   [
-    "91307",
-    "Canoga Park-West Hills-Winnetka-Woodland Hills",
-    50
-   ],
-   [
-    "91401",
-    "Van Nuys - North Sherman Oaks",
-    47
-   ],
-   [
-    "90041",
-    "Northeast Los Angeles",
     46
-   ],
-   [
-    "91364",
-    "Canoga Park-West Hills-Winnetka-Woodland Hills",
-    45
-   ],
-   [
-    "90026",
-    "Silver Lake - Echo Park - Elysian Valley",
-    44
-   ],
-   [
-    "90019",
-    "Wilshire",
-    44
-   ],
-   [
-    "91402",
-    "Mission Hills - Panorama City - North Hills",
-    42
-   ],
-   [
-    "90027",
-    "Hollywood",
-    41
    ],
    [
     "90045",
     "Westchester - Playa Del Rey",
+    41
+   ],
+   [
+    "91402",
+    "Mission Hills - Panorama City - North Hills",
+    41
+   ],
+   [
+    "90042",
+    "Northeast Los Angeles",
+    40
+   ],
+   [
+    "90065",
+    "Northeast Los Angeles",
     40
    ],
    [
@@ -148,203 +113,198 @@
     40
    ],
    [
-    "91325",
-    "Northridge",
-    39
-   ],
-   [
-    "91326",
-    "Chatsworth - Porter Ranch",
-    38
-   ],
-   [
-    "90064",
-    "West Los Angeles",
+    "90041",
+    "Northeast Los Angeles",
     37
    ],
    [
-    "90032",
-    "Northeast Los Angeles",
+    "91364",
+    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    37
+   ],
+   [
+    "91406",
+    "Reseda - West Van Nuys",
+    36
+   ],
+   [
+    "90016",
+    "West Adams - Baldwin Hills - Leimert",
     35
    ],
    [
-    "90039",
-    "Northeast Los Angeles",
-    34
+    "91423",
+    "Van Nuys - North Sherman Oaks",
+    35
    ],
    [
-    "90044",
-    "South Los Angeles",
-    34
+    "91316",
+    "Encino - Tarzana",
+    35
    ],
    [
-    "91306",
-    "Canoga Park-West Hills-Winnetka-Woodland Hills",
-    34
-   ],
-   [
-    "90068",
-    "Hollywood",
-    34
-   ],
-   [
-    "91304",
-    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    "90019",
+    "Wilshire",
     33
    ],
    [
     "90004",
     "Wilshire",
-    32
+    33
    ],
    [
-    "91356",
-    "Encino - Tarzana",
-    32
+    "90026",
+    "Silver Lake - Echo Park - Elysian Valley",
+    31
    ],
    [
-    "90046",
+    "90068",
     "Hollywood",
-    32
-   ],
-   [
-    "90016",
-    "West Adams - Baldwin Hills - Leimert",
-    31
-   ],
-   [
-    "91423",
-    "Van Nuys - North Sherman Oaks",
-    31
-   ],
-   [
-    "90034",
-    "West Los Angeles",
-    31
-   ],
-   [
-    "91604",
-    "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-    31
-   ],
-   [
-    "91316",
-    "Encino - Tarzana",
     30
-   ],
-   [
-    "91406",
-    "Reseda - West Van Nuys",
-    30
-   ],
-   [
-    "91042",
-    "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-    30
-   ],
-   [
-    "90018",
-    "West Adams - Baldwin Hills - Leimert",
-    29
-   ],
-   [
-    "91607",
-    "North Hollywood - Valley Village",
-    28
-   ],
-   [
-    "90291",
-    "Venice",
-    28
-   ],
-   [
-    "91331",
-    "Arleta - Pacoima",
-    27
    ],
    [
     "90047",
     "South Los Angeles",
+    30
+   ],
+   [
+    "90064",
+    "West Los Angeles",
+    30
+   ],
+   [
+    "91356",
+    "Encino - Tarzana",
+    30
+   ],
+   [
+    "90032",
+    "Northeast Los Angeles",
+    30
+   ],
+   [
+    "91401",
+    "Van Nuys - North Sherman Oaks",
+    29
+   ],
+   [
+    "90046",
+    "Hollywood",
+    29
+   ],
+   [
+    "91307",
+    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    28
+   ],
+   [
+    "90039",
+    "Silver Lake - Echo Park - Elysian Valley",
     27
    ],
    [
     "91605",
     "Sun Valley - La Tuna Canyon",
+    27
+   ],
+   [
+    "90291",
+    "Venice",
     26
    ],
    [
-    "91403",
+    "91304",
+    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    26
+   ],
+   [
+    "91306",
+    "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    26
+   ],
+   [
+    "91604",
     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
     25
    ],
    [
-    "91352",
-    "Sun Valley - La Tuna Canyon",
-    24
+    "91325",
+    "Northridge",
+    25
    ],
    [
-    "90043",
-    "West Adams - Baldwin Hills - Leimert",
-    24
-   ],
-   [
-    "90036",
-    "Wilshire",
+    "91331",
+    "Arleta - Pacoima",
     23
    ],
    [
     "91311",
     "Chatsworth - Porter Ranch",
+    23
+   ],
+   [
+    "91326",
+    "Northridge",
     22
    ],
    [
-    "90048",
-    "Wilshire",
+    "90044",
+    "South Los Angeles",
+    22
+   ],
+   [
+    "91403",
+    "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
     21
    ],
    [
-    "90035",
-    "West Los Angeles",
+    "90027",
+    "Hollywood",
     21
    ],
    [
-    "90008",
+    "90018",
     "West Adams - Baldwin Hills - Leimert",
+    21
+   ],
+   [
+    "91352",
+    "Sun Valley - La Tuna Canyon",
     20
    ],
    [
-    "91040",
-    "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+    "90034",
+    "Palms - Mar Vista - Del Rey",
     19
    ],
    [
-    "90011",
-    "Southeast Los Angeles",
-    19
-   ],
-   [
-    "91405",
-    "Van Nuys - North Sherman Oaks",
-    19
-   ],
-   [
-    "90731",
-    "San Pedro",
-    19
-   ],
-   [
-    "91436",
-    "Encino - Tarzana",
+    "90036",
+    "Wilshire",
     18
    ],
    [
-    "91606",
+    "91607",
     "North Hollywood - Valley Village",
     18
    ],
    [
-    "90062",
-    "South Los Angeles",
+    "91411",
+    "Van Nuys - North Sherman Oaks",
+    18
+   ],
+   [
+    "90011",
+    "Southeast Los Angeles",
+    17
+   ],
+   [
+    "91042",
+    "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+    17
+   ],
+   [
+    "91602",
+    "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
     17
    ],
    [
@@ -353,28 +313,23 @@
     16
    ],
    [
-    "91411",
-    "Van Nuys - North Sherman Oaks",
+    "91436",
+    "Encino - Tarzana",
     16
    ],
    [
-    "90732",
-    "San Pedro",
+    "90035",
+    "Wilshire",
     16
    ],
    [
-    "90210",
-    "Bel Air - Beverly Crest",
+    "90008",
+    "West Adams - Baldwin Hills - Leimert",
     15
    ],
    [
-    "91324",
-    "Northridge",
-    15
-   ],
-   [
-    "91602",
-    "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+    "90024",
+    "Westwood",
     15
    ],
    [
@@ -383,63 +338,108 @@
     15
    ],
    [
-    "90031",
-    "Northeast Los Angeles",
+    "91405",
+    "Van Nuys - North Sherman Oaks",
     14
    ],
    [
-    "90037",
-    "South Los Angeles",
+    "91040",
+    "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
     14
    ],
    [
-    "90744",
-    "Wilmington - Harbor City",
+    "91324",
+    "Chatsworth - Porter Ranch",
     14
    ],
    [
-    "90024",
-    "Westwood",
+    "90731",
+    "San Pedro",
     14
    ],
    [
-    "91601",
+    "90732",
+    "San Pedro",
+    14
+   ],
+   [
+    "91606",
     "North Hollywood - Valley Village",
     13
    ],
    [
-    "90501",
-    "Harbor Gateway",
+    "90043",
+    "West Adams - Baldwin Hills - Leimert",
     12
    ],
    [
-    "90069",
-    "Hollywood",
-    11
+    "90048",
+    "Wilshire",
+    12
    ],
    [
-    "90025",
-    "West Los Angeles",
+    "90710",
+    "Wilmington - Harbor City",
     11
    ],
    [
     "91303",
     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+    11
+   ],
+   [
+    "90003",
+    "Southeast Los Angeles",
+    11
+   ],
+   [
+    "90037",
+    "South Los Angeles",
     10
    ],
    [
-    "90292",
-    "Venice",
+    "91345",
+    "Mission Hills - Panorama City - North Hills",
+    10
+   ],
+   [
+    "90033",
+    "Boyle Heights",
+    10
+   ],
+   [
+    "91601",
+    "North Hollywood - Valley Village",
     10
    ],
    [
     "90007",
     "South Los Angeles",
-    10
+    9
    ],
    [
-    "90710",
+    "90744",
     "Wilmington - Harbor City",
+    9
+   ],
+   [
+    "90501",
+    "Harbor Gateway",
+    9
+   ],
+   [
+    "90210",
+    "Bel Air - Beverly Crest",
+    9
+   ],
+   [
+    "90062",
+    "South Los Angeles",
+    9
+   ],
+   [
+    "90025",
+    "West Los Angeles",
     9
    ],
    [
@@ -448,54 +448,24 @@
     8
    ],
    [
-    "90029",
-    "Hollywood",
+    "90031",
+    "Northeast Los Angeles",
     8
    ],
    [
-    "90003",
-    "Southeast Los Angeles",
-    8
+    "90293",
+    "Westchester - Playa Del Rey",
+    7
    ],
    [
     "90006",
     "South Los Angeles",
-    7
-   ],
-   [
-    "90023",
-    "Boyle Heights",
-    7
-   ],
-   [
-    "90033",
-    "Boyle Heights",
-    7
-   ],
-   [
-    "91345",
-    "Mission Hills - Panorama City - North Hills",
-    7
-   ],
-   [
-    "91340",
-    "Arleta - Pacoima",
     6
    ],
    [
-    "90020",
-    "Wilshire",
-    6
-   ],
-   [
-    "90028",
+    "90069",
     "Hollywood",
-    5
-   ],
-   [
-    "90402",
-    "Brentwood - Pacific Palisades",
-    5
+    6
    ],
    [
     "90001",
@@ -503,8 +473,13 @@
     5
    ],
    [
-    "90248",
-    "Harbor Gateway",
+    "90292",
+    "Venice",
+    5
+   ],
+   [
+    "90023",
+    "Boyle Heights",
     5
    ],
    [
@@ -518,43 +493,68 @@
     4
    ],
    [
-    "90061",
-    "Southeast Los Angeles",
+    "91340",
+    "Mission Hills - Panorama City - North Hills",
+    4
+   ],
+   [
+    "90402",
+    "Brentwood - Pacific Palisades",
     3
    ],
    [
-    "90038",
-    "Hollywood",
-    3
+    "90020",
+    "Wilshire",
+    2
    ],
    [
     "90012",
+    "Downtown",
+    2
+   ],
+   [
+    "90029",
     "Silver Lake - Echo Park - Elysian Valley",
-    3
-   ],
-   [
-    "90247",
-    "Harbor Gateway",
-    3
-   ],
-   [
-    "91505",
-    "Sun Valley - La Tuna Canyon",
-    2
-   ],
-   [
-    "90293",
-    "Westchester - Playa Del Rey",
-    2
-   ],
-   [
-    "90232",
-    "Palms - Mar Vista - Del Rey",
     2
    ],
    [
     "90056",
     "Westchester - Playa Del Rey",
+    2
+   ],
+   [
+    "90247",
+    "Harbor Gateway",
+    2
+   ],
+   [
+    "90061",
+    "Southeast Los Angeles",
+    2
+   ],
+   [
+    "90028",
+    "Hollywood",
+    2
+   ],
+   [
+    "90015",
+    "Westlake",
+    1
+   ],
+   [
+    "90038",
+    "Hollywood",
+    1
+   ],
+   [
+    "90005",
+    "Wilshire",
+    1
+   ],
+   [
+    "90248",
+    "Harbor Gateway",
     1
    ],
    [
@@ -568,24 +568,34 @@
   "builders": []
  },
  "cats": {
-  "fences-patios": {
-   "cur": 82,
-   "prev": 95,
+  "pools": {
+   "cur": 118,
+   "prev": 128,
    "weekly": [
-    21,
-    13,
-    30,
+    27,
+    39,
+    27,
+    35,
+    36,
     31,
     18,
-    23,
-    17,
-    24
+    33
    ],
    "areas": [
     [
      "90272",
      "Brentwood - Pacific Palisades",
-     30
+     26
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     6
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     5
     ],
     [
      "90066",
@@ -593,417 +603,262 @@
      4
     ],
     [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     3
+     "91403",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     4
     ],
     [
      "90077",
      "Bel Air - Beverly Crest",
-     3
+     4
     ],
     [
-     "90064",
-     "Palms - Mar Vista - Del Rey",
-     3
-    ],
-    [
-     "90046",
-     "Hollywood",
-     3
-    ],
-    [
-     "91326",
-     "Chatsworth - Porter Ranch",
-     3
-    ],
-    [
-     "91304",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     2
-    ],
-    [
-     "90049",
-     "Encino - Tarzana",
-     2
-    ],
-    [
-     "91342",
-     "Sylmar",
-     2
-    ],
-    [
-     "90034",
-     "West Los Angeles",
-     2
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     2
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hill",
-     2
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     1
-    ],
-    [
-     "90043",
-     "West Adams - Baldwin Hills - Leimert",
-     1
-    ],
-    [
-     "90027",
-     "Hollywood",
-     1
-    ],
-    [
-     "90068",
-     "Hollywood",
-     1
+     "90039",
+     "Northeast Los Angeles",
+     4
     ],
     [
      "91325",
      "Northridge",
-     1
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     1
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     1
-    ],
-    [
-     "90036",
-     "Hollywood",
-     1
-    ],
-    [
-     "91436",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "90020",
-     "Wilshire",
-     1
-    ],
-    [
-     "90230",
-     "Palms - Mar Vista - Del Rey",
-     1
-    ],
-    [
-     "90018",
-     "West Adams - Baldwin Hills - Leimert",
-     1
+     4
     ],
     [
      "91423",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     1
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "90069",
-     "Hollywood",
-     1
-    ],
-    [
-     "91406",
-     "Reseda - West Van Nuys",
-     1
-    ],
-    [
-     "91602",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     1
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     1
-    ],
-    [
-     "90039",
-     "Silver Lake - Echo Park - Elysian Valley",
-     1
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ]
-   ],
-   "median_value": 17000.0,
-   "valued": 82,
-   "builders": []
-  },
-  "roofing": {
-   "cur": 977,
-   "prev": 1347,
-   "weekly": [
-    386,
-    320,
-    344,
-    297,
-    313,
-    286,
-    160,
-    218
-   ],
-   "areas": [
-    [
-     "90065",
-     "Northeast Los Angeles",
-     43
-    ],
-    [
-     "90042",
-     "Northeast Los Angeles",
-     29
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     29
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     27
-    ],
-    [
-     "91342",
-     "Sylmar",
-     26
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     24
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     24
-    ],
-    [
-     "90041",
-     "Northeast Los Angeles",
-     23
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     23
-    ],
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     21
-    ],
-    [
-     "91401",
      "Van Nuys - North Sherman Oaks",
-     20
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     20
+     4
     ],
     [
      "90045",
      "Westchester - Playa Del Rey",
-     19
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     19
-    ],
-    [
-     "91607",
-     "North Hollywood - Valley Village",
-     18
-    ],
-    [
-     "91343",
-     "Mission Hills - Panorama City - North Hills",
-     17
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     17
-    ],
-    [
-     "90034",
-     "Palms - Mar Vista - Del Rey",
-     16
-    ],
-    [
-     "90019",
-     "Wilshire",
-     16
+     4
     ],
     [
      "91326",
      "Chatsworth - Porter Ranch",
-     15
-    ],
-    [
-     "90046",
-     "Hollywood",
-     15
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     15
-    ],
-    [
-     "90027",
-     "Hollywood",
-     14
-    ],
-    [
-     "90039",
-     "Northeast Los Angeles",
-     14
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     14
+     3
     ],
     [
      "90068",
      "Hollywood",
-     14
+     3
     ],
     [
-     "90064",
-     "West Los Angeles",
-     14
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     3
+    ],
+    [
+     "91602",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     3
+    ],
+    [
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hill",
+     3
+    ],
+    [
+     "90024",
+     "Westwood",
+     3
     ],
     [
      "90004",
      "Wilshire",
-     13
+     3
     ],
     [
-     "91306",
+     "90027",
+     "Hollywood",
+     3
+    ],
+    [
+     "91343",
+     "Granada Hills - Knollwood",
+     3
+    ],
+    [
+     "91307",
      "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     13
+     2
     ],
     [
-     "91406",
-     "Reseda - West Van Nuys",
-     13
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     2
     ],
     [
-     "90044",
-     "South Los Angeles",
-     13
+     "91316",
+     "Encino - Tarzana",
+     2
     ],
     [
-     "90035",
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     2
+    ],
+    [
+     "91311",
+     "Chatsworth - Porter Ranch",
+     2
+    ],
+    [
+     "90210",
+     "Bel Air - Beverly Crest",
+     2
+    ],
+    [
+     "90036",
      "Wilshire",
-     13
+     1
     ],
     [
-     "90043",
-     "West Adams - Baldwin Hills - Leimert",
-     13
-    ],
-    [
-     "90018",
-     "West Adams - Baldwin Hills - Leimert",
-     13
-    ],
-    [
-     "90016",
-     "West Adams - Baldwin Hills - Leimert",
-     12
-    ],
-    [
-     "91325",
-     "Northridge",
-     12
-    ],
-    [
-     "91304",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     12
-    ],
-    [
-     "91331",
-     "Arleta - Pacoima",
-     11
+     "90291",
+     "Venice",
+     1
     ],
     [
      "90731",
      "San Pedro",
+     1
+    ],
+    [
+     "90035",
+     "West Los Angeles",
+     1
+    ],
+    [
+     "91601",
+     "North Hollywood - Valley Village",
+     1
+    ],
+    [
+     "91324",
+     "Northridge",
+     1
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90044",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "91406",
+     "Reseda - West Van Nuys",
+     1
+    ],
+    [
+     "90402",
+     "Brentwood - Pacific Palisades",
+     1
+    ],
+    [
+     "91607",
+     "North Hollywood - Valley Village",
+     1
+    ],
+    [
+     "91606",
+     "North Hollywood - Valley Village",
+     1
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     1
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     1
+    ]
+   ],
+   "median_value": 30000.0,
+   "valued": 117,
+   "builders": []
+  },
+  "additions-remodels": {
+   "cur": 398,
+   "prev": 498,
+   "weekly": [
+    113,
+    127,
+    130,
+    128,
+    121,
+    111,
+    67,
+    99
+   ],
+   "areas": [
+    [
+     "90045",
+     "Westchester - Playa Del Rey",
+     15
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     13
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     12
+    ],
+    [
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
      11
     ],
     [
-     "90008",
-     "West Adams - Baldwin Hills - Leimert",
+     "91342",
+     "Sylmar",
+     11
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     10
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
      10
     ],
     [
      "91356",
      "Encino - Tarzana",
-     10
-    ],
-    [
-     "90291",
-     "Venice",
-     10
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     10
-    ],
-    [
-     "91423",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
      9
     ],
     [
-     "90048",
-     "Wilshire",
+     "90068",
+     "Hollywood",
      9
     ],
     [
-     "91436",
-     "Encino - Tarzana",
+     "90042",
+     "Northeast Los Angeles",
+     9
+    ],
+    [
+     "90046",
+     "Hollywood",
+     9
+    ],
+    [
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
      8
     ],
     [
-     "90031",
-     "Northeast Los Angeles",
+     "91402",
+     "Mission Hills - Panorama City - North Hills",
      8
     ],
     [
@@ -1012,54 +867,488 @@
      8
     ],
     [
-     "91040",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     "90004",
+     "Wilshire",
      8
     ],
     [
-     "90011",
-     "Southeast Los Angeles",
-     8
-    ],
-    [
-     "91324",
-     "Northridge",
+     "91352",
+     "Sun Valley - La Tuna Canyon",
      7
     ],
     [
-     "91311",
-     "Chatsworth - Porter Ranch",
+     "91343",
+     "Mission Hills - Panorama City - North Hills",
      7
     ],
     [
-     "90037",
-     "South Los Angeles",
-     7
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     7
-    ],
-    [
-     "91316",
+     "91436",
      "Encino - Tarzana",
      7
     ],
     [
-     "91606",
-     "North Hollywood - Valley Village",
+     "90041",
+     "Northeast Los Angeles",
      7
+    ],
+    [
+     "91307",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     7
+    ],
+    [
+     "90291",
+     "Venice",
+     6
+    ],
+    [
+     "90036",
+     "Wilshire",
+     6
+    ],
+    [
+     "90019",
+     "Wilshire",
+     6
+    ],
+    [
+     "90011",
+     "Southeast Los Angeles",
+     6
+    ],
+    [
+     "91316",
+     "Reseda - West Van Nuys",
+     6
+    ],
+    [
+     "91602",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     6
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     6
+    ],
+    [
+     "90016",
+     "West Adams - Baldwin Hills - Leimert",
+     5
+    ],
+    [
+     "91423",
+     "Van Nuys - North Sherman Oaks",
+     5
+    ],
+    [
+     "91304",
+     "Chatsworth - Porter Ranch",
+     5
+    ],
+    [
+     "91605",
+     "Sun Valley - La Tuna Canyon",
+     5
+    ],
+    [
+     "90064",
+     "West Los Angeles",
+     5
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     5
+    ],
+    [
+     "91325",
+     "Northridge",
+     5
+    ],
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     5
+    ],
+    [
+     "91311",
+     "Chatsworth - Porter Ranch",
+     5
+    ],
+    [
+     "91306",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     5
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     5
+    ],
+    [
+     "90024",
+     "Westwood",
+     5
+    ],
+    [
+     "90039",
+     "Northeast Los Angeles",
+     4
+    ],
+    [
+     "90044",
+     "South Los Angeles",
+     4
+    ],
+    [
+     "91607",
+     "North Hollywood - Valley Village",
+     4
+    ],
+    [
+     "90027",
+     "Hollywood",
+     4
+    ],
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     4
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     4
+    ],
+    [
+     "91042",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     4
+    ],
+    [
+     "90744",
+     "Wilmington - Harbor City",
+     3
+    ],
+    [
+     "91326",
+     "Northridge",
+     3
+    ],
+    [
+     "90210",
+     "Bel Air - Beverly Crest",
+     3
+    ],
+    [
+     "91040",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     3
     ],
     [
      "90732",
      "San Pedro",
+     3
+    ],
+    [
+     "90033",
+     "Boyle Heights",
+     3
+    ],
+    [
+     "91303",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     3
+    ],
+    [
+     "90025",
+     "West Los Angeles",
+     3
+    ],
+    [
+     "90037",
+     "South Los Angeles",
+     3
+    ],
+    [
+     "91406",
+     "Van Nuys - North Sherman Oaks",
+     3
+    ],
+    [
+     "90048",
+     "Wilshire",
+     3
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     3
+    ],
+    [
+     "91403",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     3
+    ],
+    [
+     "90003",
+     "Southeast Los Angeles",
+     3
+    ],
+    [
+     "90077",
+     "Bel Air - Beverly Crest",
+     2
+    ],
+    [
+     "90020",
+     "Wilshire",
+     2
+    ],
+    [
+     "91324",
+     "Northridge",
+     2
+    ],
+    [
+     "91331",
+     "Arleta - Pacoima",
+     2
+    ],
+    [
+     "90292",
+     "Venice",
+     2
+    ],
+    [
+     "90006",
+     "South Los Angeles",
+     2
+    ],
+    [
+     "90230",
+     "Palms - Mar Vista - Del Rey",
+     2
+    ],
+    [
+     "90034",
+     "West Adams - Baldwin Hills - Leimert",
+     2
+    ],
+    [
+     "91345",
+     "Mission Hills - Panorama City - North Hills",
+     2
+    ],
+    [
+     "90069",
+     "Hollywood",
+     2
+    ],
+    [
+     "90501",
+     "Harbor Gateway",
+     2
+    ],
+    [
+     "90007",
+     "South Los Angeles",
+     2
+    ],
+    [
+     "90018",
+     "South Los Angeles",
+     2
+    ],
+    [
+     "91606",
+     "North Hollywood - Valley Village",
+     2
+    ],
+    [
+     "90002",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "90043",
+     "West Adams - Baldwin Hills - Leimert",
+     1
+    ],
+    [
+     "90293",
+     "Westchester - Playa Del Rey",
+     1
+    ],
+    [
+     "90731",
+     "San Pedro",
+     1
+    ],
+    [
+     "91405",
+     "Van Nuys - North Sherman Oaks",
+     1
+    ],
+    [
+     "90028",
+     "Hollywood",
+     1
+    ],
+    [
+     "90402",
+     "Brentwood - Pacific Palisades",
+     1
+    ],
+    [
+     "90710",
+     "Wilmington - Harbor City",
+     1
+    ],
+    [
+     "90005",
+     "Wilshire",
+     1
+    ],
+    [
+     "90001",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "90031",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90035",
+     "Wilshire",
+     1
+    ],
+    [
+     "90059",
+     "Southeast Los Angeles",
+     1
+    ]
+   ],
+   "median_value": 20000.0,
+   "valued": 398,
+   "builders": []
+  },
+  "adus": {
+   "cur": 400,
+   "prev": 480,
+   "weekly": [
+    116,
+    113,
+    145,
+    106,
+    107,
+    125,
+    60,
+    108
+   ],
+   "areas": [
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     20
+    ],
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     18
+    ],
+    [
+     "91605",
+     "Sun Valley - La Tuna Canyon",
+     15
+    ],
+    [
+     "90018",
+     "West Adams - Baldwin Hills - Leimert",
+     12
+    ],
+    [
+     "91343",
+     "Mission Hills - Panorama City - North Hills",
+     11
+    ],
+    [
+     "90019",
+     "South Los Angeles",
+     10
+    ],
+    [
+     "91306",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     10
+    ],
+    [
+     "91331",
+     "Arleta - Pacoima",
+     10
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     9
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     9
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     8
+    ],
+    [
+     "90044",
+     "South Los Angeles",
+     8
+    ],
+    [
+     "91406",
+     "Reseda - West Van Nuys",
+     8
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
      7
     ],
     [
-     "90023",
-     "Boyle Heights",
-     6
+     "91342",
+     "Sylmar",
+     7
+    ],
+    [
+     "91325",
+     "Northridge",
+     7
+    ],
+    [
+     "91304",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     7
+    ],
+    [
+     "90047",
+     "South Los Angeles",
+     7
+    ],
+    [
+     "90016",
+     "West Adams - Baldwin Hills - Leimert",
+     7
+    ],
+    [
+     "90062",
+     "South Los Angeles",
+     7
     ],
     [
      "91405",
@@ -1067,93 +1356,153 @@
      6
     ],
     [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
+     "91352",
+     "Sun Valley - La Tuna Canyon",
      6
     ],
     [
-     "90007",
-     "South Los Angeles",
+     "90291",
+     "Venice",
      6
     ],
     [
-     "90033",
-     "Boyle Heights",
+     "91307",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
      6
     ],
     [
-     "91403",
+     "91423",
      "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
      6
     ],
     [
-     "90230",
-     "Palms - Mar Vista - Del Rey",
+     "91324",
+     "Chatsworth - Porter Ranch",
      6
     ],
     [
-     "90029",
+     "90041",
+     "Northeast Los Angeles",
+     6
+    ],
+    [
+     "90048",
+     "Wilshire",
+     6
+    ],
+    [
+     "90039",
+     "Northeast Los Angeles",
+     5
+    ],
+    [
+     "90045",
+     "Westchester - Playa Del Rey",
+     5
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     5
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     5
+    ],
+    [
+     "91345",
+     "Mission Hills - Panorama City - North Hills",
+     5
+    ],
+    [
+     "90008",
+     "West Adams - Baldwin Hills - Leimert",
+     5
+    ],
+    [
+     "91303",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     5
+    ],
+    [
+     "90003",
+     "Southeast Los Angeles",
+     4
+    ],
+    [
+     "90034",
+     "Palms - Mar Vista - Del Rey",
+     4
+    ],
+    [
+     "91040",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     4
+    ],
+    [
+     "90230",
+     "Palms - Mar Vista - Del Rey",
+     4
+    ],
+    [
+     "90043",
+     "West Adams - Baldwin Hills - Leimert",
+     4
+    ],
+    [
+     "91402",
+     "Mission Hills - Panorama City - North Hills",
+     4
+    ],
+    [
+     "90011",
+     "Southeast Los Angeles",
+     4
+    ],
+    [
+     "91042",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     4
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     4
+    ],
+    [
+     "90068",
      "Hollywood",
-     5
+     3
     ],
     [
-     "90062",
-     "South Los Angeles",
-     5
-    ],
-    [
-     "91605",
-     "North Hollywood - Valley Village",
-     4
-    ],
-    [
-     "90210",
-     "Bel Air - Beverly Crest",
-     4
-    ],
-    [
-     "90292",
-     "Venice",
-     4
-    ],
-    [
-     "90710",
-     "Wilmington - Harbor City",
-     4
-    ],
-    [
-     "90024",
-     "Westwood",
-     4
-    ],
-    [
-     "90025",
-     "West Los Angeles",
-     4
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     4
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     3
     ],
     [
      "90036",
      "Wilshire",
-     4
+     3
+    ],
+    [
+     "91311",
+     "Chatsworth - Porter Ranch",
+     3
+    ],
+    [
+     "91606",
+     "North Hollywood - Valley Village",
+     3
+    ],
+    [
+     "90025",
+     "West Los Angeles",
+     3
     ],
     [
      "91601",
      "North Hollywood - Valley Village",
-     4
-    ],
-    [
-     "90077",
-     "Bel Air - Beverly Crest",
-     3
-    ],
-    [
-     "90069",
-     "Hollywood",
      3
     ],
     [
@@ -1162,13 +1511,537 @@
      3
     ],
     [
+     "90064",
+     "West Los Angeles",
+     3
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     3
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     3
+    ],
+    [
+     "90004",
+     "Wilshire",
+     3
+    ],
+    [
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     2
+    ],
+    [
+     "91602",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     2
+    ],
+    [
+     "90744",
+     "Wilmington - Harbor City",
+     2
+    ],
+    [
+     "90035",
+     "West Los Angeles",
+     2
+    ],
+    [
+     "90710",
+     "Wilmington - Harbor City",
+     2
+    ],
+    [
+     "90031",
+     "Northeast Los Angeles",
+     2
+    ],
+    [
      "90002",
      "Southeast Los Angeles",
-     3
+     2
+    ],
+    [
+     "90024",
+     "Westwood",
+     2
+    ],
+    [
+     "90063",
+     "Boyle Heights",
+     2
+    ],
+    [
+     "90042",
+     "Northeast Los Angeles",
+     2
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     2
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     2
+    ],
+    [
+     "90033",
+     "Boyle Heights",
+     2
+    ],
+    [
+     "90027",
+     "Hollywood",
+     2
+    ],
+    [
+     "90046",
+     "Hollywood",
+     2
+    ],
+    [
+     "91436",
+     "Encino - Tarzana",
+     2
+    ],
+    [
+     "91326",
+     "Northridge",
+     2
+    ],
+    [
+     "90731",
+     "San Pedro",
+     2
+    ],
+    [
+     "91403",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "90015",
+     "Westlake",
+     1
+    ],
+    [
+     "90247",
+     "Harbor Gateway",
+     1
+    ],
+    [
+     "90402",
+     "Brentwood - Pacific Palisades",
+     1
+    ],
+    [
+     "90210",
+     "Bel Air - Beverly Crest",
+     1
+    ],
+    [
+     "90292",
+     "Venice",
+     1
+    ],
+    [
+     "90059",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "91340",
+     "Arleta - Pacoima",
+     1
+    ],
+    [
+     "90069",
+     "Hollywood",
+     1
+    ],
+    [
+     "90007",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "90037",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "91607",
+     "North Hollywood - Valley Village",
+     1
+    ]
+   ],
+   "median_value": 89800.0,
+   "valued": 400,
+   "builders": []
+  },
+  "roofing": {
+   "cur": 748,
+   "prev": 1270,
+   "weekly": [
+    361,
+    300,
+    293,
+    316,
+    180,
+    211,
+    126,
+    231
+   ],
+   "areas": [
+    [
+     "91402",
+     "Mission Hills - Panorama City - North Hills",
+     28
+    ],
+    [
+     "91342",
+     "Sylmar",
+     28
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     26
+    ],
+    [
+     "90041",
+     "Northeast Los Angeles",
+     22
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     21
+    ],
+    [
+     "90042",
+     "Northeast Los Angeles",
+     20
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     19
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     19
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     18
+    ],
+    [
+     "91406",
+     "Reseda - West Van Nuys",
+     18
+    ],
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     18
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     17
+    ],
+    [
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     16
+    ],
+    [
+     "90016",
+     "West Adams - Baldwin Hills - Leimert",
+     16
+    ],
+    [
+     "91343",
+     "Mission Hills - Panorama City - North Hills",
+     15
+    ],
+    [
+     "90045",
+     "Westchester - Playa Del Rey",
+     13
+    ],
+    [
+     "90046",
+     "Hollywood",
+     13
+    ],
+    [
+     "90064",
+     "West Los Angeles",
+     13
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     13
+    ],
+    [
+     "91307",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     12
+    ],
+    [
+     "91326",
+     "Northridge",
+     11
+    ],
+    [
+     "91423",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     11
+    ],
+    [
+     "91607",
+     "North Hollywood - Valley Village",
+     11
+    ],
+    [
+     "90068",
+     "Hollywood",
+     11
+    ],
+    [
+     "90004",
+     "Wilshire",
+     11
+    ],
+    [
+     "91311",
+     "Chatsworth - Porter Ranch",
+     11
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     11
+    ],
+    [
+     "90019",
+     "Wilshire",
+     10
+    ],
+    [
+     "91331",
+     "Arleta - Pacoima",
+     10
+    ],
+    [
+     "91304",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     10
+    ],
+    [
+     "90035",
+     "Wilshire",
+     10
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     9
+    ],
+    [
+     "90034",
+     "Palms - Mar Vista - Del Rey",
+     9
+    ],
+    [
+     "91306",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     9
+    ],
+    [
+     "90039",
+     "Silver Lake - Echo Park - Elysian Valley",
+     9
+    ],
+    [
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     8
+    ],
+    [
+     "90047",
+     "South Los Angeles",
+     8
+    ],
+    [
+     "90008",
+     "West Adams - Baldwin Hills - Leimert",
+     8
+    ],
+    [
+     "90732",
+     "San Pedro",
+     8
+    ],
+    [
+     "91042",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     7
+    ],
+    [
+     "90731",
+     "San Pedro",
+     7
+    ],
+    [
+     "90044",
+     "South Los Angeles",
+     7
+    ],
+    [
+     "91325",
+     "Northridge",
+     7
+    ],
+    [
+     "90043",
+     "West Adams - Baldwin Hills - Leimert",
+     7
+    ],
+    [
+     "90007",
+     "South Los Angeles",
+     6
+    ],
+    [
+     "90027",
+     "Hollywood",
+     6
+    ],
+    [
+     "90291",
+     "Venice",
+     6
+    ],
+    [
+     "90230",
+     "Palms - Mar Vista - Del Rey",
+     6
+    ],
+    [
+     "90037",
+     "South Los Angeles",
+     5
+    ],
+    [
+     "91040",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     5
+    ],
+    [
+     "91403",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     5
+    ],
+    [
+     "90011",
+     "Southeast Los Angeles",
+     5
+    ],
+    [
+     "91606",
+     "North Hollywood - Valley Village",
+     5
+    ],
+    [
+     "90033",
+     "Boyle Heights",
+     5
+    ],
+    [
+     "91436",
+     "Encino - Tarzana",
+     5
+    ],
+    [
+     "90018",
+     "West Adams - Baldwin Hills - Leimert",
+     5
+    ],
+    [
+     "91405",
+     "Van Nuys - North Sherman Oaks",
+     5
+    ],
+    [
+     "90036",
+     "Wilshire",
+     5
     ],
     [
      "90001",
      "Southeast Los Angeles",
+     4
+    ],
+    [
+     "90002",
+     "Southeast Los Angeles",
+     4
+    ],
+    [
+     "90024",
+     "Westwood",
+     4
+    ],
+    [
+     "91602",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     4
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     4
+    ],
+    [
+     "90023",
+     "Boyle Heights",
+     4
+    ],
+    [
+     "90077",
+     "Bel Air - Beverly Crest",
+     4
+    ],
+    [
+     "91324",
+     "Chatsworth - Porter Ranch",
+     4
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     4
+    ],
+    [
+     "90710",
+     "Wilmington - Harbor City",
+     4
+    ],
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
      3
     ],
     [
@@ -1177,23 +2050,38 @@
      3
     ],
     [
-     "90012",
-     "Silver Lake - Echo Park - Elysian Valley",
+     "90501",
+     "Harbor Gateway",
+     3
+    ],
+    [
+     "90031",
+     "Northeast Los Angeles",
+     3
+    ],
+    [
+     "90003",
+     "Southeast Los Angeles",
+     3
+    ],
+    [
+     "90744",
+     "Wilmington - Harbor City",
      3
     ],
     [
      "90006",
      "South Los Angeles",
-     2
+     3
+    ],
+    [
+     "90048",
+     "Wilshire",
+     3
     ],
     [
      "90059",
      "Southeast Los Angeles",
-     2
-    ],
-    [
-     "91303",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
      2
     ],
     [
@@ -1202,727 +2090,24 @@
      2
     ],
     [
-     "91602",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     2
-    ],
-    [
-     "90063",
-     "Boyle Heights",
-     2
-    ],
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     2
-    ],
-    [
-     "91340",
-     "Sylmar",
-     2
-    ],
-    [
-     "90247",
-     "Harbor Gateway",
-     2
-    ],
-    [
-     "90248",
-     "Harbor Gateway",
-     2
-    ],
-    [
-     "90003",
-     "Southeast Los Angeles",
-     2
-    ],
-    [
-     "90057",
-     "Westlake",
-     1
-    ],
-    [
-     "90232",
-     "Palms - Mar Vista - Del Rey",
-     1
-    ],
-    [
-     "90061",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "90020",
-     "Wilshire",
-     1
-    ]
-   ],
-   "median_value": 5000.0,
-   "valued": 977,
-   "builders": []
-  },
-  "pools": {
-   "cur": 126,
-   "prev": 136,
-   "weekly": [
-    37,
-    25,
-    37,
-    37,
-    22,
-    37,
-    36,
-    31
-   ],
-   "areas": [
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     21
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     7
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     6
-    ],
-    [
-     "91423",
-     "Van Nuys - North Sherman Oaks",
-     6
-    ],
-    [
-     "91326",
-     "Chatsworth - Porter Ranch",
-     6
-    ],
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     5
-    ],
-    [
-     "90027",
-     "Hollywood",
-     5
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     5
-    ],
-    [
-     "90004",
-     "Wilshire",
-     5
-    ],
-    [
-     "90039",
-     "Northeast Los Angeles",
-     4
-    ],
-    [
-     "90077",
-     "Bel Air - Beverly Crest",
-     4
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     3
-    ],
-    [
-     "91325",
-     "Northridge",
-     3
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     3
-    ],
-    [
-     "90045",
-     "Westchester - Playa Del Rey",
-     3
-    ],
-    [
-     "91311",
-     "Chatsworth - Porter Ranch",
-     3
-    ],
-    [
-     "91403",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     3
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     3
-    ],
-    [
-     "90068",
-     "Hollywood",
-     2
-    ],
-    [
-     "90024",
-     "Westwood",
-     2
-    ],
-    [
-     "91364",
+     "91303",
      "Canoga Park-West Hills-Winnetka-Woodland Hills",
      2
     ],
     [
-     "91602",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     2
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     2
-    ],
-    [
-     "90069",
-     "Hollywood",
-     2
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     1
-    ],
-    [
-     "91606",
-     "North Hollywood - Valley Village",
-     1
-    ],
-    [
-     "91406",
-     "Reseda - West Van Nuys",
-     1
-    ],
-    [
-     "90044",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "90019",
-     "Wilshire",
-     1
-    ],
-    [
-     "90026",
+     "90029",
      "Silver Lake - Echo Park - Elysian Valley",
-     1
-    ],
-    [
-     "90038",
-     "Hollywood",
-     1
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     1
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     1
-    ],
-    [
-     "90036",
-     "Wilshire",
-     1
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "91304",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "91324",
-     "Northridge",
-     1
-    ],
-    [
-     "90291",
-     "Venice",
-     1
-    ],
-    [
-     "91343",
-     "Granada Hills - Knollwood",
-     1
-    ],
-    [
-     "90020",
-     "Wilshire",
-     1
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     1
-    ]
-   ],
-   "median_value": 30000.0,
-   "valued": 125,
-   "builders": []
-  },
-  "additions-remodels": {
-   "cur": 493,
-   "prev": 480,
-   "weekly": [
-    119,
-    108,
-    140,
-    113,
-    142,
-    116,
-    131,
-    104
-   ],
-   "areas": [
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     17
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     14
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     14
-    ],
-    [
-     "91342",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     13
-    ],
-    [
-     "90068",
-     "Hollywood",
-     12
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     11
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     11
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     11
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     11
-    ],
-    [
-     "90064",
-     "West Los Angeles",
-     10
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     10
-    ],
-    [
-     "91325",
-     "Northridge",
-     10
-    ],
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     10
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     9
-    ],
-    [
-     "91306",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     9
-    ],
-    [
-     "90041",
-     "Northeast Los Angeles",
-     9
-    ],
-    [
-     "90046",
-     "Hollywood",
-     9
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     9
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     9
-    ],
-    [
-     "90045",
-     "Westchester - Playa Del Rey",
-     8
-    ],
-    [
-     "90210",
-     "Bel Air - Beverly Crest",
-     8
-    ],
-    [
-     "90011",
-     "Southeast Los Angeles",
-     8
-    ],
-    [
-     "91304",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     8
-    ],
-    [
-     "90042",
-     "Northeast Los Angeles",
-     8
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     8
-    ],
-    [
-     "90019",
-     "Wilshire",
-     8
-    ],
-    [
-     "90036",
-     "Wilshire",
-     8
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     7
-    ],
-    [
-     "90027",
-     "Hollywood",
-     7
-    ],
-    [
-     "91423",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     7
-    ],
-    [
-     "90044",
-     "South Los Angeles",
-     7
-    ],
-    [
-     "90047",
-     "South Los Angeles",
-     7
-    ],
-    [
-     "91311",
-     "Chatsworth - Porter Ranch",
-     7
-    ],
-    [
-     "90039",
-     "Northeast Los Angeles",
-     6
-    ],
-    [
-     "91607",
-     "North Hollywood - Valley Village",
-     6
-    ],
-    [
-     "91343",
-     "Mission Hills - Panorama City - North Hills",
-     6
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     6
-    ],
-    [
-     "91436",
-     "Encino - Tarzana",
-     6
-    ],
-    [
-     "90004",
-     "Wilshire",
-     6
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     5
-    ],
-    [
-     "90016",
-     "West Adams - Baldwin Hills - Leimert",
-     5
-    ],
-    [
-     "90037",
-     "South Los Angeles",
-     5
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     5
-    ],
-    [
-     "91040",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     5
-    ],
-    [
-     "90501",
-     "Harbor Gateway",
-     5
-    ],
-    [
-     "91403",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     5
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     4
-    ],
-    [
-     "91602",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     4
-    ],
-    [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
-     4
-    ],
-    [
-     "90732",
-     "San Pedro",
-     4
-    ],
-    [
-     "90402",
-     "Brentwood - Pacific Palisades",
-     4
-    ],
-    [
-     "90230",
-     "Palms - Mar Vista - Del Rey",
-     4
-    ],
-    [
-     "90731",
-     "San Pedro",
-     4
-    ],
-    [
-     "90291",
-     "Venice",
-     4
-    ],
-    [
-     "90048",
-     "Wilshire",
-     4
-    ],
-    [
-     "90008",
-     "West Adams - Baldwin Hills - Leimert",
-     4
-    ],
-    [
-     "90024",
-     "Westwood",
-     4
-    ],
-    [
-     "90034",
-     "West Los Angeles",
-     3
-    ],
-    [
-     "90069",
-     "Hollywood",
-     3
-    ],
-    [
-     "91606",
-     "North Hollywood - Valley Village",
-     3
-    ],
-    [
-     "90025",
-     "West Los Angeles",
-     3
-    ],
-    [
-     "90018",
-     "South Los Angeles",
-     3
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     3
+     2
     ],
     [
      "90292",
      "Venice",
-     3
-    ],
-    [
-     "90077",
-     "Bel Air - Beverly Crest",
-     3
-    ],
-    [
-     "90020",
-     "Wilshire",
-     3
-    ],
-    [
-     "91303",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     3
-    ],
-    [
-     "91326",
-     "Chatsworth - Porter Ranch",
-     3
-    ],
-    [
-     "90043",
-     "West Adams - Baldwin Hills - Leimert",
      2
     ],
     [
-     "91406",
-     "Van Nuys - North Sherman Oaks",
-     2
-    ],
-    [
-     "91324",
-     "Northridge",
-     2
-    ],
-    [
-     "90003",
-     "South Los Angeles",
-     2
-    ],
-    [
-     "91345",
+     "91340",
      "Mission Hills - Panorama City - North Hills",
      2
-    ],
-    [
-     "91331",
-     "Arleta - Pacoima",
-     2
-    ],
-    [
-     "90248",
-     "Harbor Gateway",
-     2
-    ],
-    [
-     "90001",
-     "Southeast Los Angeles",
-     2
-    ],
-    [
-     "90007",
-     "South Los Angeles",
-     2
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     2
-    ],
-    [
-     "90031",
-     "Northeast Los Angeles",
-     1
-    ],
-    [
-     "91601",
-     "North Hollywood - Valley Village",
-     1
-    ],
-    [
-     "90710",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "90035",
-     "West Los Angeles",
-     1
-    ],
-    [
-     "90059",
-     "Southeast Los Angeles",
-     1
     ],
     [
      "90062",
@@ -1930,704 +2115,23 @@
      1
     ],
     [
-     "91405",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "90002",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "90006",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "91340",
-     "Arleta - Pacoima",
-     1
-    ],
-    [
-     "90029",
-     "Silver Lake - Echo Park - Elysian Valley",
-     1
-    ]
-   ],
-   "median_value": 20000.0,
-   "valued": 493,
-   "builders": []
-  },
-  "new-homes": {
-   "cur": 99,
-   "prev": 97,
-   "weekly": [
-    20,
-    18,
-    32,
-    27,
-    24,
-    22,
-    17,
-    36
-   ],
-   "areas": [
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     53
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     6
-    ],
-    [
-     "90004",
-     "Wilshire",
-     4
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     3
-    ],
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     3
-    ],
-    [
-     "91406",
-     "Reseda - West Van Nuys",
-     2
-    ],
-    [
-     "91405",
-     "Van Nuys - North Sherman Oaks",
-     2
-    ],
-    [
-     "91316",
-     "Reseda - West Van Nuys",
-     2
-    ],
-    [
-     "90230",
-     "Palms - Mar Vista - Del Rey",
-     2
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     2
-    ],
-    [
-     "91505",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "90710",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "90046",
-     "Hollywood",
-     1
-    ],
-    [
-     "90061",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "91343",
-     "Mission Hills - Panorama City - North Hills",
-     1
-    ],
-    [
-     "91311",
-     "Chatsworth - Porter Ranch",
-     1
-    ],
-    [
-     "90003",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "90047",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     1
-    ],
-    [
-     "90291",
-     "Venice",
-     1
-    ],
-    [
-     "91303",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ],
-    [
-     "90019",
-     "Wilshire",
-     1
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     1
-    ],
-    [
-     "91403",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ]
-   ],
-   "median_value": 500000.0,
-   "valued": 99,
-   "builders": []
-  },
-  "wildfire-rebuilds": {
-   "cur": 52,
-   "prev": 64,
-   "weekly": [
-    13,
-    10,
-    25,
-    16,
-    14,
-    11,
-    9,
-    18
-   ],
-   "areas": [
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     52
-    ]
-   ],
-   "median_value": 734000.0,
-   "valued": 52,
-   "builders": []
-  },
-  "demolition": {
-   "cur": 86,
-   "prev": 81,
-   "weekly": [
-    19,
-    14,
-    17,
-    31,
-    23,
-    21,
-    28,
-    14
-   ],
-   "areas": [
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     6
-    ],
-    [
-     "90042",
-     "Northeast Los Angeles",
-     5
-    ],
-    [
-     "90028",
-     "Hollywood",
-     5
-    ],
-    [
-     "91403",
-     "Van Nuys - North Sherman Oaks",
-     4
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     4
-    ],
-    [
-     "90291",
-     "Venice",
-     4
-    ],
-    [
-     "91601",
-     "North Hollywood - Valley Village",
-     4
-    ],
-    [
-     "90064",
-     "West Los Angeles",
-     3
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     3
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     3
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     3
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     2
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     2
-    ],
-    [
-     "90041",
-     "Northeast Los Angeles",
-     2
-    ],
-    [
-     "90029",
-     "Hollywood",
-     2
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     2
-    ],
-    [
-     "91602",
-     "North Hollywood - Valley Village",
-     2
-    ],
-    [
-     "90027",
-     "Hollywood",
-     2
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     2
-    ],
-    [
-     "90036",
-     "Wilshire",
-     2
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     2
-    ],
-    [
-     "91405",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "90004",
-     "Wilshire",
-     1
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     1
-    ],
-    [
-     "90501",
-     "Harbor Gateway",
-     1
-    ],
-    [
-     "90006",
-     "Wilshire",
-     1
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     1
-    ],
-    [
-     "90048",
-     "Wilshire",
-     1
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "91040",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     1
-    ],
-    [
-     "90019",
-     "Wilshire",
-     1
-    ],
-    [
-     "91304",
-     "Chatsworth - Porter Ranch",
-     1
-    ],
-    [
-     "91423",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "91325",
-     "Northridge",
-     1
-    ],
-    [
-     "91324",
-     "Northridge",
-     1
-    ],
-    [
-     "91436",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "90034",
-     "West Adams - Baldwin Hills - Leimert",
-     1
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     1
-    ],
-    [
      "90210",
      "Bel Air - Beverly Crest",
      1
     ],
     [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     1
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ]
-   ],
-   "median_value": 5000.0,
-   "valued": 86,
-   "builders": []
-  },
-  "windows-doors": {
-   "cur": 176,
-   "prev": 168,
-   "weekly": [
-    27,
-    55,
-    49,
-    37,
-    62,
-    40,
-    48,
-    26
-   ],
-   "areas": [
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     11
-    ],
-    [
-     "90027",
+     "90069",
      "Hollywood",
-     8
+     1
     ],
     [
-     "90041",
-     "Northeast Los Angeles",
-     5
-    ],
-    [
-     "90732",
-     "San Pedro",
-     5
-    ],
-    [
-     "90047",
-     "South Los Angeles",
-     5
-    ],
-    [
-     "90019",
-     "West Adams - Baldwin Hills - Leimert",
-     5
-    ],
-    [
-     "91326",
-     "Chatsworth - Porter Ranch",
-     5
-    ],
-    [
-     "91403",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     5
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     5
-    ],
-    [
-     "90016",
-     "West Adams - Baldwin Hills - Leimert",
-     4
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     4
-    ],
-    [
-     "90291",
-     "Venice",
-     4
-    ],
-    [
-     "91342",
-     "Sylmar",
-     4
-    ],
-    [
-     "90042",
-     "Northeast Los Angeles",
-     4
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     3
-    ],
-    [
-     "90031",
-     "Northeast Los Angeles",
-     3
-    ],
-    [
-     "90045",
-     "Westchester - Playa Del Rey",
-     3
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     3
-    ],
-    [
-     "90064",
-     "West Los Angeles",
-     3
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     3
-    ],
-    [
-     "91423",
-     "Van Nuys - North Sherman Oaks",
-     3
-    ],
-    [
-     "90039",
+     "90012",
      "Silver Lake - Echo Park - Elysian Valley",
-     3
+     1
     ],
     [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     3
-    ],
-    [
-     "90731",
-     "San Pedro",
-     3
-    ],
-    [
-     "91406",
-     "Reseda - West Van Nuys",
-     3
-    ],
-    [
-     "91325",
-     "Northridge",
-     3
-    ],
-    [
-     "90077",
-     "Bel Air - Beverly Crest",
-     3
-    ],
-    [
-     "90002",
-     "Southeast Los Angeles",
-     2
-    ],
-    [
-     "90035",
-     "West Los Angeles",
-     2
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     2
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     2
-    ],
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     2
-    ],
-    [
-     "90008",
-     "West Adams - Baldwin Hills - Leimert",
-     2
-    ],
-    [
-     "90018",
-     "West Adams - Baldwin Hills - Leimert",
-     2
-    ],
-    [
-     "91311",
-     "Chatsworth - Porter Ranch",
-     2
-    ],
-    [
-     "90024",
-     "Westwood",
-     2
-    ],
-    [
-     "91405",
-     "Van Nuys - North Sherman Oaks",
-     2
-    ],
-    [
-     "91304",
-     "Chatsworth - Porter Ranch",
-     2
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     2
-    ],
-    [
-     "90043",
-     "West Adams - Baldwin Hills - Leimert",
-     2
-    ],
-    [
-     "90292",
-     "Venice",
-     2
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     2
-    ],
-    [
-     "91343",
-     "Granada Hills - Knollwood",
-     2
-    ],
-    [
-     "90068",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     2
-    ],
-    [
-     "90044",
-     "South Los Angeles",
-     2
-    ],
-    [
-     "91331",
-     "Arleta - Pacoima",
+     "90063",
+     "Boyle Heights",
      1
     ],
     [
@@ -2636,582 +2140,18 @@
      1
     ],
     [
-     "91306",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     1
-    ],
-    [
-     "90046",
-     "Hollywood",
-     1
-    ],
-    [
-     "91340",
-     "Arleta - Pacoima",
-     1
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     1
-    ],
-    [
-     "91606",
-     "North Hollywood - Valley Village",
-     1
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     1
-    ],
-    [
-     "90038",
-     "Hollywood",
-     1
-    ],
-    [
-     "90062",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "90710",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "90210",
-     "Bel Air - Beverly Crest",
-     1
-    ],
-    [
-     "90036",
-     "Wilshire",
-     1
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "90007",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "91607",
-     "North Hollywood - Valley Village",
-     1
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     1
-    ],
-    [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
-     1
-    ],
-    [
-     "90069",
-     "Hollywood",
-     1
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     1
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     1
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     1
-    ],
-    [
-     "91601",
-     "North Hollywood - Valley Village",
-     1
-    ],
-    [
-     "90048",
-     "Wilshire",
-     1
-    ],
-    [
-     "90025",
-     "West Los Angeles",
-     1
-    ],
-    [
-     "90023",
-     "Boyle Heights",
-     1
-    ],
-    [
-     "91436",
-     "Encino - Tarzana",
-     1
-    ]
-   ],
-   "median_value": 3500.0,
-   "valued": 176,
-   "builders": []
-  },
-  "adus": {
-   "cur": 476,
-   "prev": 491,
-   "weekly": [
-    122,
-    121,
-    136,
-    112,
-    132,
-    124,
-    100,
-    120
-   ],
-   "areas": [
-    [
-     "91335",
-     "Reseda - West Van Nuys",
-     25
-    ],
-    [
-     "90272",
-     "Brentwood - Pacific Palisades",
-     23
-    ],
-    [
-     "91342",
-     "Sylmar",
-     13
-    ],
-    [
-     "91331",
-     "Arleta - Pacoima",
-     13
-    ],
-    [
-     "91343",
-     "Mission Hills - Panorama City - North Hills",
-     13
-    ],
-    [
-     "91367",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     13
-    ],
-    [
-     "91605",
-     "Sun Valley - La Tuna Canyon",
-     13
-    ],
-    [
-     "90044",
-     "South Los Angeles",
-     11
-    ],
-    [
-     "91306",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     11
-    ],
-    [
-     "90019",
-     "Wilshire",
-     11
-    ],
-    [
-     "91401",
-     "Van Nuys - North Sherman Oaks",
-     10
-    ],
-    [
-     "90062",
-     "South Los Angeles",
-     10
-    ],
-    [
-     "90018",
-     "West Adams - Baldwin Hills - Leimert",
-     10
-    ],
-    [
-     "90066",
-     "Palms - Mar Vista - Del Rey",
-     10
-    ],
-    [
-     "90016",
-     "West Adams - Baldwin Hills - Leimert",
-     10
-    ],
-    [
-     "91307",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     9
-    ],
-    [
-     "91325",
-     "Northridge",
-     9
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     9
-    ],
-    [
-     "91406",
-     "Reseda - West Van Nuys",
-     8
-    ],
-    [
-     "90034",
-     "West Los Angeles",
-     8
-    ],
-    [
-     "91405",
-     "Van Nuys - North Sherman Oaks",
-     7
-    ],
-    [
-     "90041",
-     "Northeast Los Angeles",
-     7
-    ],
-    [
-     "91352",
-     "Sun Valley - La Tuna Canyon",
-     7
-    ],
-    [
-     "90045",
-     "Westchester - Playa Del Rey",
-     7
-    ],
-    [
-     "91304",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     7
-    ],
-    [
-     "91042",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     7
-    ],
-    [
-     "90047",
-     "South Los Angeles",
-     6
-    ],
-    [
-     "91326",
-     "Northridge",
-     6
-    ],
-    [
-     "90043",
-     "West Adams - Baldwin Hills - Leimert",
-     6
-    ],
-    [
-     "90048",
-     "Wilshire",
-     6
-    ],
-    [
-     "90039",
-     "Northeast Los Angeles",
-     6
-    ],
-    [
-     "91606",
-     "North Hollywood - Valley Village",
-     6
-    ],
-    [
-     "90026",
-     "Silver Lake - Echo Park - Elysian Valley",
-     6
-    ],
-    [
-     "90036",
-     "Wilshire",
-     6
-    ],
-    [
-     "91040",
-     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
-     5
-    ],
-    [
-     "91316",
-     "Encino - Tarzana",
-     5
-    ],
-    [
-     "91364",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     5
-    ],
-    [
-     "90035",
-     "West Los Angeles",
-     5
-    ],
-    [
-     "91402",
-     "Mission Hills - Panorama City - North Hills",
-     5
-    ],
-    [
-     "90065",
-     "Northeast Los Angeles",
-     4
-    ],
-    [
-     "91303",
-     "Canoga Park-West Hills-Winnetka-Woodland Hills",
-     4
-    ],
-    [
-     "90064",
-     "West Los Angeles",
-     4
-    ],
-    [
-     "90032",
-     "Northeast Los Angeles",
-     4
-    ],
-    [
-     "90042",
-     "Northeast Los Angeles",
-     4
-    ],
-    [
-     "91423",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     4
-    ],
-    [
-     "90008",
-     "West Adams - Baldwin Hills - Leimert",
-     4
-    ],
-    [
-     "91602",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     4
-    ],
-    [
-     "91324",
-     "Chatsworth - Porter Ranch",
-     4
-    ],
-    [
-     "90049",
-     "Brentwood - Pacific Palisades",
-     4
-    ],
-    [
-     "90291",
-     "Venice",
-     4
-    ],
-    [
-     "90027",
-     "Hollywood",
-     4
-    ],
-    [
-     "91356",
-     "Encino - Tarzana",
-     3
-    ],
-    [
-     "90004",
-     "Wilshire",
-     3
-    ],
-    [
-     "90025",
-     "West Los Angeles",
-     3
-    ],
-    [
-     "91601",
-     "North Hollywood - Valley Village",
-     3
-    ],
-    [
-     "91607",
-     "North Hollywood - Valley Village",
-     3
-    ],
-    [
-     "90501",
-     "Harbor Gateway",
-     3
-    ],
-    [
-     "90011",
-     "Southeast Los Angeles",
-     3
-    ],
-    [
-     "90046",
-     "Hollywood",
-     3
-    ],
-    [
-     "91411",
-     "Van Nuys - North Sherman Oaks",
-     3
-    ],
-    [
-     "90006",
-     "South Los Angeles",
-     3
-    ],
-    [
-     "90068",
-     "Hollywood",
-     3
-    ],
-    [
-     "90003",
-     "Southeast Los Angeles",
-     3
-    ],
-    [
-     "91340",
-     "Arleta - Pacoima",
-     2
-    ],
-    [
-     "90002",
-     "Southeast Los Angeles",
-     2
-    ],
-    [
-     "90744",
-     "Wilmington - Harbor City",
-     2
-    ],
-    [
-     "90063",
-     "Boyle Heights",
-     2
-    ],
-    [
-     "90230",
-     "Palms - Mar Vista - Del Rey",
-     2
-    ],
-    [
-     "91311",
-     "Chatsworth - Porter Ranch",
-     2
-    ],
-    [
-     "90037",
-     "South Los Angeles",
-     2
-    ],
-    [
-     "91345",
-     "Mission Hills - Panorama City - North Hills",
-     2
-    ],
-    [
-     "91604",
-     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
-     2
-    ],
-    [
-     "90710",
-     "Wilmington - Harbor City",
-     2
-    ],
-    [
-     "90024",
-     "Westwood",
-     2
-    ],
-    [
-     "90069",
-     "Hollywood",
-     1
-    ],
-    [
-     "90033",
-     "Boyle Heights",
-     1
-    ],
-    [
-     "90007",
-     "South Los Angeles",
-     1
-    ],
-    [
-     "90059",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "90038",
-     "Hollywood",
-     1
-    ],
-    [
-     "90210",
-     "Bel Air - Beverly Crest",
-     1
-    ],
-    [
-     "90731",
-     "San Pedro",
-     1
-    ],
-    [
      "90248",
      "Harbor Gateway",
      1
     ],
     [
-     "90402",
-     "Brentwood - Pacific Palisades",
-     1
-    ],
-    [
-     "91436",
-     "Encino - Tarzana",
-     1
-    ],
-    [
-     "90292",
-     "Venice",
-     1
-    ],
-    [
-     "90061",
-     "Southeast Los Angeles",
-     1
-    ],
-    [
-     "91505",
+     "91605",
      "Sun Valley - La Tuna Canyon",
+     1
+    ],
+    [
+     "90025",
+     "West Los Angeles",
      1
     ],
     [
@@ -3220,38 +2160,963 @@
      1
     ],
     [
-     "91403",
+     "90061",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "90057",
+     "Westlake",
+     1
+    ],
+    [
+     "91352",
+     "Sun Valley - La Tuna Canyon",
+     1
+    ]
+   ],
+   "median_value": 5000.0,
+   "valued": 748,
+   "builders": []
+  },
+  "fences-patios": {
+   "cur": 68,
+   "prev": 98,
+   "weekly": [
+    23,
+    30,
+    22,
+    23,
+    18,
+    25,
+    11,
+    14
+   ],
+   "areas": [
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     24
+    ],
+    [
+     "90064",
+     "West Los Angeles",
+     3
+    ],
+    [
+     "90077",
+     "Bel Air - Beverly Crest",
+     3
+    ],
+    [
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hill",
+     3
+    ],
+    [
+     "90046",
+     "Hollywood",
+     3
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     2
+    ],
+    [
+     "90049",
+     "Bel Air - Beverly Crest",
+     2
+    ],
+    [
+     "91342",
+     "Sylmar",
+     2
+    ],
+    [
+     "90068",
+     "Hollywood",
+     2
+    ],
+    [
+     "91304",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     2
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     2
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     2
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     2
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     2
+    ],
+    [
+     "91326",
+     "Chatsworth - Porter Ranch",
+     1
+    ],
+    [
+     "91325",
+     "Northridge",
+     1
+    ],
+    [
+     "91602",
      "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
      1
     ],
     [
-     "90232",
+     "91402",
+     "Mission Hills - Panorama City - North Hills",
+     1
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     1
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     1
+    ],
+    [
+     "91436",
+     "Encino - Tarzana",
+     1
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     1
+    ],
+    [
+     "90034",
+     "West Los Angeles",
+     1
+    ],
+    [
+     "91406",
+     "Reseda - West Van Nuys",
+     1
+    ],
+    [
+     "90069",
+     "Hollywood",
+     1
+    ],
+    [
+     "90230",
      "Palms - Mar Vista - Del Rey",
+     1
+    ],
+    [
+     "91423",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "91352",
+     "Sun Valley - La Tuna Canyon",
      1
     ]
    ],
-   "median_value": 90000.0,
-   "valued": 476,
+   "median_value": 13800.0,
+   "valued": 68,
    "builders": []
   },
-  "seismic": {
-   "cur": 7,
-   "prev": 5,
+  "demolition": {
+   "cur": 71,
+   "prev": 92,
    "weekly": [
-    3,
-    2,
-    0,
-    0,
-    2,
-    1,
-    2,
-    2
+    13,
+    34,
+    20,
+    25,
+    23,
+    18,
+    10,
+    20
    ],
    "areas": [
+    [
+     "90291",
+     "Venice",
+     6
+    ],
+    [
+     "90042",
+     "Northeast Los Angeles",
+     6
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     4
+    ],
+    [
+     "90016",
+     "West Adams - Baldwin Hills - Leimert",
+     4
+    ],
+    [
+     "91601",
+     "North Hollywood - Valley Village",
+     3
+    ],
+    [
+     "91423",
+     "Van Nuys - North Sherman Oaks",
+     3
+    ],
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     3
+    ],
+    [
+     "91403",
+     "Van Nuys - North Sherman Oaks",
+     2
+    ],
+    [
+     "90025",
+     "West Los Angeles",
+     2
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     2
+    ],
+    [
+     "90027",
+     "Hollywood",
+     2
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     2
+    ],
+    [
+     "90039",
+     "Northeast Los Angeles",
+     2
+    ],
+    [
+     "91042",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     2
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     2
+    ],
+    [
+     "90064",
+     "West Los Angeles",
+     2
+    ],
+    [
+     "90501",
+     "Harbor Gateway",
+     1
+    ],
+    [
+     "91436",
+     "Encino - Tarzana",
+     1
+    ],
+    [
+     "90012",
+     "Downtown",
+     1
+    ],
+    [
+     "91304",
+     "Chatsworth - Porter Ranch",
+     1
+    ],
+    [
+     "91040",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tu",
+     1
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90006",
+     "Wilshire",
+     1
+    ],
+    [
+     "90018",
+     "West Adams - Baldwin Hills - Leimert",
+     1
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     1
+    ],
+    [
+     "90293",
+     "Westchester - Playa Del Rey",
+     1
+    ],
+    [
+     "91306",
+     "Chatsworth - Porter Ranch",
+     1
+    ],
+    [
+     "90034",
+     "West Adams - Baldwin Hills - Leimert",
+     1
+    ],
+    [
+     "90019",
+     "Wilshire",
+     1
+    ],
+    [
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     1
+    ],
+    [
+     "90210",
+     "Bel Air - Beverly Crest",
+     1
+    ],
+    [
+     "90004",
+     "Wilshire",
+     1
+    ],
+    [
+     "90046",
+     "Hollywood",
+     1
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     1
+    ],
+    [
+     "91602",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "91324",
+     "Northridge",
+     1
+    ],
+    [
+     "91605",
+     "Sun Valley - La Tuna Canyon",
+     1
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     1
+    ],
+    [
+     "90041",
+     "Northeast Los Angeles",
+     1
+    ]
+   ],
+   "median_value": 5000.0,
+   "valued": 71,
+   "builders": []
+  },
+  "windows-doors": {
+   "cur": 170,
+   "prev": 186,
+   "weekly": [
+    43,
+    46,
+    61,
+    36,
+    52,
+    30,
+    39,
+    49
+   ],
+   "areas": [
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     8
+    ],
+    [
+     "90047",
+     "South Los Angeles",
+     6
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     6
+    ],
+    [
+     "91403",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     6
+    ],
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     5
+    ],
+    [
+     "91342",
+     "Sylmar",
+     5
+    ],
+    [
+     "91352",
+     "Sun Valley - La Tuna Canyon",
+     5
+    ],
+    [
+     "91423",
+     "Van Nuys - North Sherman Oaks",
+     5
+    ],
+    [
+     "91406",
+     "Van Nuys - North Sherman Oaks",
+     4
+    ],
+    [
+     "90045",
+     "Westchester - Playa Del Rey",
+     4
+    ],
+    [
+     "91364",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     4
+    ],
+    [
+     "90064",
+     "Palms - Mar Vista - Del Rey",
+     4
+    ],
+    [
+     "90027",
+     "Hollywood",
+     4
+    ],
+    [
+     "91343",
+     "Mission Hills - Panorama City - North Hills",
+     4
+    ],
+    [
+     "91605",
+     "Sun Valley - La Tuna Canyon",
+     3
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     3
+    ],
+    [
+     "90036",
+     "Wilshire",
+     3
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     3
+    ],
+    [
+     "90016",
+     "West Adams - Baldwin Hills - Leimert",
+     3
+    ],
+    [
+     "90731",
+     "San Pedro",
+     3
+    ],
+    [
+     "90077",
+     "Bel Air - Beverly Crest",
+     3
+    ],
+    [
+     "91401",
+     "Van Nuys - North Sherman Oaks",
+     3
+    ],
+    [
+     "90039",
+     "Silver Lake - Echo Park - Elysian Valley",
+     3
+    ],
+    [
+     "90732",
+     "San Pedro",
+     3
+    ],
+    [
+     "91356",
+     "Encino - Tarzana",
+     3
+    ],
+    [
+     "90019",
+     "Wilshire",
+     3
+    ],
+    [
+     "90042",
+     "Northeast Los Angeles",
+     3
+    ],
+    [
+     "90026",
+     "Silver Lake - Echo Park - Elysian Valley",
+     2
+    ],
+    [
+     "90008",
+     "West Adams - Baldwin Hills - Leimert",
+     2
+    ],
     [
      "90031",
      "Northeast Los Angeles",
      2
+    ],
+    [
+     "91606",
+     "North Hollywood - Valley Village",
+     2
+    ],
+    [
+     "90044",
+     "South Los Angeles",
+     2
+    ],
+    [
+     "91405",
+     "Van Nuys - North Sherman Oaks",
+     2
+    ],
+    [
+     "90035",
+     "West Los Angeles",
+     2
+    ],
+    [
+     "90293",
+     "Westchester - Playa Del Rey",
+     2
+    ],
+    [
+     "90011",
+     "Southeast Los Angeles",
+     2
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     2
+    ],
+    [
+     "91326",
+     "Chatsworth - Porter Ranch",
+     2
+    ],
+    [
+     "90710",
+     "Wilmington - Harbor City",
+     2
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     2
+    ],
+    [
+     "91601",
+     "North Hollywood - Valley Village",
+     2
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     2
+    ],
+    [
+     "91311",
+     "Chatsworth - Porter Ranch",
+     2
+    ],
+    [
+     "91604",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "91331",
+     "Arleta - Pacoima",
+     1
+    ],
+    [
+     "90002",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "90063",
+     "Boyle Heights",
+     1
+    ],
+    [
+     "90744",
+     "Wilmington - Harbor City",
+     1
+    ],
+    [
+     "91340",
+     "Mission Hills - Panorama City - North Hills",
+     1
+    ],
+    [
+     "90041",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90210",
+     "Bel Air - Beverly Crest",
+     1
+    ],
+    [
+     "91607",
+     "North Hollywood - Valley Village",
+     1
+    ],
+    [
+     "90018",
+     "West Adams - Baldwin Hills - Leimert",
+     1
+    ],
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     1
+    ],
+    [
+     "90056",
+     "Westchester - Playa Del Rey",
+     1
+    ],
+    [
+     "90004",
+     "Wilshire",
+     1
+    ],
+    [
+     "91325",
+     "Northridge",
+     1
+    ],
+    [
+     "90038",
+     "Hollywood",
+     1
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90037",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "90062",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "91306",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     1
+    ],
+    [
+     "90069",
+     "Hollywood",
+     1
+    ],
+    [
+     "90034",
+     "West Los Angeles",
+     1
+    ],
+    [
+     "91304",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     1
+    ],
+    [
+     "90068",
+     "Sherman Oaks-Studio City-Toluca Lake-Cahuenga Pass",
+     1
+    ],
+    [
+     "90023",
+     "Boyle Heights",
+     1
+    ],
+    [
+     "90024",
+     "Westwood",
+     1
+    ],
+    [
+     "90046",
+     "Hollywood",
+     1
+    ],
+    [
+     "91040",
+     "Sunland-E Latuna Cyn-Lakevw Ter-Shadow Hls-Tujunga",
+     1
+    ],
+    [
+     "90291",
+     "Venice",
+     1
+    ],
+    [
+     "90028",
+     "Hollywood",
+     1
+    ]
+   ],
+   "median_value": 3500.0,
+   "valued": 170,
+   "builders": []
+  },
+  "new-homes": {
+   "cur": 93,
+   "prev": 101,
+   "weekly": [
+    25,
+    29,
+    27,
+    20,
+    21,
+    33,
+    13,
+    26
+   ],
+   "areas": [
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     46
+    ],
+    [
+     "90066",
+     "Palms - Mar Vista - Del Rey",
+     9
+    ],
+    [
+     "90032",
+     "Northeast Los Angeles",
+     6
+    ],
+    [
+     "90004",
+     "Wilshire",
+     6
+    ],
+    [
+     "91316",
+     "Encino - Tarzana",
+     4
+    ],
+    [
+     "90710",
+     "Wilmington - Harbor City",
+     2
+    ],
+    [
+     "90019",
+     "Wilshire",
+     2
+    ],
+    [
+     "91335",
+     "Reseda - West Van Nuys",
+     2
+    ],
+    [
+     "90230",
+     "Palms - Mar Vista - Del Rey",
+     2
+    ],
+    [
+     "91605",
+     "Sun Valley - La Tuna Canyon",
+     2
+    ],
+    [
+     "91411",
+     "Van Nuys - North Sherman Oaks",
+     2
+    ],
+    [
+     "91303",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     1
+    ],
+    [
+     "90293",
+     "Westchester - Playa Del Rey",
+     1
+    ],
+    [
+     "91307",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     1
+    ],
+    [
+     "91601",
+     "North Hollywood - Valley Village",
+     1
+    ],
+    [
+     "90061",
+     "Southeast Los Angeles",
+     1
+    ],
+    [
+     "90049",
+     "Brentwood - Pacific Palisades",
+     1
+    ],
+    [
+     "91344",
+     "Granada Hills - Knollwood",
+     1
+    ],
+    [
+     "91406",
+     "Reseda - West Van Nuys",
+     1
+    ],
+    [
+     "91367",
+     "Canoga Park-West Hills-Winnetka-Woodland Hills",
+     1
+    ],
+    [
+     "90003",
+     "Southeast Los Angeles",
+     1
+    ]
+   ],
+   "median_value": 450000.0,
+   "valued": 93,
+   "builders": []
+  },
+  "wildfire-rebuilds": {
+   "cur": 45,
+   "prev": 64,
+   "weekly": [
+    22,
+    15,
+    16,
+    11,
+    11,
+    16,
+    7,
+    11
+   ],
+   "areas": [
+    [
+     "90272",
+     "Brentwood - Pacific Palisades",
+     45
+    ]
+   ],
+   "median_value": 657985.0,
+   "valued": 45,
+   "builders": []
+  },
+  "seismic": {
+   "cur": 8,
+   "prev": 3,
+   "weekly": [
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    3,
+    2
+   ],
+   "areas": [
+    [
+     "90068",
+     "Hollywood",
+     1
+    ],
+    [
+     "90047",
+     "South Los Angeles",
+     1
+    ],
+    [
+     "90065",
+     "Northeast Los Angeles",
+     1
+    ],
+    [
+     "90034",
+     "West Adams - Baldwin Hills - Leimert",
+     1
     ],
     [
      "90019",
@@ -3264,34 +3129,29 @@
      1
     ],
     [
-     "90034",
-     "West Adams - Baldwin Hills - Leimert",
+     "91344",
+     "Granada Hills - Knollwood",
      1
     ],
     [
      "90026",
      "Silver Lake - Echo Park - Elysian Valley",
      1
-    ],
-    [
-     "91344",
-     "Granada Hills - Knollwood",
-     1
     ]
    ],
-   "median_value": null,
-   "valued": 7,
+   "median_value": 16250.0,
+   "valued": 8,
    "builders": []
   }
  },
  "finished": {
-  "roofing": 891,
-  "windows-doors": 139,
-  "additions-remodels": 257,
-  "demolition": 82,
-  "fences-patios": 63,
+  "roofing": 745,
+  "demolition": 93,
+  "windows-doors": 115,
+  "pools": 4,
+  "additions-remodels": 222,
+  "fences-patios": 53,
   "adus": 15,
-  "seismic": 5,
-  "pools": 4
+  "seismic": 5
  }
 }

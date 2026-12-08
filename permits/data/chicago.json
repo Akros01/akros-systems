@@ -1,150 +1,120 @@
 {
  "metro": "chicago",
- "built": "2026-12-01",
- "latest": "2026-11-27",
- "end": "2026-11-25",
- "start": "2026-10-29",
+ "built": "2026-12-08",
+ "latest": "2026-12-05",
+ "end": "2026-12-05",
+ "start": "2026-11-08",
  "weeks": [
   [
-   "2026-10-01",
-   "2026-10-07"
+   "2026-10-11",
+   "2026-10-17"
   ],
   [
-   "2026-10-08",
-   "2026-10-14"
+   "2026-10-18",
+   "2026-10-24"
   ],
   [
-   "2026-10-15",
-   "2026-10-21"
+   "2026-10-25",
+   "2026-10-31"
   ],
   [
-   "2026-10-22",
-   "2026-10-28"
+   "2026-11-01",
+   "2026-11-07"
   ],
   [
-   "2026-10-29",
-   "2026-11-04"
+   "2026-11-08",
+   "2026-11-14"
   ],
   [
-   "2026-11-05",
-   "2026-11-11"
+   "2026-11-15",
+   "2026-11-21"
   ],
   [
-   "2026-11-12",
-   "2026-11-18"
+   "2026-11-22",
+   "2026-11-28"
   ],
   [
-   "2026-11-19",
-   "2026-11-25"
+   "2026-11-29",
+   "2026-12-05"
   ]
  ],
  "total": {
-  "cur": 685,
-  "prev": 773,
+  "cur": 630,
+  "prev": 737,
   "weekly": [
-   205,
-   171,
-   233,
-   164,
-   161,
-   127,
-   226,
-   171
+   215,
+   189,
+   155,
+   178,
+   132,
+   232,
+   104,
+   162
   ],
   "areas": [
    [
     "24",
     "West Town",
-    38
-   ],
-   [
-    "5",
-    "North Center",
-    27
+    39
    ],
    [
     "25",
     "Austin",
-    26
+    25
+   ],
+   [
+    "5",
+    "North Center",
+    24
    ],
    [
     "7",
     "Lincoln Park",
-    24
+    21
    ],
    [
     "22",
     "Logan Square",
-    23
-   ],
-   [
-    "70",
-    "Ashburn",
     21
    ],
    [
-    "66",
-    "Chicago Lawn",
-    20
-   ],
-   [
-    "49",
-    "Roseland",
-    18
+    "15",
+    "Portage Park",
+    19
    ],
    [
     "71",
     "Auburn Gresham",
+    18
+   ],
+   [
+    "70",
+    "Ashburn",
     17
    ],
    [
     "16",
     "Irving Park",
-    17
-   ],
-   [
-    "6",
-    "Lake View",
     16
    ],
    [
-    "4",
-    "Lincoln Square",
-    15
-   ],
-   [
-    "61",
-    "New City",
-    15
+    "17",
+    "Dunning",
+    14
    ],
    [
     "46",
     "South Chicago",
-    15
-   ],
-   [
-    "15",
-    "Portage Park",
-    15
-   ],
-   [
-    "8",
-    "Near North Side",
-    15
-   ],
-   [
-    "77",
-    "Edgewater",
     14
    ],
    [
-    "56",
-    "Garfield Ridge",
+    "49",
+    "Roseland",
     13
    ],
    [
-    "75",
-    "Morgan Park",
+    "66",
+    "Chicago Lawn",
     13
    ],
    [
@@ -153,38 +123,53 @@
     13
    ],
    [
-    "67",
-    "West Englewood",
+    "44",
+    "Chatham",
     12
    ],
    [
-    "30",
-    "South Lawndale",
-    11
+    "6",
+    "Lake View",
+    12
    ],
    [
-    "11",
-    "Jefferson Park",
-    11
+    "38",
+    "Grand Boulevard",
+    12
    ],
    [
     "53",
     "West Pullman",
+    12
+   ],
+   [
+    "4",
+    "Lincoln Square",
     11
    ],
    [
-    "73",
-    "Washington Heights",
+    "43",
+    "South Shore",
+    11
+   ],
+   [
+    "75",
+    "Morgan Park",
+    11
+   ],
+   [
+    "10",
+    "Norwood Park",
+    11
+   ],
+   [
+    "56",
+    "Garfield Ridge",
     10
    ],
    [
-    "17",
-    "Dunning",
-    10
-   ],
-   [
-    "42",
-    "Woodlawn",
+    "13",
+    "North Park",
     10
    ],
    [
@@ -193,13 +178,8 @@
     10
    ],
    [
-    "68",
-    "Englewood",
-    9
-   ],
-   [
-    "13",
-    "North Park",
+    "42",
+    "Woodlawn",
     9
    ],
    [
@@ -208,83 +188,113 @@
     9
    ],
    [
-    "44",
-    "Chatham",
+    "28",
+    "Near West Side",
     9
    ],
    [
-    "51",
-    "South Deering",
-    8
-   ],
-   [
-    "43",
-    "South Shore",
-    8
-   ],
-   [
-    "3",
-    "Uptown",
-    8
-   ],
-   [
-    "28",
-    "Near West Side",
-    8
-   ],
-   [
-    "23",
-    "Humboldt Park",
-    8
+    "30",
+    "South Lawndale",
+    9
    ],
    [
     "21",
     "Avondale",
-    8
+    9
    ],
    [
-    "10",
-    "Norwood Park",
-    7
+    "11",
+    "Jefferson Park",
+    9
+   ],
+   [
+    "67",
+    "West Englewood",
+    9
+   ],
+   [
+    "77",
+    "Edgewater",
+    8
    ],
    [
     "19",
     "Belmont Cragin",
+    8
+   ],
+   [
+    "8",
+    "Near North Side",
     7
    ],
    [
-    "12",
-    "Forest Glen",
+    "68",
+    "Englewood",
     7
    ],
    [
-    "60",
-    "Bridgeport",
+    "61",
+    "New City",
+    7
+   ],
+   [
+    "23",
+    "Humboldt Park",
     7
    ],
    [
     "14",
     "Albany Park",
+    7
+   ],
+   [
+    "48",
+    "Calumet Heights",
     6
    ],
    [
-    "63",
-    "Gage Park",
+    "73",
+    "Washington Heights",
     6
    ],
    [
-    "58",
-    "Brighton Park",
+    "18",
+    "Montclare",
     6
    ],
    [
-    "38",
-    "Grand Boulevard",
+    "39",
+    "Kenwood",
     6
    ],
    [
-    "45",
-    "Avalon Park",
+    "31",
+    "Lower West Side",
+    6
+   ],
+   [
+    "27",
+    "East Garfield Park",
+    6
+   ],
+   [
+    "1",
+    "Rogers Park",
+    5
+   ],
+   [
+    "9",
+    "Edison Park",
+    5
+   ],
+   [
+    "51",
+    "South Deering",
+    5
+   ],
+   [
+    "55",
+    "Hegewisch",
     5
    ],
    [
@@ -293,63 +303,53 @@
     5
    ],
    [
-    "74",
-    "Mount Greenwood",
+    "45",
+    "Avalon Park",
     5
    ],
    [
-    "1",
-    "Rogers Park",
+    "63",
+    "Gage Park",
     5
    ],
    [
-    "41",
-    "Hyde Park",
-    5
-   ],
-   [
-    "59",
-    "McKinley Park",
-    5
+    "58",
+    "Brighton Park",
+    4
    ],
    [
     "52",
     "East Side",
-    5
-   ],
-   [
-    "27",
-    "East Garfield Park",
-    5
-   ],
-   [
-    "18",
-    "Montclare",
-    5
-   ],
-   [
-    "20",
-    "Hermosa",
     4
    ],
    [
-    "48",
-    "Calumet Heights",
+    "3",
+    "Uptown",
     4
    ],
    [
-    "55",
-    "Hegewisch",
+    "12",
+    "Forest Glen",
     4
    ],
    [
-    "32",
-    "Loop",
+    "40",
+    "Washington Park",
+    4
+   ],
+   [
+    "29",
+    "North Lawndale",
+    4
+   ],
+   [
+    "41",
+    "Hyde Park",
     3
    ],
    [
-    "65",
-    "West Lawn",
+    "60",
+    "Bridgeport",
     3
    ],
    [
@@ -358,13 +358,8 @@
     3
    ],
    [
-    "9",
-    "Edison Park",
-    3
-   ],
-   [
-    "39",
-    "Kenwood",
+    "65",
+    "West Lawn",
     3
    ],
    [
@@ -373,24 +368,39 @@
     3
    ],
    [
-    "29",
-    "North Lawndale",
+    "74",
+    "Mount Greenwood",
+    3
+   ],
+   [
+    "32",
+    "Loop",
+    2
+   ],
+   [
+    "59",
+    "McKinley Park",
+    2
+   ],
+   [
+    "72",
+    "Beverly",
     2
    ],
    [
     "62",
     "West Elsdon",
-    2
+    1
    ],
    [
-    "40",
-    "Washington Park",
-    2
+    "20",
+    "Hermosa",
+    1
    ],
    [
-    "31",
-    "Lower West Side",
-    2
+    "33",
+    "Near South Side",
+    1
    ],
    [
     "35",
@@ -398,13 +408,8 @@
     1
    ],
    [
-    "72",
-    "Beverly",
-    1
-   ],
-   [
-    "33",
-    "Near South Side",
+    "37",
+    "Fuller Park",
     1
    ]
   ],
@@ -414,23 +419,23 @@
  },
  "cats": {
   "additions-remodels": {
-   "cur": 160,
-   "prev": 153,
+   "cur": 130,
+   "prev": 158,
    "weekly": [
-    36,
-    37,
+    41,
+    43,
+    24,
     50,
-    30,
-    31,
-    38,
-    49,
-    42
+    34,
+    48,
+    25,
+    23
    ],
    "areas": [
     [
      "24",
      "West Town",
-     10
+     9
     ],
     [
      "25",
@@ -438,73 +443,63 @@
      8
     ],
     [
-     "8",
-     "Near North Side",
+     "69",
+     "Greater Grand Crossing",
      7
     ],
     [
      "7",
      "Lincoln Park",
-     7
-    ],
-    [
-     "69",
-     "Greater Grand Crossing",
      6
-    ],
-    [
-     "75",
-     "Morgan Park",
-     5
-    ],
-    [
-     "71",
-     "Auburn Gresham",
-     4
-    ],
-    [
-     "12",
-     "Forest Glen",
-     4
-    ],
-    [
-     "22",
-     "Logan Square",
-     4
     ],
     [
      "49",
      "Roseland",
+     5
+    ],
+    [
+     "46",
+     "South Chicago",
+     4
+    ],
+    [
+     "75",
+     "Morgan Park",
+     4
+    ],
+    [
+     "39",
+     "Kenwood",
+     4
+    ],
+    [
+     "14",
+     "Albany Park",
+     4
+    ],
+    [
+     "44",
+     "Chatham",
      4
     ],
     [
      "42",
      "Woodlawn",
-     4
-    ],
-    [
-     "16",
-     "Irving Park",
-     4
+     3
     ],
     [
      "5",
      "North Center",
-     4
+     3
+    ],
+    [
+     "16",
+     "Irving Park",
+     3
     ],
     [
      "2",
      "West Ridge",
-     4
-    ],
-    [
-     "66",
-     "Chicago Lawn",
-     3
-    ],
-    [
-     "68",
-     "Englewood",
      3
     ],
     [
@@ -513,28 +508,13 @@
      3
     ],
     [
-     "3",
-     "Uptown",
+     "71",
+     "Auburn Gresham",
      3
     ],
     [
-     "17",
-     "Dunning",
-     3
-    ],
-    [
-     "73",
-     "Washington Heights",
-     3
-    ],
-    [
-     "30",
-     "South Lawndale",
-     3
-    ],
-    [
-     "59",
-     "McKinley Park",
+     "22",
+     "Logan Square",
      3
     ],
     [
@@ -543,58 +523,13 @@
      3
     ],
     [
-     "70",
-     "Ashburn",
-     3
-    ],
-    [
-     "23",
-     "Humboldt Park",
-     3
-    ],
-    [
-     "60",
-     "Bridgeport",
-     3
-    ],
-    [
-     "58",
-     "Brighton Park",
-     3
-    ],
-    [
      "4",
      "Lincoln Square",
-     3
-    ],
-    [
-     "46",
-     "South Chicago",
-     3
-    ],
-    [
-     "14",
-     "Albany Park",
-     3
-    ],
-    [
-     "20",
-     "Hermosa",
      2
     ],
     [
-     "10",
-     "Norwood Park",
-     2
-    ],
-    [
-     "74",
-     "Mount Greenwood",
-     2
-    ],
-    [
-     "11",
-     "Jefferson Park",
+     "68",
+     "Englewood",
      2
     ],
     [
@@ -603,8 +538,38 @@
      2
     ],
     [
+     "48",
+     "Calumet Heights",
+     2
+    ],
+    [
+     "60",
+     "Bridgeport",
+     2
+    ],
+    [
      "21",
      "Avondale",
+     2
+    ],
+    [
+     "58",
+     "Brighton Park",
+     2
+    ],
+    [
+     "23",
+     "Humboldt Park",
+     2
+    ],
+    [
+     "70",
+     "Ashburn",
+     2
+    ],
+    [
+     "8",
+     "Near North Side",
      2
     ],
     [
@@ -618,48 +583,28 @@
      2
     ],
     [
-     "44",
-     "Chatham",
+     "74",
+     "Mount Greenwood",
      2
-    ],
-    [
-     "32",
-     "Loop",
-     1
-    ],
-    [
-     "51",
-     "South Deering",
-     1
-    ],
-    [
-     "61",
-     "New City",
-     1
-    ],
-    [
-     "65",
-     "West Lawn",
-     1
-    ],
-    [
-     "53",
-     "West Pullman",
-     1
-    ],
-    [
-     "26",
-     "West Garfield Park",
-     1
     ],
     [
      "77",
      "Edgewater",
+     2
+    ],
+    [
+     "73",
+     "Washington Heights",
      1
     ],
     [
-     "48",
-     "Calumet Heights",
+     "66",
+     "Chicago Lawn",
+     1
+    ],
+    [
+     "30",
+     "South Lawndale",
      1
     ],
     [
@@ -678,11 +623,6 @@
      1
     ],
     [
-     "39",
-     "Kenwood",
-     1
-    ],
-    [
      "9",
      "Edison Park",
      1
@@ -698,8 +638,18 @@
      1
     ],
     [
+     "59",
+     "McKinley Park",
+     1
+    ],
+    [
      "28",
      "Near West Side",
+     1
+    ],
+    [
+     "3",
+     "Uptown",
      1
     ],
     [
@@ -716,59 +666,124 @@
      "31",
      "Lower West Side",
      1
+    ],
+    [
+     "17",
+     "Dunning",
+     1
+    ],
+    [
+     "29",
+     "North Lawndale",
+     1
+    ],
+    [
+     "35",
+     "Douglas",
+     1
+    ],
+    [
+     "55",
+     "Hegewisch",
+     1
+    ],
+    [
+     "26",
+     "West Garfield Park",
+     1
+    ],
+    [
+     "53",
+     "West Pullman",
+     1
+    ],
+    [
+     "64",
+     "Clearing",
+     1
+    ],
+    [
+     "11",
+     "Jefferson Park",
+     1
     ]
    ],
    "median_value": 100000.0,
-   "valued": 160,
+   "valued": 129,
    "builders": []
   },
-  "fences-patios": {
-   "cur": 52,
-   "prev": 72,
+  "porches-decks": {
+   "cur": 70,
+   "prev": 76,
    "weekly": [
+    23,
+    16,
+    21,
+    16,
+    11,
     24,
-    10,
-    26,
-    12,
-    17,
-    13,
-    19,
-    3
+    14,
+    21
    ],
    "areas": [
     [
-     "56",
-     "Garfield Ridge",
+     "5",
+     "North Center",
      5
     ],
     [
-     "25",
-     "Austin",
-     5
+     "22",
+     "Logan Square",
+     4
     ],
     [
-     "15",
-     "Portage Park",
+     "27",
+     "East Garfield Park",
+     4
+    ],
+    [
+     "24",
+     "West Town",
+     4
+    ],
+    [
+     "38",
+     "Grand Boulevard",
      3
     ],
     [
-     "66",
-     "Chicago Lawn",
+     "13",
+     "North Park",
      3
     ],
     [
-     "77",
-     "Edgewater",
+     "42",
+     "Woodlawn",
      3
     ],
     [
-     "46",
-     "South Chicago",
-     2
+     "6",
+     "Lake View",
+     3
     ],
     [
-     "62",
-     "West Elsdon",
+     "36",
+     "Oakland",
+     3
+    ],
+    [
+     "28",
+     "Near West Side",
+     3
+    ],
+    [
+     "16",
+     "Irving Park",
+     3
+    ],
+    [
+     "49",
+     "Roseland",
      2
     ],
     [
@@ -777,43 +792,73 @@
      2
     ],
     [
-     "6",
-     "Lake View",
+     "4",
+     "Lincoln Square",
      2
+    ],
+    [
+     "7",
+     "Lincoln Park",
+     2
+    ],
+    [
+     "21",
+     "Avondale",
+     1
     ],
     [
      "11",
      "Jefferson Park",
-     2
-    ],
-    [
-     "73",
-     "Washington Heights",
-     2
-    ],
-    [
-     "63",
-     "Gage Park",
      1
     ],
     [
-     "16",
-     "Irving Park",
+     "70",
+     "Ashburn",
      1
     ],
     [
-     "19",
-     "Belmont Cragin",
+     "25",
+     "Austin",
      1
     ],
     [
-     "41",
-     "Hyde Park",
+     "43",
+     "South Shore",
      1
     ],
     [
-     "49",
-     "Roseland",
+     "66",
+     "Chicago Lawn",
+     1
+    ],
+    [
+     "60",
+     "Bridgeport",
+     1
+    ],
+    [
+     "17",
+     "Dunning",
+     1
+    ],
+    [
+     "58",
+     "Brighton Park",
+     1
+    ],
+    [
+     "3",
+     "Uptown",
+     1
+    ],
+    [
+     "64",
+     "Clearing",
+     1
+    ],
+    [
+     "46",
+     "South Chicago",
      1
     ],
     [
@@ -822,8 +867,137 @@
      1
     ],
     [
+     "52",
+     "East Side",
+     1
+    ],
+    [
+     "39",
+     "Kenwood",
+     1
+    ],
+    [
+     "67",
+     "West Englewood",
+     1
+    ],
+    [
+     "1",
+     "Rogers Park",
+     1
+    ],
+    [
+     "71",
+     "Auburn Gresham",
+     1
+    ],
+    [
+     "68",
+     "Englewood",
+     1
+    ],
+    [
+     "31",
+     "Lower West Side",
+     1
+    ],
+    [
+     "2",
+     "West Ridge",
+     1
+    ],
+    [
+     "30",
+     "South Lawndale",
+     1
+    ],
+    [
+     "29",
+     "North Lawndale",
+     1
+    ],
+    [
+     "69",
+     "Greater Grand Crossing",
+     1
+    ]
+   ],
+   "median_value": 12000.0,
+   "valued": 70,
+   "builders": []
+  },
+  "fences-patios": {
+   "cur": 43,
+   "prev": 69,
+   "weekly": [
+    17,
+    21,
+    12,
+    19,
+    15,
+    11,
+    5,
+    12
+   ],
+   "areas": [
+    [
+     "25",
+     "Austin",
+     4
+    ],
+    [
+     "56",
+     "Garfield Ridge",
+     3
+    ],
+    [
+     "15",
+     "Portage Park",
+     3
+    ],
+    [
+     "71",
+     "Auburn Gresham",
+     2
+    ],
+    [
+     "46",
+     "South Chicago",
+     2
+    ],
+    [
+     "70",
+     "Ashburn",
+     2
+    ],
+    [
+     "9",
+     "Edison Park",
+     2
+    ],
+    [
+     "44",
+     "Chatham",
+     1
+    ],
+    [
      "17",
      "Dunning",
+     1
+    ],
+    [
+     "66",
+     "Chicago Lawn",
+     1
+    ],
+    [
+     "73",
+     "Washington Heights",
+     1
+    ],
+    [
+     "62",
+     "West Elsdon",
      1
     ],
     [
@@ -837,13 +1011,13 @@
      1
     ],
     [
-     "71",
-     "Auburn Gresham",
+     "7",
+     "Lincoln Park",
      1
     ],
     [
-     "7",
-     "Lincoln Park",
+     "6",
+     "Lake View",
      1
     ],
     [
@@ -862,6 +1036,11 @@
      1
     ],
     [
+     "11",
+     "Jefferson Park",
+     1
+    ],
+    [
      "32",
      "Loop",
      1
@@ -882,67 +1061,77 @@
      1
     ],
     [
-     "70",
-     "Ashburn",
+     "2",
+     "West Ridge",
      1
     ],
     [
-     "2",
-     "West Ridge",
+     "10",
+     "Norwood Park",
+     1
+    ],
+    [
+     "72",
+     "Beverly",
+     1
+    ],
+    [
+     "45",
+     "Avalon Park",
+     1
+    ],
+    [
+     "23",
+     "Humboldt Park",
+     1
+    ],
+    [
+     "75",
+     "Morgan Park",
+     1
+    ],
+    [
+     "53",
+     "West Pullman",
      1
     ]
    ],
    "median_value": 5000.0,
-   "valued": 52,
+   "valued": 43,
    "builders": []
   },
   "roofing": {
-   "cur": 127,
-   "prev": 143,
+   "cur": 106,
+   "prev": 145,
    "weekly": [
-    28,
-    45,
-    40,
-    30,
     38,
-    33,
     37,
-    19
+    32,
+    38,
+    28,
+    34,
+    14,
+    30
    ],
    "areas": [
     [
-     "24",
-     "West Town",
-     6
+     "38",
+     "Grand Boulevard",
+     8
+    ],
+    [
+     "43",
+     "South Shore",
+     5
     ],
     [
      "8",
      "Near North Side",
-     6
+     4
     ],
     [
-     "51",
-     "South Deering",
-     5
-    ],
-    [
-     "28",
-     "Near West Side",
-     5
-    ],
-    [
-     "61",
-     "New City",
-     5
-    ],
-    [
-     "66",
-     "Chicago Lawn",
-     5
-    ],
-    [
-     "25",
-     "Austin",
+     "24",
+     "West Town",
      4
     ],
     [
@@ -951,58 +1140,28 @@
      4
     ],
     [
+     "28",
+     "Near West Side",
+     4
+    ],
+    [
      "67",
      "West Englewood",
      4
     ],
     [
-     "70",
-     "Ashburn",
-     3
-    ],
-    [
-     "43",
-     "South Shore",
-     3
-    ],
-    [
-     "7",
-     "Lincoln Park",
-     3
-    ],
-    [
-     "6",
-     "Lake View",
-     3
-    ],
-    [
-     "49",
-     "Roseland",
-     3
-    ],
-    [
      "19",
      "Belmont Cragin",
-     3
+     4
     ],
     [
-     "77",
-     "Edgewater",
-     3
+     "66",
+     "Chicago Lawn",
+     4
     ],
     [
-     "30",
-     "South Lawndale",
-     3
-    ],
-    [
-     "5",
-     "North Center",
-     3
-    ],
-    [
-     "22",
-     "Logan Square",
+     "25",
+     "Austin",
      3
     ],
     [
@@ -1011,33 +1170,28 @@
      3
     ],
     [
-     "41",
-     "Hyde Park",
-     2
+     "51",
+     "South Deering",
+     3
     ],
     [
-     "60",
-     "Bridgeport",
-     2
+     "61",
+     "New City",
+     3
     ],
     [
-     "64",
-     "Clearing",
-     2
+     "48",
+     "Calumet Heights",
+     3
     ],
     [
-     "52",
-     "East Side",
-     2
+     "6",
+     "Lake View",
+     3
     ],
     [
-     "69",
-     "Greater Grand Crossing",
-     2
-    ],
-    [
-     "68",
-     "Englewood",
+     "50",
+     "Pullman",
      2
     ],
     [
@@ -1046,8 +1200,13 @@
      2
     ],
     [
-     "38",
-     "Grand Boulevard",
+     "77",
+     "Edgewater",
+     2
+    ],
+    [
+     "30",
+     "South Lawndale",
      2
     ],
     [
@@ -1061,64 +1220,34 @@
      2
     ],
     [
+     "31",
+     "Lower West Side",
+     2
+    ],
+    [
      "46",
      "South Chicago",
      2
     ],
     [
-     "48",
-     "Calumet Heights",
+     "49",
+     "Roseland",
      2
     ],
     [
-     "14",
-     "Albany Park",
-     1
+     "26",
+     "West Garfield Park",
+     2
     ],
     [
-     "11",
-     "Jefferson Park",
-     1
+     "12",
+     "Forest Glen",
+     2
     ],
     [
-     "3",
-     "Uptown",
-     1
-    ],
-    [
-     "10",
-     "Norwood Park",
-     1
-    ],
-    [
-     "71",
-     "Auburn Gresham",
-     1
-    ],
-    [
-     "40",
-     "Washington Park",
-     1
-    ],
-    [
-     "42",
-     "Woodlawn",
-     1
-    ],
-    [
-     "16",
-     "Irving Park",
-     1
-    ],
-    [
-     "75",
-     "Morgan Park",
-     1
-    ],
-    [
-     "50",
-     "Pullman",
-     1
+     "2",
+     "West Ridge",
+     2
     ],
     [
      "1",
@@ -1128,6 +1257,11 @@
     [
      "44",
      "Chatham",
+     1
+    ],
+    [
+     "68",
+     "Englewood",
      1
     ],
     [
@@ -1146,18 +1280,13 @@
      1
     ],
     [
-     "31",
-     "Lower West Side",
+     "52",
+     "East Side",
      1
     ],
     [
-     "26",
-     "West Garfield Park",
-     1
-    ],
-    [
-     "12",
-     "Forest Glen",
+     "5",
+     "North Center",
      1
     ],
     [
@@ -1168,6 +1297,11 @@
     [
      "23",
      "Humboldt Park",
+     1
+    ],
+    [
+     "22",
+     "Logan Square",
      1
     ],
     [
@@ -1181,8 +1315,8 @@
      1
     ],
     [
-     "2",
-     "West Ridge",
+     "70",
+     "Ashburn",
      1
     ],
     [
@@ -1194,30 +1328,60 @@
      "39",
      "Kenwood",
      1
+    ],
+    [
+     "15",
+     "Portage Park",
+     1
+    ],
+    [
+     "42",
+     "Woodlawn",
+     1
+    ],
+    [
+     "7",
+     "Lincoln Park",
+     1
+    ],
+    [
+     "74",
+     "Mount Greenwood",
+     1
+    ],
+    [
+     "56",
+     "Garfield Ridge",
+     1
+    ],
+    [
+     "69",
+     "Greater Grand Crossing",
+     1
     ]
    ],
-   "median_value": 26837.0,
-   "valued": 127,
+   "median_value": 25562.5,
+   "valued": 106,
    "builders": []
   },
   "solar": {
-   "cur": 117,
-   "prev": 145,
+   "cur": 133,
+   "prev": 113,
    "weekly": [
-    46,
-    24,
-    52,
-    23,
-    15,
-    5,
+    44,
     37,
-    60
+    24,
+    8,
+    3,
+    75,
+    20,
+    35
    ],
    "areas": [
     [
-     "64",
-     "Clearing",
-     10
+     "15",
+     "Portage Park",
+     12
     ],
     [
      "70",
@@ -1225,33 +1389,33 @@
      10
     ],
     [
-     "15",
-     "Portage Park",
-     8
-    ],
-    [
-     "49",
-     "Roseland",
-     7
-    ],
-    [
      "71",
      "Auburn Gresham",
-     7
+     10
     ],
     [
-     "66",
-     "Chicago Lawn",
-     6
+     "64",
+     "Clearing",
+     10
     ],
     [
      "53",
      "West Pullman",
+     7
+    ],
+    [
+     "10",
+     "Norwood Park",
      6
     ],
     [
-     "25",
-     "Austin",
+     "18",
+     "Montclare",
+     5
+    ],
+    [
+     "17",
+     "Dunning",
      5
     ],
     [
@@ -1260,19 +1424,24 @@
      5
     ],
     [
+     "16",
+     "Irving Park",
+     5
+    ],
+    [
+     "25",
+     "Austin",
+     4
+    ],
+    [
+     "66",
+     "Chicago Lawn",
+     4
+    ],
+    [
      "46",
      "South Chicago",
      4
-    ],
-    [
-     "18",
-     "Montclare",
-     4
-    ],
-    [
-     "4",
-     "Lincoln Square",
-     3
     ],
     [
      "56",
@@ -1280,23 +1449,18 @@
      3
     ],
     [
-     "16",
-     "Irving Park",
+     "14",
+     "Albany Park",
      3
     ],
     [
-     "73",
-     "Washington Heights",
-     2
+     "22",
+     "Logan Square",
+     3
     ],
     [
-     "44",
-     "Chatham",
-     2
-    ],
-    [
-     "17",
-     "Dunning",
+     "19",
+     "Belmont Cragin",
      2
     ],
     [
@@ -1315,505 +1479,58 @@
      2
     ],
     [
-     "14",
-     "Albany Park",
+     "44",
+     "Chatham",
      2
-    ],
-    [
-     "22",
-     "Logan Square",
-     2
-    ],
-    [
-     "11",
-     "Jefferson Park",
-     2
-    ],
-    [
-     "2",
-     "West Ridge",
-     2
-    ],
-    [
-     "43",
-     "South Shore",
-     1
-    ],
-    [
-     "1",
-     "Rogers Park",
-     1
-    ],
-    [
-     "3",
-     "Uptown",
-     1
-    ],
-    [
-     "19",
-     "Belmont Cragin",
-     1
-    ],
-    [
-     "13",
-     "North Park",
-     1
-    ],
-    [
-     "21",
-     "Avondale",
-     1
-    ],
-    [
-     "68",
-     "Englewood",
-     1
-    ],
-    [
-     "23",
-     "Humboldt Park",
-     1
-    ],
-    [
-     "51",
-     "South Deering",
-     1
-    ],
-    [
-     "61",
-     "New City",
-     1
-    ],
-    [
-     "20",
-     "Hermosa",
-     1
-    ],
-    [
-     "10",
-     "Norwood Park",
-     1
-    ],
-    [
-     "67",
-     "West Englewood",
-     1
-    ],
-    [
-     "24",
-     "West Town",
-     1
-    ],
-    [
-     "7",
-     "Lincoln Park",
-     1
-    ]
-   ],
-   "median_value": 20010.0,
-   "valued": 117,
-   "builders": []
-  },
-  "windows-doors": {
-   "cur": 20,
-   "prev": 28,
-   "weekly": [
-    11,
-    4,
-    9,
-    4,
-    2,
-    7,
-    8,
-    3
-   ],
-   "areas": [
-    [
-     "77",
-     "Edgewater",
-     2
-    ],
-    [
-     "5",
-     "North Center",
-     2
-    ],
-    [
-     "7",
-     "Lincoln Park",
-     2
-    ],
-    [
-     "61",
-     "New City",
-     1
-    ],
-    [
-     "8",
-     "Near North Side",
-     1
-    ],
-    [
-     "60",
-     "Bridgeport",
-     1
-    ],
-    [
-     "68",
-     "Englewood",
-     1
-    ],
-    [
-     "6",
-     "Lake View",
-     1
-    ],
-    [
-     "56",
-     "Garfield Ridge",
-     1
-    ],
-    [
-     "19",
-     "Belmont Cragin",
-     1
-    ],
-    [
-     "53",
-     "West Pullman",
-     1
-    ],
-    [
-     "51",
-     "South Deering",
-     1
-    ],
-    [
-     "1",
-     "Rogers Park",
-     1
-    ],
-    [
-     "17",
-     "Dunning",
-     1
-    ],
-    [
-     "26",
-     "West Garfield Park",
-     1
-    ],
-    [
-     "30",
-     "South Lawndale",
-     1
-    ],
-    [
-     "48",
-     "Calumet Heights",
-     1
-    ]
-   ],
-   "median_value": 12000.0,
-   "valued": 20,
-   "builders": []
-  },
-  "porches-decks": {
-   "cur": 74,
-   "prev": 85,
-   "weekly": [
-    28,
-    17,
-    18,
-    22,
-    22,
-    8,
-    25,
-    19
-   ],
-   "areas": [
-    [
-     "22",
-     "Logan Square",
-     7
-    ],
-    [
-     "5",
-     "North Center",
-     6
-    ],
-    [
-     "24",
-     "West Town",
-     4
-    ],
-    [
-     "42",
-     "Woodlawn",
-     4
-    ],
-    [
-     "4",
-     "Lincoln Square",
-     3
-    ],
-    [
-     "7",
-     "Lincoln Park",
-     3
-    ],
-    [
-     "27",
-     "East Garfield Park",
-     3
-    ],
-    [
-     "36",
-     "Oakland",
-     3
-    ],
-    [
-     "16",
-     "Irving Park",
-     3
-    ],
-    [
-     "71",
-     "Auburn Gresham",
-     2
-    ],
-    [
-     "25",
-     "Austin",
-     2
-    ],
-    [
-     "58",
-     "Brighton Park",
-     2
-    ],
-    [
-     "46",
-     "South Chicago",
-     2
-    ],
-    [
-     "38",
-     "Grand Boulevard",
-     2
-    ],
-    [
-     "23",
-     "Humboldt Park",
-     2
-    ],
-    [
-     "3",
-     "Uptown",
-     2
-    ],
-    [
-     "13",
-     "North Park",
-     2
-    ],
-    [
-     "6",
-     "Lake View",
-     2
-    ],
-    [
-     "45",
-     "Avalon Park",
-     1
-    ],
-    [
-     "29",
-     "North Lawndale",
-     1
-    ],
-    [
-     "77",
-     "Edgewater",
-     1
-    ],
-    [
-     "67",
-     "West Englewood",
-     1
-    ],
-    [
-     "1",
-     "Rogers Park",
-     1
-    ],
-    [
-     "35",
-     "Douglas",
-     1
-    ],
-    [
-     "20",
-     "Hermosa",
-     1
     ],
     [
      "49",
      "Roseland",
+     2
+    ],
+    [
+     "11",
+     "Jefferson Park",
+     2
+    ],
+    [
+     "2",
+     "West Ridge",
+     2
+    ],
+    [
+     "43",
+     "South Shore",
+     2
+    ],
+    [
+     "73",
+     "Washington Heights",
+     2
+    ],
+    [
+     "65",
+     "West Lawn",
+     2
+    ],
+    [
+     "1",
+     "Rogers Park",
+     1
+    ],
+    [
+     "3",
+     "Uptown",
+     1
+    ],
+    [
+     "13",
+     "North Park",
      1
     ],
     [
      "21",
      "Avondale",
-     1
-    ],
-    [
-     "11",
-     "Jefferson Park",
-     1
-    ],
-    [
-     "70",
-     "Ashburn",
-     1
-    ],
-    [
-     "44",
-     "Chatham",
-     1
-    ],
-    [
-     "43",
-     "South Shore",
-     1
-    ],
-    [
-     "66",
-     "Chicago Lawn",
-     1
-    ],
-    [
-     "60",
-     "Bridgeport",
-     1
-    ],
-    [
-     "28",
-     "Near West Side",
-     1
-    ],
-    [
-     "17",
-     "Dunning",
-     1
-    ],
-    [
-     "64",
-     "Clearing",
-     1
-    ],
-    [
-     "52",
-     "East Side",
-     1
-    ],
-    [
-     "39",
-     "Kenwood",
-     1
-    ]
-   ],
-   "median_value": 12000.0,
-   "valued": 74,
-   "builders": []
-  },
-  "new-homes": {
-   "cur": 36,
-   "prev": 40,
-   "weekly": [
-    10,
-    11,
-    7,
-    12,
-    4,
-    5,
-    15,
-    12
-   ],
-   "areas": [
-    [
-     "24",
-     "West Town",
-     10
-    ],
-    [
-     "5",
-     "North Center",
-     5
-    ],
-    [
-     "4",
-     "Lincoln Square",
-     3
-    ],
-    [
-     "22",
-     "Logan Square",
-     3
-    ],
-    [
-     "6",
-     "Lake View",
-     2
-    ],
-    [
-     "59",
-     "McKinley Park",
-     1
-    ],
-    [
-     "10",
-     "Norwood Park",
-     1
-    ],
-    [
-     "2",
-     "West Ridge",
-     1
-    ],
-    [
-     "12",
-     "Forest Glen",
-     1
-    ],
-    [
-     "61",
-     "New City",
-     1
-    ],
-    [
-     "77",
-     "Edgewater",
-     1
-    ],
-    [
-     "38",
-     "Grand Boulevard",
-     1
-    ],
-    [
-     "7",
-     "Lincoln Park",
-     1
-    ],
-    [
-     "25",
-     "Austin",
-     1
-    ],
-    [
-     "28",
-     "Near West Side",
      1
     ],
     [
@@ -1822,63 +1539,78 @@
      1
     ],
     [
-     "40",
-     "Washington Park",
+     "23",
+     "Humboldt Park",
      1
     ],
     [
-     "16",
-     "Irving Park",
+     "51",
+     "South Deering",
+     1
+    ],
+    [
+     "4",
+     "Lincoln Square",
+     1
+    ],
+    [
+     "61",
+     "New City",
+     1
+    ],
+    [
+     "20",
+     "Hermosa",
+     1
+    ],
+    [
+     "67",
+     "West Englewood",
+     1
+    ],
+    [
+     "24",
+     "West Town",
+     1
+    ],
+    [
+     "7",
+     "Lincoln Park",
+     1
+    ],
+    [
+     "41",
+     "Hyde Park",
      1
     ]
    ],
-   "median_value": 600000.0,
-   "valued": 35,
+   "median_value": 22003.0,
+   "valued": 133,
    "builders": []
   },
   "garages": {
-   "cur": 41,
-   "prev": 60,
+   "cur": 33,
+   "prev": 58,
    "weekly": [
-    12,
+    17,
+    14,
+    17,
     10,
-    20,
-    18,
-    12,
-    10,
-    15,
-    4
+    16,
+    8,
+    4,
+    5
    ],
    "areas": [
     [
      "56",
      "Garfield Ridge",
-     4
-    ],
-    [
-     "70",
-     "Ashburn",
      3
     ],
     [
      "16",
      "Irving Park",
      3
-    ],
-    [
-     "10",
-     "Norwood Park",
-     2
-    ],
-    [
-     "75",
-     "Morgan Park",
-     2
-    ],
-    [
-     "74",
-     "Mount Greenwood",
-     2
     ],
     [
      "11",
@@ -1896,34 +1628,14 @@
      2
     ],
     [
-     "13",
-     "North Park",
-     1
+     "24",
+     "West Town",
+     2
     ],
     [
-     "26",
-     "West Garfield Park",
-     1
-    ],
-    [
-     "15",
-     "Portage Park",
-     1
-    ],
-    [
-     "53",
-     "West Pullman",
-     1
-    ],
-    [
-     "50",
-     "Pullman",
-     1
-    ],
-    [
-     "73",
-     "Washington Heights",
-     1
+     "17",
+     "Dunning",
+     2
     ],
     [
      "18",
@@ -1936,6 +1648,11 @@
      1
     ],
     [
+     "75",
+     "Morgan Park",
+     1
+    ],
+    [
      "2",
      "West Ridge",
      1
@@ -1948,6 +1665,11 @@
     [
      "4",
      "Lincoln Square",
+     1
+    ],
+    [
+     "70",
+     "Ashburn",
      1
     ],
     [
@@ -1971,11 +1693,6 @@
      1
     ],
     [
-     "24",
-     "West Town",
-     1
-    ],
-    [
      "45",
      "Avalon Park",
      1
@@ -1989,40 +1706,45 @@
      "71",
      "Auburn Gresham",
      1
+    ],
+    [
+     "23",
+     "Humboldt Park",
+     1
+    ],
+    [
+     "10",
+     "Norwood Park",
+     1
+    ],
+    [
+     "29",
+     "North Lawndale",
+     1
     ]
    ],
-   "median_value": 25000.0,
-   "valued": 41,
+   "median_value": 25150.0,
+   "valued": 33,
    "builders": []
   },
-  "demolition": {
-   "cur": 58,
-   "prev": 47,
+  "new-homes": {
+   "cur": 49,
+   "prev": 38,
    "weekly": [
-    10,
-    13,
-    11,
-    13,
-    20,
-    8,
-    21,
-    9
+    15,
+    7,
+    9,
+    7,
+    7,
+    12,
+    14,
+    16
    ],
    "areas": [
     [
-     "7",
-     "Lincoln Park",
-     6
-    ],
-    [
      "24",
      "West Town",
-     5
-    ],
-    [
-     "61",
-     "New City",
-     5
+     12
     ],
     [
      "5",
@@ -2030,63 +1752,43 @@
      5
     ],
     [
-     "6",
-     "Lake View",
+     "22",
+     "Logan Square",
      4
     ],
     [
-     "22",
-     "Logan Square",
+     "7",
+     "Lincoln Park",
+     4
+    ],
+    [
+     "25",
+     "Austin",
+     4
+    ],
+    [
+     "40",
+     "Washington Park",
+     4
+    ],
+    [
+     "10",
+     "Norwood Park",
      3
+    ],
+    [
+     "6",
+     "Lake View",
+     2
+    ],
+    [
+     "4",
+     "Lincoln Square",
+     2
     ],
     [
      "77",
      "Edgewater",
-     3
-    ],
-    [
-     "67",
-     "West Englewood",
-     3
-    ],
-    [
-     "66",
-     "Chicago Lawn",
-     2
-    ],
-    [
-     "46",
-     "South Chicago",
-     2
-    ],
-    [
-     "15",
-     "Portage Park",
-     2
-    ],
-    [
-     "21",
-     "Avondale",
-     2
-    ],
-    [
-     "69",
-     "Greater Grand Crossing",
-     1
-    ],
-    [
-     "65",
-     "West Lawn",
-     1
-    ],
-    [
-     "30",
-     "South Lawndale",
-     1
-    ],
-    [
-     "68",
-     "Englewood",
      1
     ],
     [
@@ -2095,8 +1797,201 @@
      1
     ],
     [
+     "28",
+     "Near West Side",
+     1
+    ],
+    [
+     "68",
+     "Englewood",
+     1
+    ],
+    [
+     "16",
+     "Irving Park",
+     1
+    ],
+    [
+     "21",
+     "Avondale",
+     1
+    ],
+    [
+     "64",
+     "Clearing",
+     1
+    ],
+    [
+     "31",
+     "Lower West Side",
+     1
+    ],
+    [
+     "37",
+     "Fuller Park",
+     1
+    ]
+   ],
+   "median_value": 600000.0,
+   "valued": 48,
+   "builders": []
+  },
+  "windows-doors": {
+   "cur": 18,
+   "prev": 21,
+   "weekly": [
+    6,
+    5,
+    4,
+    6,
+    7,
+    3,
+    3,
+    5
+   ],
+   "areas": [
+    [
+     "17",
+     "Dunning",
+     2
+    ],
+    [
+     "5",
+     "North Center",
+     2
+    ],
+    [
+     "30",
+     "South Lawndale",
+     2
+    ],
+    [
+     "7",
+     "Lincoln Park",
+     2
+    ],
+    [
+     "24",
+     "West Town",
+     2
+    ],
+    [
+     "77",
+     "Edgewater",
+     1
+    ],
+    [
+     "19",
+     "Belmont Cragin",
+     1
+    ],
+    [
+     "53",
+     "West Pullman",
+     1
+    ],
+    [
+     "51",
+     "South Deering",
+     1
+    ],
+    [
+     "1",
+     "Rogers Park",
+     1
+    ],
+    [
+     "26",
+     "West Garfield Park",
+     1
+    ],
+    [
+     "48",
+     "Calumet Heights",
+     1
+    ],
+    [
      "71",
      "Auburn Gresham",
+     1
+    ]
+   ],
+   "median_value": 13750.0,
+   "valued": 18,
+   "builders": []
+  },
+  "demolition": {
+   "cur": 48,
+   "prev": 59,
+   "weekly": [
+    14,
+    9,
+    12,
+    24,
+    11,
+    17,
+    5,
+    15
+   ],
+   "areas": [
+    [
+     "5",
+     "North Center",
+     6
+    ],
+    [
+     "22",
+     "Logan Square",
+     5
+    ],
+    [
+     "7",
+     "Lincoln Park",
+     4
+    ],
+    [
+     "24",
+     "West Town",
+     4
+    ],
+    [
+     "66",
+     "Chicago Lawn",
+     2
+    ],
+    [
+     "61",
+     "New City",
+     2
+    ],
+    [
+     "15",
+     "Portage Park",
+     2
+    ],
+    [
+     "4",
+     "Lincoln Square",
+     2
+    ],
+    [
+     "21",
+     "Avondale",
+     2
+    ],
+    [
+     "77",
+     "Edgewater",
+     2
+    ],
+    [
+     "11",
+     "Jefferson Park",
+     2
+    ],
+    [
+     "6",
+     "Lake View",
      1
     ],
     [
@@ -2107,11 +2002,6 @@
     [
      "16",
      "Irving Park",
-     1
-    ],
-    [
-     "4",
-     "Lincoln Square",
      1
     ],
     [
@@ -2135,23 +2025,48 @@
      1
     ],
     [
-     "74",
-     "Mount Greenwood",
-     1
-    ],
-    [
      "59",
      "McKinley Park",
      1
     ],
     [
-     "11",
-     "Jefferson Park",
+     "42",
+     "Woodlawn",
+     1
+    ],
+    [
+     "31",
+     "Lower West Side",
+     1
+    ],
+    [
+     "13",
+     "North Park",
+     1
+    ],
+    [
+     "44",
+     "Chatham",
+     1
+    ],
+    [
+     "12",
+     "Forest Glen",
+     1
+    ],
+    [
+     "46",
+     "South Chicago",
+     1
+    ],
+    [
+     "68",
+     "Englewood",
      1
     ]
    ],
-   "median_value": 22415.0,
-   "valued": 58,
+   "median_value": 20000.0,
+   "valued": 48,
    "builders": []
   }
  }

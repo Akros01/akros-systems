@@ -1,85 +1,90 @@
 {
  "metro": "new-york-city",
- "built": "2026-12-01",
- "latest": "2026-11-27",
- "end": "2026-11-25",
- "start": "2026-10-29",
+ "built": "2026-12-08",
+ "latest": "2026-12-04",
+ "end": "2026-12-04",
+ "start": "2026-11-07",
  "weeks": [
   [
-   "2026-10-01",
-   "2026-10-07"
+   "2026-10-10",
+   "2026-10-16"
   ],
   [
-   "2026-10-08",
-   "2026-10-14"
+   "2026-10-17",
+   "2026-10-23"
   ],
   [
-   "2026-10-15",
-   "2026-10-21"
+   "2026-10-24",
+   "2026-10-30"
   ],
   [
-   "2026-10-22",
-   "2026-10-28"
+   "2026-10-31",
+   "2026-11-06"
   ],
   [
-   "2026-10-29",
-   "2026-11-04"
+   "2026-11-07",
+   "2026-11-13"
   ],
   [
-   "2026-11-05",
-   "2026-11-11"
+   "2026-11-14",
+   "2026-11-20"
   ],
   [
-   "2026-11-12",
-   "2026-11-18"
+   "2026-11-21",
+   "2026-11-27"
   ],
   [
-   "2026-11-19",
-   "2026-11-25"
+   "2026-11-28",
+   "2026-12-04"
   ]
  ],
  "total": {
-  "cur": 225,
-  "prev": 208,
+  "cur": 230,
+  "prev": 199,
   "weekly": [
    54,
    56,
-   54,
-   44,
-   48,
-   50,
-   74,
-   53
+   38,
+   51,
+   57,
+   67,
+   38,
+   68
   ],
   "areas": [
    [
-    "11217",
-    "Brooklyn",
-    6
-   ],
-   [
-    "11201",
-    "Brooklyn",
-    6
+    "11357",
+    "Queens",
+    7
    ],
    [
     "10307",
     "Staten Island",
+    7
+   ],
+   [
+    "10312",
+    "Staten Island",
     6
    ],
    [
-    "11375",
+    "11432",
     "Queens",
     5
    ],
    [
-    "11235",
-    "Brooklyn",
+    "10304",
+    "Staten Island",
     5
    ],
    [
-    "10314",
+    "10301",
     "Staten Island",
+    5
+   ],
+   [
+    "11201",
+    "Brooklyn",
     5
    ],
    [
@@ -93,27 +98,37 @@
     5
    ],
    [
-    "10301",
-    "Staten Island",
-    5
-   ],
-   [
-    "11420",
+    "11691",
     "Queens",
     4
    ],
    [
-    "11385",
+    "11369",
     "Queens",
     4
    ],
    [
-    "11218",
+    "11238",
     "Brooklyn",
     4
    ],
    [
-    "11427",
+    "11222",
+    "Brooklyn",
+    4
+   ],
+   [
+    "11375",
+    "Queens",
+    4
+   ],
+   [
+    "11231",
+    "Brooklyn",
+    4
+   ],
+   [
+    "11105",
     "Queens",
     4
    ],
@@ -123,23 +138,13 @@
     4
    ],
    [
-    "11220",
+    "11217",
     "Brooklyn",
     4
    ],
    [
-    "11214",
+    "11223",
     "Brooklyn",
-    4
-   ],
-   [
-    "11362",
-    "Queens",
-    4
-   ],
-   [
-    "11357",
-    "Queens",
     4
    ],
    [
@@ -148,57 +153,42 @@
     4
    ],
    [
-    "11368",
+    "11234",
+    "Brooklyn",
+    4
+   ],
+   [
+    "11362",
     "Queens",
     3
    ],
    [
-    "11233",
-    "Brooklyn",
-    3
-   ],
-   [
-    "10021",
-    "Manhattan",
-    3
-   ],
-   [
-    "10024",
-    "Manhattan",
-    3
-   ],
-   [
-    "10306",
-    "Staten Island",
-    3
-   ],
-   [
-    "11434",
+    "11385",
     "Queens",
     3
    ],
    [
-    "11365",
+    "11427",
     "Queens",
     3
    ],
    [
-    "11238",
-    "Brooklyn",
+    "11414",
+    "Queens",
     3
    ],
    [
-    "11221",
-    "Brooklyn",
+    "11420",
+    "Queens",
     3
    ],
    [
-    "11226",
-    "Brooklyn",
+    "11366",
+    "Queens",
     3
    ],
    [
-    "11231",
+    "11229",
     "Brooklyn",
     3
    ],
@@ -208,23 +198,18 @@
     3
    ],
    [
-    "10304",
+    "11207",
+    "Brooklyn",
+    3
+   ],
+   [
+    "10314",
     "Staten Island",
     3
    ],
    [
-    "10465",
-    "Bronx",
-    3
-   ],
-   [
-    "10312",
-    "Staten Island",
-    3
-   ],
-   [
-    "11369",
-    "Queens",
+    "11204",
+    "Brooklyn",
     3
    ],
    [
@@ -233,53 +218,58 @@
     3
    ],
    [
-    "11432",
-    "Queens",
-    3
-   ],
-   [
-    "11234",
+    "11210",
     "Brooklyn",
     3
    ],
    [
-    "11208",
+    "11364",
+    "Queens",
+    3
+   ],
+   [
+    "11226",
+    "Brooklyn",
+    3
+   ],
+   [
+    "10465",
+    "Bronx",
+    3
+   ],
+   [
+    "11214",
+    "Brooklyn",
+    3
+   ],
+   [
+    "11219",
     "Brooklyn",
     2
    ],
    [
-    "11232",
-    "Brooklyn",
-    2
-   ],
-   [
-    "11379",
+    "11436",
     "Queens",
     2
    ],
    [
-    "11222",
-    "Brooklyn",
-    2
-   ],
-   [
-    "11366",
+    "11365",
     "Queens",
     2
    ],
    [
-    "11423",
-    "Queens",
-    2
-   ],
-   [
-    "11209",
+    "11225",
     "Brooklyn",
     2
    ],
    [
-    "10028",
-    "Manhattan",
+    "11220",
+    "Brooklyn",
+    2
+   ],
+   [
+    "11233",
+    "Brooklyn",
     2
    ],
    [
@@ -288,42 +278,37 @@
     2
    ],
    [
-    "11229",
+    "11221",
     "Brooklyn",
     2
    ],
    [
-    "10016",
-    "Manhattan",
-    2
-   ],
-   [
-    "11204",
-    "Brooklyn",
-    2
-   ],
-   [
-    "10011",
-    "Manhattan",
-    2
-   ],
-   [
-    "11418",
+    "11422",
     "Queens",
     2
    ],
    [
-    "11210",
-    "Brooklyn",
+    "11374",
+    "Queens",
     2
    ],
    [
-    "11105",
-    "Queens",
+    "10014",
+    "Manhattan",
+    2
+   ],
+   [
+    "11235",
+    "Brooklyn",
     2
    ],
    [
     "11378",
+    "Queens",
+    2
+   ],
+   [
+    "11373",
     "Queens",
     2
    ],
@@ -333,39 +318,24 @@
     2
    ],
    [
-    "11225",
-    "Brooklyn",
-    2
-   ],
-   [
-    "11223",
-    "Brooklyn",
-    2
-   ],
-   [
-    "11364",
-    "Queens",
-    2
-   ],
-   [
-    "11422",
-    "Queens",
-    2
-   ],
-   [
-    "11004",
-    "Queens",
-    1
-   ],
-   [
-    "10014",
+    "10022",
     "Manhattan",
-    1
+    2
    ],
    [
-    "10468",
-    "Bronx",
-    1
+    "10021",
+    "Manhattan",
+    2
+   ],
+   [
+    "11230",
+    "Brooklyn",
+    2
+   ],
+   [
+    "11218",
+    "Brooklyn",
+    2
    ],
    [
     "11106",
@@ -373,37 +343,22 @@
     1
    ],
    [
-    "11377",
+    "11368",
     "Queens",
     1
    ],
    [
-    "11040",
-    "Queens",
-    1
-   ],
-   [
-    "11104",
-    "Queens",
-    1
-   ],
-   [
-    "10463",
-    "Bronx",
-    1
-   ],
-   [
-    "10044",
+    "10023",
     "Manhattan",
     1
    ],
    [
-    "11207",
-    "Brooklyn",
+    "11379",
+    "Queens",
     1
    ],
    [
-    "11230",
+    "11211",
     "Brooklyn",
     1
    ],
@@ -413,8 +368,48 @@
     1
    ],
    [
+    "11104",
+    "Queens",
+    1
+   ],
+   [
     "10002",
     "Manhattan",
+    1
+   ],
+   [
+    "11434",
+    "Queens",
+    1
+   ],
+   [
+    "10305",
+    "Staten Island",
+    1
+   ],
+   [
+    "10128",
+    "Manhattan",
+    1
+   ],
+   [
+    "11224",
+    "Brooklyn",
+    1
+   ],
+   [
+    "10463",
+    "Bronx",
+    1
+   ],
+   [
+    "10016",
+    "Manhattan",
+    1
+   ],
+   [
+    "11423",
+    "Queens",
     1
    ],
    [
@@ -423,58 +418,28 @@
     1
    ],
    [
-    "11356",
-    "Queens",
+    "10310",
+    "Staten Island",
     1
    ],
    [
-    "11374",
-    "Queens",
-    1
-   ],
-   [
-    "11411",
-    "Queens",
-    1
-   ],
-   [
-    "10012",
-    "Manhattan",
-    1
-   ],
-   [
-    "11211",
-    "Brooklyn",
-    1
-   ],
-   [
-    "11373",
-    "Queens",
-    1
-   ],
-   [
-    "10460",
+    "10471",
     "Bronx",
     1
    ],
    [
-    "10019",
-    "Manhattan",
-    1
-   ],
-   [
-    "10022",
-    "Manhattan",
-    1
-   ],
-   [
-    "11692",
-    "Queens",
-    1
-   ],
-   [
-    "11224",
+    "11232",
     "Brooklyn",
+    1
+   ],
+   [
+    "10024",
+    "Manhattan",
+    1
+   ],
+   [
+    "10280",
+    "Manhattan",
     1
    ],
    [
@@ -488,28 +453,33 @@
     1
    ],
    [
-    "11236",
-    "Brooklyn",
-    1
-   ],
-   [
-    "10280",
+    "10044",
     "Manhattan",
     1
    ],
    [
-    "10310",
-    "Staten Island",
+    "10012",
+    "Manhattan",
     1
    ],
    [
-    "11355",
+    "11418",
     "Queens",
     1
    ],
    [
-    "11219",
+    "11209",
     "Brooklyn",
+    1
+   ],
+   [
+    "10460",
+    "Bronx",
+    1
+   ],
+   [
+    "10019",
+    "Manhattan",
     1
    ],
    [
@@ -518,18 +488,68 @@
     1
    ],
    [
+    "11040",
+    "Queens",
+    1
+   ],
+   [
+    "11411",
+    "Queens",
+    1
+   ],
+   [
+    "10028",
+    "Manhattan",
+    1
+   ],
+   [
+    "10011",
+    "Manhattan",
+    1
+   ],
+   [
+    "11428",
+    "Queens",
+    1
+   ],
+   [
+    "10306",
+    "Staten Island",
+    1
+   ],
+   [
     "11216",
     "Brooklyn",
     1
    ],
    [
-    "11206",
+    "11692",
+    "Queens",
+    1
+   ],
+   [
+    "11208",
     "Brooklyn",
     1
    ],
    [
-    "11413",
+    "11356",
     "Queens",
+    1
+   ],
+   [
+    "11236",
+    "Brooklyn",
+    1
+   ],
+   [
+    "11355",
+    "Queens",
+    1
+   ],
+   [
+    "11206",
+    "Brooklyn",
     1
    ]
   ],
@@ -538,10 +558,10 @@
   "builders": [
    [
     "Mercury Building Asso Inc",
-    7
+    10
    ],
    [
-    "Beyer Construction Corp",
+    "Plumb-It Mechanical Inc",
     5
    ],
    [
@@ -549,7 +569,15 @@
     5
    ],
    [
+    "Beyer Construction Corp",
+    5
+   ],
+   [
     "Coly Construction Inc",
+    4
+   ],
+   [
+    "Ntf Management Inc",
     4
    ],
    [
@@ -557,79 +585,105 @@
     4
    ],
    [
-    "Precision Home Dev Inc",
+    "L&L Construction Develop",
     3
    ],
    [
-    "John Evan Contracting Cor",
-    3
-   ],
-   [
-    "Ntf Management Inc",
+    "Jz Construction Group Inc",
     3
    ],
    [
     "Triton Construction Co",
     3
-   ],
-   [
-    "Cavagnaro Contracting LLC",
-    2
    ]
   ]
  },
  "cats": {
-  "additions-remodels": {
-   "cur": 170,
-   "prev": 165,
+  "hvac": {
+   "cur": 5,
+   "prev": 2,
    "weekly": [
-    42,
-    42,
-    46,
-    35,
-    38,
-    34,
-    55,
-    43
+    2,
+    0,
+    0,
+    0,
+    3,
+    1,
+    1,
+    0
    ],
    "areas": [
     [
-     "11217",
+     "11237",
      "Brooklyn",
-     6
+     1
     ],
+    [
+     "11104",
+     "Queens",
+     1
+    ],
+    [
+     "10310",
+     "Staten Island",
+     1
+    ],
+    [
+     "10312",
+     "Staten Island",
+     1
+    ],
+    [
+     "10301",
+     "Staten Island",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 3,
+   "builders": []
+  },
+  "additions-remodels": {
+   "cur": 174,
+   "prev": 159,
+   "weekly": [
+    45,
+    48,
+    30,
+    36,
+    41,
+    49,
+    33,
+    51
+   ],
+   "areas": [
     [
      "11201",
      "Brooklyn",
-     6
+     5
+    ],
+    [
+     "11432",
+     "Queens",
+     4
+    ],
+    [
+     "11691",
+     "Queens",
+     4
+    ],
+    [
+     "11222",
+     "Brooklyn",
+     4
     ],
     [
      "11375",
      "Queens",
-     5
-    ],
-    [
-     "11385",
-     "Queens",
      4
     ],
     [
-     "11218",
-     "Brooklyn",
-     4
-    ],
-    [
-     "11361",
-     "Queens",
-     4
-    ],
-    [
-     "11220",
-     "Brooklyn",
-     4
-    ],
-    [
-     "11214",
+     "11231",
      "Brooklyn",
      4
     ],
@@ -639,27 +693,32 @@
      4
     ],
     [
-     "11233",
-     "Brooklyn",
-     3
+     "11105",
+     "Queens",
+     4
     ],
     [
-     "11235",
+     "11217",
      "Brooklyn",
-     3
+     4
     ],
     [
-     "11427",
+     "11223",
+     "Brooklyn",
+     4
+    ],
+    [
+     "11234",
+     "Brooklyn",
+     4
+    ],
+    [
+     "11385",
      "Queens",
      3
     ],
     [
-     "10024",
-     "Manhattan",
-     3
-    ],
-    [
-     "11434",
+     "11369",
      "Queens",
      3
     ],
@@ -669,13 +728,13 @@
      3
     ],
     [
-     "11221",
-     "Brooklyn",
+     "11366",
+     "Queens",
      3
     ],
     [
-     "11226",
-     "Brooklyn",
+     "11361",
+     "Queens",
      3
     ],
     [
@@ -684,18 +743,8 @@
      3
     ],
     [
-     "10465",
-     "Bronx",
-     3
-    ],
-    [
-     "11237",
+     "11204",
      "Brooklyn",
-     3
-    ],
-    [
-     "11369",
-     "Queens",
      3
     ],
     [
@@ -704,14 +753,64 @@
      3
     ],
     [
-     "11432",
+     "11237",
+     "Brooklyn",
+     3
+    ],
+    [
+     "11210",
+     "Brooklyn",
+     3
+    ],
+    [
+     "11364",
      "Queens",
      3
     ],
     [
-     "11234",
+     "11226",
      "Brooklyn",
      3
+    ],
+    [
+     "10465",
+     "Bronx",
+     3
+    ],
+    [
+     "11214",
+     "Brooklyn",
+     3
+    ],
+    [
+     "11436",
+     "Queens",
+     2
+    ],
+    [
+     "11225",
+     "Brooklyn",
+     2
+    ],
+    [
+     "11427",
+     "Queens",
+     2
+    ],
+    [
+     "11220",
+     "Brooklyn",
+     2
+    ],
+    [
+     "11233",
+     "Brooklyn",
+     2
+    ],
+    [
+     "11414",
+     "Queens",
+     2
     ],
     [
      "11420",
@@ -719,48 +818,13 @@
      2
     ],
     [
-     "11368",
+     "11357",
      "Queens",
      2
     ],
     [
-     "10021",
-     "Manhattan",
-     2
-    ],
-    [
-     "11379",
-     "Queens",
-     2
-    ],
-    [
-     "10314",
-     "Staten Island",
-     2
-    ],
-    [
-     "11222",
+     "11221",
      "Brooklyn",
-     2
-    ],
-    [
-     "11366",
-     "Queens",
-     2
-    ],
-    [
-     "11423",
-     "Queens",
-     2
-    ],
-    [
-     "11209",
-     "Brooklyn",
-     2
-    ],
-    [
-     "10028",
-     "Manhattan",
      2
     ],
     [
@@ -769,38 +833,28 @@
      2
     ],
     [
-     "10016",
+     "11374",
+     "Queens",
+     2
+    ],
+    [
+     "10312",
+     "Staten Island",
+     2
+    ],
+    [
+     "10014",
      "Manhattan",
      2
     ],
     [
-     "11204",
-     "Brooklyn",
-     2
-    ],
-    [
-     "11418",
-     "Queens",
-     2
-    ],
-    [
-     "11362",
-     "Queens",
-     2
-    ],
-    [
-     "11231",
+     "11235",
      "Brooklyn",
      2
     ],
     [
      "10304",
      "Staten Island",
-     2
-    ],
-    [
-     "11105",
-     "Queens",
      2
     ],
     [
@@ -814,62 +868,57 @@
      2
     ],
     [
-     "11225",
-     "Brooklyn",
-     2
-    ],
-    [
-     "10312",
-     "Staten Island",
-     2
-    ],
-    [
-     "11223",
-     "Brooklyn",
-     2
-    ],
-    [
-     "11364",
-     "Queens",
-     2
-    ],
-    [
-     "11232",
-     "Brooklyn",
-     1
-    ],
-    [
-     "11004",
-     "Queens",
-     1
-    ],
-    [
-     "10014",
+     "10022",
      "Manhattan",
-     1
+     2
     ],
     [
-     "10468",
-     "Bronx",
-     1
-    ],
-    [
-     "10463",
-     "Bronx",
-     1
-    ],
-    [
-     "10044",
+     "10021",
      "Manhattan",
-     1
+     2
     ],
     [
      "11207",
      "Brooklyn",
-     1
+     2
     ],
     [
      "11230",
+     "Brooklyn",
+     2
+    ],
+    [
+     "11218",
+     "Brooklyn",
+     2
+    ],
+    [
+     "11219",
+     "Brooklyn",
+     1
+    ],
+    [
+     "11106",
+     "Queens",
+     1
+    ],
+    [
+     "10023",
+     "Manhattan",
+     1
+    ],
+    [
+     "11379",
+     "Queens",
+     1
+    ],
+    [
+     "11365",
+     "Queens",
+     1
+    ],
+    [
+     "11211",
      "Brooklyn",
      1
     ],
@@ -879,38 +928,93 @@
      1
     ],
     [
+     "11367",
+     "Queens",
+     1
+    ],
+    [
      "10002",
      "Manhattan",
      1
     ],
     [
-     "11208",
-     "Brooklyn",
-     1
-    ],
-    [
-     "11356",
+     "11434",
      "Queens",
      1
     ],
     [
-     "11210",
-     "Brooklyn",
-     1
-    ],
-    [
-     "11374",
-     "Queens",
-     1
-    ],
-    [
-     "11411",
-     "Queens",
-     1
-    ],
-    [
-     "10307",
+     "10305",
      "Staten Island",
+     1
+    ],
+    [
+     "11422",
+     "Queens",
+     1
+    ],
+    [
+     "10128",
+     "Manhattan",
+     1
+    ],
+    [
+     "11224",
+     "Brooklyn",
+     1
+    ],
+    [
+     "10463",
+     "Bronx",
+     1
+    ],
+    [
+     "10016",
+     "Manhattan",
+     1
+    ],
+    [
+     "11423",
+     "Queens",
+     1
+    ],
+    [
+     "10314",
+     "Staten Island",
+     1
+    ],
+    [
+     "10471",
+     "Bronx",
+     1
+    ],
+    [
+     "10309",
+     "Staten Island",
+     1
+    ],
+    [
+     "10024",
+     "Manhattan",
+     1
+    ],
+    [
+     "10280",
+     "Manhattan",
+     1
+    ],
+    [
+     "10065",
+     "Manhattan",
+     1
+    ],
+    [
+     "11419",
+     "Queens",
+     1
+    ],
+    [
+     "10044",
+     "Manhattan",
      1
     ],
     [
@@ -919,7 +1023,12 @@
      1
     ],
     [
-     "11211",
+     "11418",
+     "Queens",
+     1
+    ],
+    [
+     "11209",
      "Brooklyn",
      1
     ],
@@ -934,57 +1043,27 @@
      1
     ],
     [
-     "10022",
+     "11412",
+     "Queens",
+     1
+    ],
+    [
+     "11411",
+     "Queens",
+     1
+    ],
+    [
+     "10028",
      "Manhattan",
      1
     ],
     [
-     "11692",
-     "Queens",
-     1
-    ],
-    [
-     "11365",
-     "Queens",
-     1
-    ],
-    [
-     "11224",
-     "Brooklyn",
-     1
-    ],
-    [
-     "10065",
-     "Manhattan",
-     1
-    ],
-    [
-     "11419",
-     "Queens",
-     1
-    ],
-    [
-     "11236",
-     "Brooklyn",
-     1
-    ],
-    [
-     "10309",
+     "10307",
      "Staten Island",
      1
     ],
     [
-     "10280",
-     "Manhattan",
-     1
-    ],
-    [
-     "11357",
-     "Queens",
-     1
-    ],
-    [
-     "11412",
+     "11428",
      "Queens",
      1
     ],
@@ -994,32 +1073,51 @@
      1
     ],
     [
-     "11206",
+     "11692",
+     "Queens",
+     1
+    ],
+    [
+     "11208",
      "Brooklyn",
      1
     ],
     [
-     "11367",
+     "11356",
      "Queens",
      1
     ],
     [
-     "11413",
+     "11362",
      "Queens",
      1
     ],
     [
-     "11422",
+     "11236",
+     "Brooklyn",
+     1
+    ],
+    [
+     "11373",
      "Queens",
+     1
+    ],
+    [
+     "11206",
+     "Brooklyn",
      1
     ]
    ],
-   "median_value": 132535.0,
-   "valued": 167,
+   "median_value": 126494.87,
+   "valued": 168,
    "builders": [
     [
      "Mercury Building Asso Inc",
-     7
+     10
+    ],
+    [
+     "Plumb-It Mechanical Inc",
+     4
     ],
     [
      "Coly Construction Inc",
@@ -1030,7 +1128,7 @@
      4
     ],
     [
-     "Precision Home Dev Inc",
+     "Jz Construction Group Inc",
      3
     ],
     [
@@ -1038,179 +1136,37 @@
      3
     ],
     [
-     "Tls Construction Group I",
-     2
-    ],
-    [
-     "John Evan Contracting Cor",
-     2
-    ],
-    [
-     "Ccm Consultants Inc",
-     2
-    ],
-    [
-     "Jz Construction Group Inc",
-     2
-    ],
-    [
      "Ntf Management Inc",
-     2
-    ]
-   ]
-  },
-  "hvac": {
-   "cur": 5,
-   "prev": 3,
-   "weekly": [
-    1,
-    1,
-    1,
-    0,
-    0,
-    2,
-    1,
-    2
-   ],
-   "areas": [
-    [
-     "11104",
-     "Queens",
-     1
-    ],
-    [
-     "10312",
-     "Staten Island",
-     1
-    ],
-    [
-     "11237",
-     "Brooklyn",
-     1
-    ],
-    [
-     "10301",
-     "Staten Island",
-     1
-    ],
-    [
-     "10310",
-     "Staten Island",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 3,
-   "builders": []
-  },
-  "new-homes": {
-   "cur": 22,
-   "prev": 13,
-   "weekly": [
-    5,
-    5,
-    3,
-    0,
-    3,
-    7,
-    11,
-    1
-   ],
-   "areas": [
-    [
-     "10307",
-     "Staten Island",
-     5
-    ],
-    [
-     "10301",
-     "Staten Island",
-     4
-    ],
-    [
-     "10309",
-     "Staten Island",
      3
     ],
     [
-     "10306",
-     "Staten Island",
+     "B36 Services Inc",
      2
     ],
     [
-     "10314",
-     "Staten Island",
+     "Austin Plbg & Htg Co.Inc",
      2
     ],
     [
-     "11235",
-     "Brooklyn",
-     2
-    ],
-    [
-     "11357",
-     "Queens",
-     2
-    ],
-    [
-     "10304",
-     "Staten Island",
-     1
-    ],
-    [
-     "11237",
-     "Brooklyn",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 1,
-   "builders": [
-    [
-     "Beyer Construction Corp",
-     5
-    ],
-    [
-     "Chester Builders Corp",
-     4
-    ],
-    [
-     "Cavagnaro Contracting LLC",
-     2
-    ],
-    [
-     "Real Plumbing Corp",
-     2
-    ],
-    [
-     "Dae Development Corp",
-     2
-    ],
-    [
-     "Sv Building Services Inc",
+     "Arkenstone Builders Inc",
      2
     ]
    ]
   },
   "adus": {
-   "cur": 7,
-   "prev": 8,
+   "cur": 8,
+   "prev": 6,
    "weekly": [
     2,
     3,
+    0,
     1,
+    3,
     2,
     1,
-    1,
-    4,
-    1
+    2
    ],
    "areas": [
-    [
-     "11365",
-     "Queens",
-     2
-    ],
     [
      "11362",
      "Queens",
@@ -1219,11 +1175,21 @@
     [
      "11357",
      "Queens",
+     2
+    ],
+    [
+     "11365",
+     "Queens",
      1
     ],
     [
      "11354",
      "Queens",
+     1
+    ],
+    [
+     "10312",
+     "Staten Island",
      1
     ],
     [
@@ -1241,94 +1207,131 @@
     ]
    ]
   },
-  "siding": {
-   "cur": 0,
-   "prev": 0,
+  "new-homes": {
+   "cur": 27,
+   "prev": 10,
    "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "areas": [],
-   "median_value": null,
-   "valued": 0,
-   "builders": []
-  },
-  "fences-patios": {
-   "cur": 4,
-   "prev": 5,
-   "weekly": [
-    1,
-    1,
-    2,
-    1,
-    1,
     3,
+    2,
     0,
-    0
+    5,
+    7,
+    11,
+    0,
+    9
    ],
    "areas": [
     [
-     "10011",
-     "Manhattan",
-     1
+     "10307",
+     "Staten Island",
+     6
     ],
     [
-     "10021",
-     "Manhattan",
-     1
+     "10301",
+     "Staten Island",
+     4
     ],
     [
-     "11210",
-     "Brooklyn",
-     1
+     "10304",
+     "Staten Island",
+     3
     ],
     [
-     "11231",
-     "Brooklyn",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 4,
-   "builders": []
-  },
-  "demolition": {
-   "cur": 10,
-   "prev": 8,
-   "weekly": [
-    3,
-    2,
-    0,
-    3,
-    3,
-    2,
-    1,
-    4
-   ],
-   "areas": [
+     "11357",
+     "Queens",
+     3
+    ],
+    [
+     "10309",
+     "Staten Island",
+     3
+    ],
+    [
+     "10312",
+     "Staten Island",
+     2
+    ],
     [
      "11367",
      "Queens",
      1
     ],
     [
-     "11106",
+     "11369",
      "Queens",
      1
     ],
     [
-     "11377",
+     "11207",
+     "Brooklyn",
+     1
+    ],
+    [
+     "10314",
+     "Staten Island",
+     1
+    ],
+    [
+     "11237",
+     "Brooklyn",
+     1
+    ],
+    [
+     "11414",
+     "Queens",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 2,
+   "builders": [
+    [
+     "Beyer Construction Corp",
+     5
+    ],
+    [
+     "Chester Builders Corp",
+     4
+    ],
+    [
+     "Maximum Contracting Inc",
+     2
+    ],
+    [
+     "Sv Building Services Inc",
+     2
+    ],
+    [
+     "Bethel Building Corp",
+     2
+    ],
+    [
+     "Dae Development Corp",
+     2
+    ]
+   ]
+  },
+  "demolition": {
+   "cur": 7,
+   "prev": 8,
+   "weekly": [
+    0,
+    1,
+    3,
+    4,
+    0,
+    3,
+    2,
+    2
+   ],
+   "areas": [
+    [
+     "11368",
      "Queens",
      1
     ],
     [
-     "11040",
+     "11361",
      "Queens",
      1
     ],
@@ -1338,12 +1341,7 @@
      1
     ],
     [
-     "10314",
-     "Staten Island",
-     1
-    ],
-    [
-     "11368",
+     "11040",
      "Queens",
      1
     ],
@@ -1353,36 +1351,110 @@
      1
     ],
     [
-     "11355",
+     "11422",
      "Queens",
      1
     ],
     [
-     "11422",
+     "11355",
      "Queens",
      1
     ]
    ],
-   "median_value": 30000.0,
-   "valued": 9,
+   "median_value": null,
+   "valued": 7,
    "builders": []
   },
-  "solar": {
-   "cur": 0,
-   "prev": 1,
+  "windows-doors": {
+   "cur": 3,
+   "prev": 2,
    "weekly": [
     0,
     1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "areas": [
+    [
+     "11232",
+     "Brooklyn",
+     1
+    ],
+    [
+     "11215",
+     "Brooklyn",
+     1
+    ],
+    [
+     "11238",
+     "Brooklyn",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 3,
+   "builders": []
+  },
+  "water-heaters": {
+   "cur": 2,
+   "prev": 2,
+   "weekly": [
     0,
     0,
+    1,
+    1,
+    1,
     0,
-    0,
-    0,
+    1,
     0
    ],
-   "areas": [],
+   "areas": [
+    [
+     "11420",
+     "Queens",
+     1
+    ],
+    [
+     "11219",
+     "Brooklyn",
+     1
+    ]
+   ],
    "median_value": null,
-   "valued": 0,
+   "valued": 2,
+   "builders": []
+  },
+  "fences-patios": {
+   "cur": 2,
+   "prev": 7,
+   "weekly": [
+    1,
+    1,
+    1,
+    4,
+    0,
+    0,
+    0,
+    2
+   ],
+   "areas": [
+    [
+     "10314",
+     "Staten Island",
+     1
+    ],
+    [
+     "11432",
+     "Queens",
+     1
+    ]
+   ],
+   "median_value": null,
+   "valued": 2,
    "builders": []
   },
   "roofing": {
@@ -1391,8 +1463,8 @@
    "weekly": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1409,11 +1481,11 @@
    "weekly": [
     0,
     0,
+    1,
     0,
     1,
     0,
     0,
-    1,
     0
    ],
    "areas": [
@@ -1427,33 +1499,22 @@
    "valued": 1,
    "builders": []
   },
-  "windows-doors": {
-   "cur": 2,
-   "prev": 3,
+  "solar": {
+   "cur": 0,
+   "prev": 1,
    "weekly": [
-    0,
-    1,
-    1,
     1,
     0,
     0,
-    1,
-    1
+    0,
+    0,
+    0,
+    0,
+    0
    ],
-   "areas": [
-    [
-     "11232",
-     "Brooklyn",
-     1
-    ],
-    [
-     "11215",
-     "Brooklyn",
-     1
-    ]
-   ],
+   "areas": [],
    "median_value": null,
-   "valued": 2,
+   "valued": 0,
    "builders": []
   },
   "foundation": {
@@ -1474,38 +1535,28 @@
    "valued": 0,
    "builders": []
   },
-  "water-heaters": {
-   "cur": 4,
+  "siding": {
+   "cur": 1,
    "prev": 0,
    "weekly": [
     0,
     0,
     0,
     0,
-    2,
-    1,
+    0,
+    0,
     0,
     1
    ],
    "areas": [
     [
-     "11420",
-     "Queens",
-     2
-    ],
-    [
-     "11208",
-     "Brooklyn",
-     1
-    ],
-    [
-     "11219",
+     "11229",
      "Brooklyn",
      1
     ]
    ],
    "median_value": null,
-   "valued": 3,
+   "valued": 1,
    "builders": []
   }
  }

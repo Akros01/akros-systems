@@ -1,71 +1,81 @@
 {
  "metro": "marin-county",
- "built": "2026-12-08",
- "latest": "2026-12-04",
- "end": "2026-12-04",
- "start": "2026-11-07",
+ "built": "2026-12-15",
+ "latest": "2026-12-14",
+ "end": "2026-12-14",
+ "start": "2026-11-17",
  "weeks": [
   [
-   "2026-10-10",
-   "2026-10-16"
+   "2026-10-20",
+   "2026-10-26"
   ],
   [
-   "2026-10-17",
-   "2026-10-23"
+   "2026-10-27",
+   "2026-11-02"
   ],
   [
-   "2026-10-24",
-   "2026-10-30"
+   "2026-11-03",
+   "2026-11-09"
   ],
   [
-   "2026-10-31",
-   "2026-11-06"
+   "2026-11-10",
+   "2026-11-16"
   ],
   [
-   "2026-11-07",
-   "2026-11-13"
+   "2026-11-17",
+   "2026-11-23"
   ],
   [
-   "2026-11-14",
-   "2026-11-20"
+   "2026-11-24",
+   "2026-11-30"
   ],
   [
-   "2026-11-21",
-   "2026-11-27"
+   "2026-12-01",
+   "2026-12-07"
   ],
   [
-   "2026-11-28",
-   "2026-12-04"
+   "2026-12-08",
+   "2026-12-14"
   ]
  ],
  "total": {
-  "cur": 36,
+  "cur": 39,
   "prev": 31,
   "weekly": [
-   12,
-   7,
-   5,
-   7,
    9,
+   5,
+   5,
    12,
-   8,
-   7
+   10,
+   6,
+   9,
+   14
   ],
   "areas": [
    [
     "94941",
     "Mill Valley",
-    13
+    12
+   ],
+   [
+    "94947",
+    "Novato",
+    4
+   ],
+   [
+    "94904",
+    "Greenbrae",
+    4
+   ],
+   [
+    "94960",
+    "San Anselmo",
+    3
    ],
    [
     "94903",
     "San Rafael",
-    7
-   ],
-   [
-    "94904",
-    "Kentfield",
-    5
+    3
    ],
    [
     "94949",
@@ -83,18 +93,28 @@
     2
    ],
    [
+    "94920",
+    "Tiburon",
+    1
+   ],
+   [
     "94933",
     "Forest Knolls",
     1
    ],
    [
-    "94970",
-    "Stinson Beach",
+    "94924",
+    "Bolinas",
     1
    ],
    [
-    "94960",
-    "San Anselmo",
+    "94946",
+    "Nicasio",
+    1
+   ],
+   [
+    "94929",
+    "Dillon Beach",
     1
    ],
    [
@@ -113,73 +133,30 @@
   "builders": [
    [
     "Owner/Builder",
-    8
+    11
    ],
    [
-    "Next Generation Electric Inc",
-    3
-   ],
-   [
-    "McCauley Construction Inc",
+    "G Family Inc",
     2
    ],
    [
-    "Groundworks California LLC",
+    "McCauley Construction Inc",
     2
    ]
   ]
  },
  "cats": {
-  "fences-patios": {
-   "cur": 7,
-   "prev": 7,
-   "weekly": [
-    3,
-    2,
-    1,
-    1,
-    2,
-    3,
-    1,
-    1
-   ],
-   "areas": [
-    [
-     "94941",
-     "Mill Valley",
-     5
-    ],
-    [
-     "94903",
-     "San Rafael",
-     1
-    ],
-    [
-     "94904",
-     "Kentfield",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 7,
-   "builders": [
-    [
-     "Owner/Builder",
-     4
-    ]
-   ]
-  },
   "additions-remodels": {
-   "cur": 13,
-   "prev": 15,
+   "cur": 14,
+   "prev": 14,
    "weekly": [
     4,
+    3,
+    3,
     4,
-    2,
+    3,
+    3,
     5,
-    2,
-    4,
-    4,
     3
    ],
    "areas": [
@@ -194,18 +171,13 @@
      2
     ],
     [
-     "94903",
-     "San Rafael",
-     2
+     "94920",
+     "Tiburon",
+     1
     ],
     [
      "94933",
      "Forest Knolls",
-     1
-    ],
-    [
-     "94970",
-     "Stinson Beach",
      1
     ],
     [
@@ -214,22 +186,81 @@
      1
     ],
     [
+     "94946",
+     "Nicasio",
+     1
+    ],
+    [
      "94956",
      "Point Reyes Station",
      1
+    ],
+    [
+     "94903",
+     "San Rafael",
+     1
+    ],
+    [
+     "94945",
+     "Novato",
+     1
     ]
    ],
-   "median_value": 150000.0,
-   "valued": 13,
+   "median_value": 155000.0,
+   "valued": 14,
    "builders": [
     [
      "Owner/Builder",
-     3
+     4
     ]
    ]
   },
-  "adus": {
-   "cur": 0,
+  "fences-patios": {
+   "cur": 9,
+   "prev": 7,
+   "weekly": [
+    3,
+    0,
+    2,
+    2,
+    2,
+    1,
+    1,
+    5
+   ],
+   "areas": [
+    [
+     "94941",
+     "Mill Valley",
+     4
+    ],
+    [
+     "94947",
+     "Novato",
+     3
+    ],
+    [
+     "94904",
+     "Greenbrae",
+     1
+    ],
+    [
+     "94903",
+     "San Rafael",
+     1
+    ]
+   ],
+   "median_value": 30000.0,
+   "valued": 9,
+   "builders": [
+    [
+     "Owner/Builder",
+     6
+    ]
+   ]
+  },
+  "siding": {
+   "cur": 2,
    "prev": 0,
    "weekly": [
     0,
@@ -239,43 +270,36 @@
     0,
     0,
     0,
-    0
+    2
    ],
-   "areas": [],
-   "median_value": null,
-   "valued": 0,
-   "builders": []
-  },
-  "siding": {
-   "cur": 0,
-   "prev": 1,
-   "weekly": [
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+   "areas": [
+    [
+     "94947",
+     "Novato",
+     1
+    ],
+    [
+     "94929",
+     "Dillon Beach",
+     1
+    ]
    ],
-   "areas": [],
    "median_value": null,
-   "valued": 0,
+   "valued": 1,
    "builders": []
   },
   "pools": {
-   "cur": 6,
+   "cur": 9,
    "prev": 0,
    "weekly": [
     0,
     0,
     0,
     0,
-    0,
-    1,
-    3,
-    2
+    2,
+    2,
+    2,
+    3
    ],
    "areas": [
     [
@@ -289,32 +313,13 @@
      2
     ],
     [
-     "94941",
-     "Mill Valley",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 6,
-   "builders": []
-  },
-  "foundation": {
-   "cur": 2,
-   "prev": 3,
-   "weekly": [
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0
-   ],
-   "areas": [
+     "94960",
+     "San Anselmo",
+     2
+    ],
     [
-     "94904",
-     "Greenbrae",
+     "94924",
+     "Bolinas",
      1
     ],
     [
@@ -323,29 +328,35 @@
      1
     ]
    ],
-   "median_value": null,
-   "valued": 2,
+   "median_value": 88000.0,
+   "valued": 9,
    "builders": []
   },
-  "hvac": {
-   "cur": 0,
-   "prev": 0,
+  "foundation": {
+   "cur": 1,
+   "prev": 3,
    "weekly": [
+    1,
+    1,
     0,
-    0,
-    0,
-    0,
-    0,
+    1,
+    1,
     0,
     0,
     0
    ],
-   "areas": [],
+   "areas": [
+    [
+     "94941",
+     "Mill Valley",
+     1
+    ]
+   ],
    "median_value": null,
-   "valued": 0,
+   "valued": 1,
    "builders": []
   },
-  "windows-doors": {
+  "adus": {
    "cur": 1,
    "prev": 0,
    "weekly": [
@@ -353,10 +364,10 @@
     0,
     0,
     0,
-    1,
     0,
     0,
-    0
+    0,
+    1
    ],
    "areas": [
     [
@@ -388,27 +399,27 @@
    "builders": []
   },
   "solar": {
-   "cur": 2,
+   "cur": 1,
    "prev": 2,
    "weekly": [
-    1,
-    0,
     0,
     1,
     0,
     1,
     0,
-    1
+    0,
+    1,
+    0
    ],
    "areas": [
     [
      "94945",
      "Novato",
-     2
+     1
     ]
    ],
    "median_value": null,
-   "valued": 2,
+   "valued": 1,
    "builders": []
   },
   "roofing": {
@@ -429,7 +440,7 @@
    "valued": 0,
    "builders": []
   },
-  "batteries": {
+  "hvac": {
    "cur": 0,
    "prev": 0,
    "weekly": [
@@ -448,24 +459,19 @@
    "builders": []
   },
   "electrical-service": {
-   "cur": 4,
-   "prev": 3,
+   "cur": 1,
+   "prev": 4,
    "weekly": [
-    2,
-    0,
     1,
+    0,
     0,
     3,
     1,
     0,
+    0,
     0
    ],
    "areas": [
-    [
-     "94903",
-     "San Rafael",
-     3
-    ],
     [
      "94965",
      "Sausalito",
@@ -473,13 +479,26 @@
     ]
    ],
    "median_value": null,
-   "valued": 4,
-   "builders": [
-    [
-     "Next Generation Electric Inc",
-     3
-    ]
-   ]
+   "valued": 1,
+   "builders": []
+  },
+  "windows-doors": {
+   "cur": 0,
+   "prev": 1,
+   "weekly": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "areas": [],
+   "median_value": null,
+   "valued": 0,
+   "builders": []
   },
   "water-heaters": {
    "cur": 1,
@@ -489,8 +508,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],

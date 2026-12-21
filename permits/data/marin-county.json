@@ -1,65 +1,70 @@
 {
  "metro": "marin-county",
- "built": "2026-12-15",
- "latest": "2026-12-14",
- "end": "2026-12-14",
- "start": "2026-11-17",
+ "built": "2026-12-21",
+ "latest": "2026-12-18",
+ "end": "2026-12-18",
+ "start": "2026-11-21",
  "weeks": [
   [
-   "2026-10-20",
-   "2026-10-26"
+   "2026-10-24",
+   "2026-10-30"
   ],
   [
-   "2026-10-27",
-   "2026-11-02"
+   "2026-10-31",
+   "2026-11-06"
   ],
   [
-   "2026-11-03",
-   "2026-11-09"
+   "2026-11-07",
+   "2026-11-13"
   ],
   [
-   "2026-11-10",
-   "2026-11-16"
+   "2026-11-14",
+   "2026-11-20"
   ],
   [
-   "2026-11-17",
-   "2026-11-23"
+   "2026-11-21",
+   "2026-11-27"
   ],
   [
-   "2026-11-24",
-   "2026-11-30"
+   "2026-11-28",
+   "2026-12-04"
   ],
   [
-   "2026-12-01",
-   "2026-12-07"
+   "2026-12-05",
+   "2026-12-11"
   ],
   [
-   "2026-12-08",
-   "2026-12-14"
+   "2026-12-12",
+   "2026-12-18"
   ]
  ],
  "total": {
-  "cur": 39,
-  "prev": 31,
+  "cur": 36,
+  "prev": 33,
   "weekly": [
+   5,
+   7,
    9,
-   5,
-   5,
    12,
-   10,
-   6,
-   9,
-   14
+   8,
+   7,
+   12,
+   9
   ],
   "areas": [
    [
     "94941",
     "Mill Valley",
-    12
+    9
    ],
    [
     "94947",
     "Novato",
+    4
+   ],
+   [
+    "94960",
+    "San Anselmo",
     4
    ],
    [
@@ -68,19 +73,9 @@
     4
    ],
    [
-    "94960",
-    "San Anselmo",
-    3
-   ],
-   [
-    "94903",
+    "94901",
     "San Rafael",
     3
-   ],
-   [
-    "94949",
-    "Novato",
-    2
    ],
    [
     "94945",
@@ -88,8 +83,13 @@
     2
    ],
    [
-    "94901",
+    "94903",
     "San Rafael",
+    2
+   ],
+   [
+    "94946",
+    "Nicasio",
     2
    ],
    [
@@ -108,11 +108,6 @@
     1
    ],
    [
-    "94946",
-    "Nicasio",
-    1
-   ],
-   [
     "94929",
     "Dillon Beach",
     1
@@ -123,8 +118,8 @@
     1
    ],
    [
-    "94965",
-    "Sausalito",
+    "94949",
+    "Novato",
     1
    ]
   ],
@@ -140,21 +135,21 @@
     2
    ],
    [
-    "McCauley Construction Inc",
+    "Adams Pool Solutions",
     2
    ]
   ]
  },
  "cats": {
   "additions-remodels": {
-   "cur": 14,
-   "prev": 14,
+   "cur": 15,
+   "prev": 13,
    "weekly": [
+    2,
+    5,
+    2,
     4,
-    3,
-    3,
     4,
-    3,
     3,
     5,
     3
@@ -163,11 +158,16 @@
     [
      "94941",
      "Mill Valley",
-     5
+     4
     ],
     [
      "94901",
      "San Rafael",
+     3
+    ],
+    [
+     "94960",
+     "San Anselmo",
      2
     ],
     [
@@ -181,8 +181,8 @@
      1
     ],
     [
-     "94960",
-     "San Anselmo",
+     "94903",
+     "San Rafael",
      1
     ],
     [
@@ -196,66 +196,56 @@
      1
     ],
     [
-     "94903",
-     "San Rafael",
-     1
-    ],
-    [
      "94945",
      "Novato",
      1
     ]
    ],
-   "median_value": 155000.0,
-   "valued": 14,
+   "median_value": 160000.0,
+   "valued": 15,
    "builders": [
     [
      "Owner/Builder",
-     4
+     5
     ]
    ]
   },
   "fences-patios": {
-   "cur": 9,
+   "cur": 7,
    "prev": 7,
    "weekly": [
+    1,
+    1,
+    2,
     3,
-    0,
-    2,
-    2,
-    2,
     1,
     1,
-    5
+    3,
+    2
    ],
    "areas": [
-    [
-     "94941",
-     "Mill Valley",
-     4
-    ],
     [
      "94947",
      "Novato",
      3
     ],
     [
+     "94941",
+     "Mill Valley",
+     3
+    ],
+    [
      "94904",
      "Greenbrae",
      1
-    ],
-    [
-     "94903",
-     "San Rafael",
-     1
     ]
    ],
-   "median_value": 30000.0,
-   "valued": 9,
+   "median_value": null,
+   "valued": 7,
    "builders": [
     [
      "Owner/Builder",
-     6
+     5
     ]
    ]
   },
@@ -269,8 +259,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "areas": [
     [
@@ -288,29 +278,42 @@
    "valued": 1,
    "builders": []
   },
+  "foundation": {
+   "cur": 0,
+   "prev": 3,
+   "weekly": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "areas": [],
+   "median_value": null,
+   "valued": 0,
+   "builders": []
+  },
   "pools": {
-   "cur": 9,
-   "prev": 0,
+   "cur": 10,
+   "prev": 1,
    "weekly": [
     0,
     0,
     0,
-    0,
+    1,
+    3,
     2,
-    2,
-    2,
-    3
+    1,
+    4
    ],
    "areas": [
     [
      "94904",
      "Kentfield",
      3
-    ],
-    [
-     "94949",
-     "Novato",
-     2
     ],
     [
      "94960",
@@ -323,38 +326,34 @@
      1
     ],
     [
-     "94941",
-     "Mill Valley",
+     "94949",
+     "Novato",
      1
-    ]
-   ],
-   "median_value": 88000.0,
-   "valued": 9,
-   "builders": []
-  },
-  "foundation": {
-   "cur": 1,
-   "prev": 3,
-   "weekly": [
-    1,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0
-   ],
-   "areas": [
+    ],
+    [
+     "94903",
+     "San Rafael",
+     1
+    ],
     [
      "94941",
      "Mill Valley",
      1
+    ],
+    [
+     "94946",
+     "Nicasio",
+     1
     ]
    ],
-   "median_value": null,
-   "valued": 1,
-   "builders": []
+   "median_value": 56500.0,
+   "valued": 10,
+   "builders": [
+    [
+     "Adams Pool Solutions",
+     2
+    ]
+   ]
   },
   "adus": {
    "cur": 1,
@@ -366,8 +365,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "areas": [
     [
@@ -380,24 +379,6 @@
    "valued": 1,
    "builders": []
   },
-  "demolition": {
-   "cur": 0,
-   "prev": 0,
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "areas": [],
-   "median_value": null,
-   "valued": 0,
-   "builders": []
-  },
   "solar": {
    "cur": 1,
    "prev": 2,
@@ -407,8 +388,8 @@
     0,
     1,
     0,
-    0,
     1,
+    0,
     0
    ],
    "areas": [
@@ -440,13 +421,31 @@
    "valued": 0,
    "builders": []
   },
-  "hvac": {
+  "electrical-service": {
    "cur": 0,
-   "prev": 0,
+   "prev": 5,
+   "weekly": [
+    1,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "areas": [],
+   "median_value": null,
+   "valued": 0,
+   "builders": []
+  },
+  "windows-doors": {
+   "cur": 0,
+   "prev": 1,
    "weekly": [
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -458,31 +457,7 @@
    "valued": 0,
    "builders": []
   },
-  "electrical-service": {
-   "cur": 1,
-   "prev": 4,
-   "weekly": [
-    1,
-    0,
-    0,
-    3,
-    1,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    [
-     "94965",
-     "Sausalito",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 1,
-   "builders": []
-  },
-  "windows-doors": {
+  "water-heaters": {
    "cur": 0,
    "prev": 1,
    "weekly": [
@@ -498,30 +473,6 @@
    "areas": [],
    "median_value": null,
    "valued": 0,
-   "builders": []
-  },
-  "water-heaters": {
-   "cur": 1,
-   "prev": 0,
-   "weekly": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "areas": [
-    [
-     "94903",
-     "San Rafael",
-     1
-    ]
-   ],
-   "median_value": null,
-   "valued": 1,
    "builders": []
   }
  }

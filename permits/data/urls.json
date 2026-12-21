@@ -47,8 +47,6 @@
  "https://akros01.github.io/akros-systems/permits/san-diego-county/solar/",
  "https://akros01.github.io/akros-systems/permits/san-diego-county/hvac/",
  "https://akros01.github.io/akros-systems/permits/montgomery-county-md/",
- "https://akros01.github.io/akros-systems/permits/montgomery-county-md/new-homes/",
- "https://akros01.github.io/akros-systems/permits/montgomery-county-md/pools/",
  "https://akros01.github.io/akros-systems/permits/montgomery-county-md/additions-remodels/",
  "https://akros01.github.io/akros-systems/permits/montgomery-county-md/solar/",
  "https://akros01.github.io/akros-systems/permits/montgomery-county-md/hvac/",
@@ -59,8 +57,10 @@
  "https://akros01.github.io/akros-systems/permits/cincinnati/hvac/",
  "https://akros01.github.io/akros-systems/permits/college-station/",
  "https://akros01.github.io/akros-systems/permits/marin-county/",
+ "https://akros01.github.io/akros-systems/permits/marin-county/pools/",
  "https://akros01.github.io/akros-systems/permits/marin-county/additions-remodels/",
  "https://akros01.github.io/akros-systems/permits/storms/",
+ "https://akros01.github.io/akros-systems/permits/storms/va/",
  "https://akros01.github.io/akros-systems/permits/storms/al/",
  "https://akros01.github.io/akros-systems/permits/storms/fl/",
  "https://akros01.github.io/akros-systems/permits/storms/sc/",
@@ -81,6 +81,5 @@
  "https://akros01.github.io/akros-systems/permits/storms/ok/",
  "https://akros01.github.io/akros-systems/permits/storms/az/",
  "https://akros01.github.io/akros-systems/permits/storms/ca/",
- "https://akros01.github.io/akros-systems/permits/storms/co/",
- "https://akros01.github.io/akros-systems/permits/storms/nm/"
+ "https://akros01.github.io/akros-systems/permits/storms/co/"
 ]

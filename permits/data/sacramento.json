@@ -1,6 +1,6 @@
 {
  "metro": "sacramento",
- "built": "2026-12-15",
+ "built": "2026-12-21",
  "latest": "2026-11-29",
  "end": "2026-11-26",
  "start": "2026-10-30",
@@ -514,6 +514,251 @@
     ]
    ]
   },
+  "solar": {
+   "cur": 87,
+   "prev": 112,
+   "weekly": [
+    32,
+    27,
+    19,
+    34,
+    20,
+    28,
+    13,
+    26
+   ],
+   "areas": [
+    [
+     "95838",
+     "North Sacramento",
+     14
+    ],
+    [
+     "95823",
+     null,
+     14
+    ],
+    [
+     "95834",
+     null,
+     10
+    ],
+    [
+     "95822",
+     null,
+     9
+    ],
+    [
+     "95820",
+     null,
+     7
+    ],
+    [
+     "95835",
+     null,
+     6
+    ],
+    [
+     "95815",
+     null,
+     4
+    ],
+    [
+     "95818",
+     "Land Park",
+     4
+    ],
+    [
+     "95824",
+     null,
+     3
+    ],
+    [
+     "95832",
+     null,
+     3
+    ],
+    [
+     "95831",
+     null,
+     3
+    ],
+    [
+     "95828",
+     "Fruitridge/Broadway",
+     2
+    ],
+    [
+     "95816",
+     null,
+     2
+    ],
+    [
+     "95819",
+     null,
+     2
+    ],
+    [
+     "95817",
+     null,
+     2
+    ],
+    [
+     "95833",
+     null,
+     1
+    ],
+    [
+     "95826",
+     "East Sacramento",
+     1
+    ]
+   ],
+   "median_value": 23950.0,
+   "valued": 87,
+   "builders": [
+    [
+     "Haven Energy Services Inc",
+     32
+    ],
+    [
+     "Es Solar LLC",
+     11
+    ],
+    [
+     "Tesla Energy Operations Inc",
+     8
+    ],
+    [
+     "Nanofy Of California LLC",
+     7
+    ],
+    [
+     "Grid Alternatives",
+     5
+    ],
+    [
+     "Aztec Solar Inc",
+     3
+    ],
+    [
+     "California Renewable Energy",
+     3
+    ],
+    [
+     "Kin Home Electric LLC",
+     3
+    ],
+    [
+     "Velera Energy California LLC",
+     2
+    ]
+   ]
+  },
+  "new-homes": {
+   "cur": 69,
+   "prev": 58,
+   "weekly": [
+    13,
+    11,
+    17,
+    17,
+    16,
+    24,
+    8,
+    21
+   ],
+   "areas": [
+    [
+     "95835",
+     "North Natomas",
+     29
+    ],
+    [
+     "95832",
+     "South Area",
+     16
+    ],
+    [
+     "95825",
+     "Arden Arcade",
+     8
+    ],
+    [
+     "95820",
+     "Fruitridge/Broadway",
+     3
+    ],
+    [
+     "95815",
+     "North Sacramento",
+     2
+    ],
+    [
+     "95758",
+     "South Area",
+     2
+    ],
+    [
+     "95817",
+     "Land Park",
+     2
+    ],
+    [
+     "95816",
+     "Central City",
+     2
+    ],
+    [
+     "95838",
+     "North Sacramento",
+     2
+    ],
+    [
+     "95834",
+     "South Natomas",
+     1
+    ],
+    [
+     "95833",
+     "South Natomas",
+     1
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     1
+    ]
+   ],
+   "median_value": 399638.54,
+   "valued": 69,
+   "builders": [
+    [
+     "Lennar Homes Of California LLC",
+     25
+    ],
+    [
+     "Signature Homes Inc",
+     12
+    ],
+    [
+     "Reynen & Bardis Homes Inc",
+     8
+    ],
+    [
+     "Pulte Home Company LLC",
+     4
+    ],
+    [
+     "Kb Home Sacramento Inc",
+     4
+    ],
+    [
+     "T Q Construction Services Inc",
+     2
+    ]
+   ]
+  },
   "additions-remodels": {
    "cur": 103,
    "prev": 127,
@@ -679,196 +924,6 @@
     ]
    ]
   },
-  "solar": {
-   "cur": 87,
-   "prev": 112,
-   "weekly": [
-    32,
-    27,
-    19,
-    34,
-    20,
-    28,
-    13,
-    26
-   ],
-   "areas": [
-    [
-     "95838",
-     "North Sacramento",
-     14
-    ],
-    [
-     "95823",
-     null,
-     14
-    ],
-    [
-     "95834",
-     null,
-     10
-    ],
-    [
-     "95822",
-     null,
-     9
-    ],
-    [
-     "95820",
-     null,
-     7
-    ],
-    [
-     "95835",
-     null,
-     6
-    ],
-    [
-     "95815",
-     null,
-     4
-    ],
-    [
-     "95818",
-     "Land Park",
-     4
-    ],
-    [
-     "95824",
-     null,
-     3
-    ],
-    [
-     "95832",
-     null,
-     3
-    ],
-    [
-     "95831",
-     null,
-     3
-    ],
-    [
-     "95828",
-     "Fruitridge/Broadway",
-     2
-    ],
-    [
-     "95816",
-     null,
-     2
-    ],
-    [
-     "95819",
-     null,
-     2
-    ],
-    [
-     "95817",
-     null,
-     2
-    ],
-    [
-     "95833",
-     null,
-     1
-    ],
-    [
-     "95826",
-     "East Sacramento",
-     1
-    ]
-   ],
-   "median_value": 23950.0,
-   "valued": 87,
-   "builders": [
-    [
-     "Haven Energy Services Inc",
-     32
-    ],
-    [
-     "Es Solar LLC",
-     11
-    ],
-    [
-     "Tesla Energy Operations Inc",
-     8
-    ],
-    [
-     "Nanofy Of California LLC",
-     7
-    ],
-    [
-     "Grid Alternatives",
-     5
-    ],
-    [
-     "Aztec Solar Inc",
-     3
-    ],
-    [
-     "California Renewable Energy",
-     3
-    ],
-    [
-     "Kin Home Electric LLC",
-     3
-    ],
-    [
-     "Velera Energy California LLC",
-     2
-    ]
-   ]
-  },
-  "adus": {
-   "cur": 11,
-   "prev": 21,
-   "weekly": [
-    8,
-    4,
-    6,
-    3,
-    6,
-    1,
-    3,
-    1
-   ],
-   "areas": [
-    [
-     "95820",
-     "Fruitridge/Broadway",
-     5
-    ],
-    [
-     "95838",
-     "North Sacramento",
-     2
-    ],
-    [
-     "95864",
-     "Arden Arcade",
-     1
-    ],
-    [
-     "95816",
-     "East Sacramento",
-     1
-    ],
-    [
-     "95817",
-     "Fruitridge/Broadway",
-     1
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     1
-    ]
-   ],
-   "median_value": 36307.0,
-   "valued": 11,
-   "builders": []
-  },
   "pools": {
    "cur": 8,
    "prev": 17,
@@ -923,6 +978,55 @@
     ]
    ]
   },
+  "adus": {
+   "cur": 11,
+   "prev": 21,
+   "weekly": [
+    8,
+    4,
+    6,
+    3,
+    6,
+    1,
+    3,
+    1
+   ],
+   "areas": [
+    [
+     "95820",
+     "Fruitridge/Broadway",
+     5
+    ],
+    [
+     "95838",
+     "North Sacramento",
+     2
+    ],
+    [
+     "95864",
+     "Arden Arcade",
+     1
+    ],
+    [
+     "95816",
+     "East Sacramento",
+     1
+    ],
+    [
+     "95817",
+     "Fruitridge/Broadway",
+     1
+    ],
+    [
+     "95819",
+     "East Sacramento",
+     1
+    ]
+   ],
+   "median_value": 36307.0,
+   "valued": 11,
+   "builders": []
+  },
   "demolition": {
    "cur": 7,
    "prev": 6,
@@ -971,110 +1075,6 @@
    "median_value": null,
    "valued": 7,
    "builders": []
-  },
-  "new-homes": {
-   "cur": 69,
-   "prev": 58,
-   "weekly": [
-    13,
-    11,
-    17,
-    17,
-    16,
-    24,
-    8,
-    21
-   ],
-   "areas": [
-    [
-     "95835",
-     "North Natomas",
-     29
-    ],
-    [
-     "95832",
-     "South Area",
-     16
-    ],
-    [
-     "95825",
-     "Arden Arcade",
-     8
-    ],
-    [
-     "95820",
-     "Fruitridge/Broadway",
-     3
-    ],
-    [
-     "95815",
-     "North Sacramento",
-     2
-    ],
-    [
-     "95758",
-     "South Area",
-     2
-    ],
-    [
-     "95817",
-     "Land Park",
-     2
-    ],
-    [
-     "95816",
-     "Central City",
-     2
-    ],
-    [
-     "95838",
-     "North Sacramento",
-     2
-    ],
-    [
-     "95834",
-     "South Natomas",
-     1
-    ],
-    [
-     "95833",
-     "South Natomas",
-     1
-    ],
-    [
-     "95819",
-     "East Sacramento",
-     1
-    ]
-   ],
-   "median_value": 399638.54,
-   "valued": 69,
-   "builders": [
-    [
-     "Lennar Homes Of California LLC",
-     25
-    ],
-    [
-     "Signature Homes Inc",
-     12
-    ],
-    [
-     "Reynen & Bardis Homes Inc",
-     8
-    ],
-    [
-     "Pulte Home Company LLC",
-     4
-    ],
-    [
-     "Kb Home Sacramento Inc",
-     4
-    ],
-    [
-     "T Q Construction Services Inc",
-     2
-    ]
-   ]
   },
   "fences-patios": {
    "cur": 0,

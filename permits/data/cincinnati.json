@@ -1,14 +1,10 @@
 {
  "metro": "cincinnati",
- "built": "2026-12-15",
- "latest": "2026-12-11",
- "end": "2026-12-11",
- "start": "2026-11-14",
+ "built": "2026-12-21",
+ "latest": "2026-12-18",
+ "end": "2026-12-18",
+ "start": "2026-11-21",
  "weeks": [
-  [
-   "2026-10-17",
-   "2026-10-23"
-  ],
   [
    "2026-10-24",
    "2026-10-30"
@@ -36,76 +32,70 @@
   [
    "2026-12-05",
    "2026-12-11"
+  ],
+  [
+   "2026-12-12",
+   "2026-12-18"
   ]
  ],
  "total": {
-  "cur": 222,
-  "prev": 225,
+  "cur": 228,
+  "prev": 236,
   "weekly": [
-   50,
    57,
    53,
    65,
    61,
    67,
    38,
-   56
+   56,
+   67
   ],
   "areas": [
    [
     "45209",
     "Cincinnati",
-    21
-   ],
-   [
-    "45223",
-    "Cincinnati",
-    19
+    23
    ],
    [
     "45208",
     "Cincinnati",
-    16
-   ],
-   [
-    "45230",
-    "Cincinnati",
-    16
+    21
    ],
    [
     "45213",
     "Cincinnati",
-    14
+    20
+   ],
+   [
+    "45223",
+    "Cincinnati",
+    16
    ],
    [
     "45238",
     "Cincinnati",
-    12
-   ],
-   [
-    "45224",
-    "Cincinnati",
-    11
-   ],
-   [
-    "45219",
-    "Cincinnati",
-    10
-   ],
-   [
-    "45237",
-    "Cincinnati",
-    9
-   ],
-   [
-    "45205",
-    "Cincinnati",
-    9
+    14
    ],
    [
     "45227",
     "Cincinnati",
-    8
+    10
+   ],
+   [
+    "45206",
+    "Cincinnati",
+    10
+   ],
+   [
+    "45224",
+    "Cincinnati",
+    10
+   ],
+   [
+    "45219",
+    "Cincinnati",
+    9
    ],
    [
     "45220",
@@ -113,19 +103,34 @@
     8
    ],
    [
-    "45214",
+    "45205",
     "Cincinnati",
     8
    ],
    [
-    "45216",
+    "45237",
+    "Cincinnati",
+    8
+   ],
+   [
+    "45211",
+    "Cincinnati",
+    8
+   ],
+   [
+    "45230",
     "Cincinnati",
     7
    ],
    [
-    "45206",
+    "45216",
     "Cincinnati",
-    7
+    6
+   ],
+   [
+    "45239",
+    "Cincinnati",
+    6
    ],
    [
     "45226",
@@ -135,17 +140,17 @@
    [
     "45229",
     "Cincinnati",
-    6
-   ],
-   [
-    "45211",
-    "Cincinnati",
     5
    ],
    [
-    "45207",
+    "45214",
     "Cincinnati",
-    5
+    4
+   ],
+   [
+    "45217",
+    "Cincinnati",
+    4
    ],
    [
     "45233",
@@ -153,22 +158,17 @@
     4
    ],
    [
-    "45202",
+    "45207",
     "Cincinnati",
-    3
+    4
+   ],
+   [
+    "45212",
+    "Cincinnati",
+    4
    ],
    [
     "45204",
-    "Cincinnati",
-    3
-   ],
-   [
-    "45239",
-    "Cincinnati",
-    3
-   ],
-   [
-    "45217",
     "Cincinnati",
     3
    ],
@@ -178,12 +178,17 @@
     3
    ],
    [
-    "45212",
+    "45202",
     "Cincinnati",
-    3
+    2
    ],
    [
     "45215",
+    "Cincinnati",
+    1
+   ],
+   [
+    "45203",
     "Cincinnati",
     1
    ]
@@ -193,34 +198,34 @@
   "builders": [
    [
     "\"Apollo Heating & A/C\"",
-    33
+    42
    ],
    [
     "\"Help Home Services\"",
-    21
-   ],
-   [
-    "\"Airtron LLC\"",
-    15
+    23
    ],
    [
     "\"Recker And Boerger\"",
-    12
+    14
    ],
    [
-    "\"Kerr Excavating And Land Services LLC\"",
+    "\"Airtron LLC\"",
     12
    ],
    [
     "\"Logan Services\"",
-    9
+    8
    ],
    [
-    "\"A-1 Mechanical Of Dayton LLC\"",
-    7
+    "\"Thomas & Galbraith Heating & Cooling\"",
+    6
    ],
    [
-    "\"Rusk Htg Co\"",
+    "\"Owner\"",
+    6
+   ],
+   [
+    "\"People Working Cooperatively\"",
     5
    ],
    [
@@ -234,184 +239,69 @@
   ]
  },
  "cats": {
-  "additions-remodels": {
-   "cur": 51,
-   "prev": 77,
-   "weekly": [
-    23,
-    24,
-    12,
-    18,
-    25,
-    9,
-    5,
-    12
-   ],
-   "areas": [
-    [
-     "45230",
-     "Cincinnati",
-     13
-    ],
-    [
-     "45208",
-     "Cincinnati",
-     6
-    ],
-    [
-     "45223",
-     "Cincinnati",
-     5
-    ],
-    [
-     "45219",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45213",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45209",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45207",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45202",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45226",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45229",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45206",
-     "Cincinnati",
-     2
-    ],
-    [
-     "45205",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45216",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45227",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45214",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45237",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45220",
-     "Cincinnati",
-     1
-    ],
-    [
-     "45224",
-     "Cincinnati",
-     1
-    ]
-   ],
-   "median_value": 12800.0,
-   "valued": 50,
-   "builders": [
-    [
-     "\"Kerr Excavating And Land Services LLC\"",
-     12
-    ],
-    [
-     "\"Owner\"",
-     3
-    ],
-    [
-     "\"Sustainergy Cooperative\"",
-     3
-    ],
-    [
-     "\"Platinum Deck & Patio\"",
-     2
-    ],
-    [
-     "\"Queen City Contractors LLC\"",
-     2
-    ]
-   ]
-  },
   "hvac": {
-   "cur": 164,
-   "prev": 145,
+   "cur": 178,
+   "prev": 155,
    "weekly": [
-    25,
-    33,
+    32,
     41,
-    46,
+    47,
     35,
     58,
     29,
-    42
+    42,
+    49
    ],
    "areas": [
     [
      "45209",
      "Cincinnati",
-     18
+     19
     ],
     [
-     "45223",
+     "45208",
      "Cincinnati",
      14
     ],
     [
      "45238",
      "Cincinnati",
-     12
+     13
+    ],
+    [
+     "45223",
+     "Cincinnati",
+     13
     ],
     [
      "45213",
      "Cincinnati",
-     11
+     13
     ],
     [
      "45224",
      "Cincinnati",
-     10
+     9
     ],
     [
-     "45208",
+     "45227",
      "Cincinnati",
-     9
+     8
+    ],
+    [
+     "45211",
+     "Cincinnati",
+     8
     ],
     [
      "45205",
      "Cincinnati",
-     8
+     7
+    ],
+    [
+     "45206",
+     "Cincinnati",
+     7
     ],
     [
      "45219",
@@ -419,39 +309,39 @@
      7
     ],
     [
-     "45237",
-     "Cincinnati",
-     7
-    ],
-    [
-     "45227",
-     "Cincinnati",
-     7
-    ],
-    [
-     "45214",
-     "Cincinnati",
-     7
-    ],
-    [
-     "45216",
+     "45230",
      "Cincinnati",
      6
     ],
     [
-     "45206",
+     "45237",
      "Cincinnati",
-     5
-    ],
-    [
-     "45211",
-     "Cincinnati",
-     5
+     6
     ],
     [
      "45220",
      "Cincinnati",
      5
+    ],
+    [
+     "45216",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45239",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45226",
+     "Cincinnati",
+     5
+    ],
+    [
+     "45217",
+     "Cincinnati",
+     4
     ],
     [
      "45233",
@@ -459,42 +349,22 @@
      4
     ],
     [
-     "45226",
+     "45212",
      "Cincinnati",
      4
     ],
     [
-     "45230",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45217",
+     "45214",
      "Cincinnati",
      3
     ],
     [
      "45229",
      "Cincinnati",
-     3
-    ],
-    [
-     "45232",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45212",
-     "Cincinnati",
-     3
-    ],
-    [
-     "45204",
-     "Cincinnati",
      2
     ],
     [
-     "45239",
+     "45204",
      "Cincinnati",
      2
     ],
@@ -504,45 +374,50 @@
      2
     ],
     [
-     "45202",
+     "45232",
      "Cincinnati",
-     1
+     2
     ],
     [
      "45215",
      "Cincinnati",
      1
+    ],
+    [
+     "45203",
+     "Cincinnati",
+     1
     ]
    ],
-   "median_value": 11050.0,
-   "valued": 160,
+   "median_value": 11000.0,
+   "valued": 172,
    "builders": [
     [
      "\"Apollo Heating & A/C\"",
-     33
+     42
     ],
     [
      "\"Help Home Services\"",
-     21
-    ],
-    [
-     "\"Airtron LLC\"",
-     15
+     23
     ],
     [
      "\"Recker And Boerger\"",
+     14
+    ],
+    [
+     "\"Airtron LLC\"",
      12
     ],
     [
      "\"Logan Services\"",
-     9
+     8
     ],
     [
-     "\"A-1 Mechanical Of Dayton LLC\"",
-     7
+     "\"Thomas & Galbraith Heating & Cooling\"",
+     6
     ],
     [
-     "\"Rusk Htg Co\"",
+     "\"People Working Cooperatively\"",
      5
     ],
     [
@@ -554,23 +429,151 @@
      5
     ],
     [
-     "\"People Working Cooperatively\"",
+     "\"A-1 Mechanical Of Dayton LLC\"",
      4
     ]
    ]
   },
-  "demolition": {
-   "cur": 7,
-   "prev": 3,
+  "additions-remodels": {
+   "cur": 44,
+   "prev": 79,
    "weekly": [
-    2,
+    25,
+    12,
+    17,
+    25,
+    9,
+    5,
+    12,
+    18
+   ],
+   "areas": [
+    [
+     "45213",
+     "Cincinnati",
+     7
+    ],
+    [
+     "45208",
+     "Cincinnati",
+     6
+    ],
+    [
+     "45209",
+     "Cincinnati",
+     4
+    ],
+    [
+     "45206",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45223",
+     "Cincinnati",
+     3
+    ],
+    [
+     "45202",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45229",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45219",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45227",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45207",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45237",
+     "Cincinnati",
+     2
+    ],
+    [
+     "45216",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45214",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45220",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45224",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45205",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45230",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45232",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45238",
+     "Cincinnati",
+     1
+    ],
+    [
+     "45226",
+     "Cincinnati",
+     1
+    ]
+   ],
+   "median_value": 15000.0,
+   "valued": 43,
+   "builders": [
+    [
+     "\"Owner\"",
+     4
+    ],
+    [
+     "\"Queen City Contractors LLC\"",
+     2
+    ]
+   ]
+  },
+  "demolition": {
+   "cur": 6,
+   "prev": 2,
+   "weekly": [
     0,
     0,
     1,
     1,
     0,
     4,
-    2
+    2,
+    0
    ],
    "areas": [
     [
@@ -579,7 +582,7 @@
      2
     ],
     [
-     "45237",
+     "45239",
      "Cincinnati",
      1
     ],
@@ -594,18 +597,13 @@
      1
     ],
     [
-     "45239",
-     "Cincinnati",
-     1
-    ],
-    [
      "45229",
      "Cincinnati",
      1
     ]
    ],
    "median_value": null,
-   "valued": 4,
+   "valued": 3,
    "builders": [
     [
      "\"Sehlhorst Equipment Services Co Inc\"",
